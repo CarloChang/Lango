@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { MsEdgeTTS, OUTPUT_FORMAT } from 'msedge-tts'
 
-export const VOICES = { zh: 'zh-CN-XiaoxiaoNeural' }
+export const VOICES = { zh: 'zh-CN-XiaoxiaoNeural', ru: 'ru-RU-SvetlanaNeural' }
 
 const CONCURRENCY = 4
 const RETRIES = 3

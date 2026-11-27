@@ -78,7 +78,7 @@ export function LanguageHomePage() {
         {info.name} <span className="text-muted-foreground">{info.native}</span>
       </h1>
       {/* Only matters when some words fall back to the device voice. */}
-      {(!adapter || adapter.entries.some((e) => e.audio.length === 0)) && <VoiceWarning lang={lang} />}
+      {adapter && adapter.entries.some((e) => e.audio.length === 0) && <VoiceWarning lang={lang} />}
 
       {course && session && <CoursePath course={course} userId={session.user.id} />}
 

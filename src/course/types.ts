@@ -14,6 +14,11 @@ export type LessonExercise =
   | { type: 'choice'; prompt: string; options: string[]; answer: number; explanation?: string }
   /** Trace a character with its outline shown. */
   | { type: 'stroke'; char: string; prompt?: string }
+  /**
+   * Type the answer. Any of `answers` is accepted; comparison ignores case, extra spaces,
+   * final punctuation and, in Russian, stress marks and ё/е.
+   */
+  | { type: 'type'; prompt: string; answers: string[]; hint?: string; explanation?: string }
 
 export type Lesson = {
   id: string

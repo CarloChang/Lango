@@ -17,15 +17,20 @@ import { audioFileName } from './lib/audio-path.mjs'
 import { synthesizeAll, VOICES } from './lib/tts.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
+
+/** Russian stress marks (combining acute) must not reach the TTS. */
+const stripStress = (s) => s.normalize('NFD').replace(/\u0301/g, '').normalize('NFC')
 const args = process.argv.slice(2)
 const dry = args.includes('--dry')
 const lang = args.find((a) => !a.startsWith('--')) ?? 'zh'
-if (lang !== 'zh') throw new Error('Only zh lessons have audio for now')
+if (!VOICES[lang]) throw new Error(`No voice configured for "${lang}" in scripts/lib/tts.mjs`)
+// Single syllables are a Chinese-only thing (pinyin drills); other languages only need words.
+const withSyllables = lang === 'zh'
 
 const contentDir = join(root, 'content', lang)
 const outDir = join(root, 'public', 'audio', lang)
 const sylDir = join(outDir, 'syl')
-mkdirSync(sylDir, { recursive: true })
+mkdirSync(withSyllables ? sylDir : outDir, { recursive: true })
 
 const HSK_URL = 'https://raw.githubusercontent.com/drkameleon/complete-hsk-vocabulary/main/complete.json'
 const hskPath = join(root, 'data', 'raw', 'complete.json')
@@ -102,7 +107,9 @@ async function syllableCharacters() {
 }
 
 const { syllables, texts } = collect()
-const chars = await syllableCharacters()
+const chars = withSyllables ? await syllableCharacters() : new Map()
+if (!withSyllables && syllables.length > ALWAYS.length) console.warn('Syllable audio is only generated for zh')
+if (!withSyllables) syllables.length = 0
 
 const sylFile = (s) => join(sylDir, `${s.replace(/ü/g, 'v')}.mp3`)
 const manifestPath = join(sylDir, '_chars.json')
@@ -114,8 +121,9 @@ const sylJobs = syllables
   .map((s) => ({ text: chars.get(s).char, out: sylFile(s), label: s }))
   // Regenerate when the file is missing or was made from a different character.
   .filter((job) => !existsSync(job.out) || manifest[job.label] !== job.text)
+// The file name keeps stress marks (кни́га), as the app asks for it; the voice gets plain text.
 const textJobs = texts
-  .map((text) => ({ text, out: join(outDir, audioFileName(text)), label: text }))
+  .map((text) => ({ text: stripStress(text), out: join(outDir, audioFileName(text)), label: text }))
   .filter((job) => !existsSync(job.out))
 const jobs = [...sylJobs, ...textJobs]
 
@@ -136,7 +144,7 @@ const failed = await synthesizeAll(jobs, { voice: VOICES[lang] })
 
 for (const job of sylJobs) if (!failed.includes(job)) manifest[job.label] = job.text
 for (const s of syllables) if (chars.has(s) && existsSync(sylFile(s)) && !manifest[s]) manifest[s] = chars.get(s).char
-writeFileSync(manifestPath, JSON.stringify(Object.fromEntries(Object.entries(manifest).sort()), null, 1) + '\n')
+if (withSyllables) writeFileSync(manifestPath, JSON.stringify(Object.fromEntries(Object.entries(manifest).sort()), null, 1) + '\n')
 
 if (missing.length) console.warn(`No character for: ${missing.join(', ')} (add a checked one to POLYPHONIC_OK)`)
 if (failed.length) {

@@ -37,7 +37,7 @@ Web interactiva para aprender y repasar idiomas con audio, imágenes y repetici�
 | todos | Openverse / Wikimedia Commons / emoji | imágenes para vocabulario concreto |
  
 - Los volcados grandes van en `data/raw/` (**en `.gitignore`**). Los scripts generan semillas JSON pequeñas en `data/seed/`, que sí van al repo.
-- Ya existe `scripts/build-seed.mjs`: Node sin dependencias, lee el JSONL de kaikki (también `.gz`) y la lista `scripts/words-ru-a1.tsv` (438 palabras A1, curadas a mano) y genera `seed-ru-a1.json`. Se ha probado solo con datos de ejemplo: en la primera ejecución con el volcado real hay que revisar el aviso de palabras no encontradas y comprobar que `gender`/`aspect` se extraen bien de `head_templates`.
+- **Pendiente:** seed de vocabulario ruso A1 desde kaikki (`seed-ru-a1.json`) para el Repaso de ruso. Un `scripts/build-seed.mjs` y una lista `words-ru-a1.tsv` existieron en otro sitio, pero **no están en este repo**: o se recuperan o se escriben de nuevo.
 - `scripts/build-seed-zh.mjs` (Node sin dependencias) genera `data/seed/seed-zh-hsk1.json` a partir de la banda 1 de HSK 3.0 de `complete-hsk-vocabulary` (506 palabras, ordenadas por frecuencia; pinyin y significados ya vienen de CC-CEDICT, así que no hace falta el volcado de CEDICT). Si falta el JSON de origen, lo descarga en `data/raw/`. Las palabras con varias lecturas se resuelven con una heurística y una lista `OVERRIDES` a mano: si una palabra sale con la lectura equivocada, añadirla ahí.
 ## Curso (lecciones)
 
@@ -45,6 +45,7 @@ Web interactiva para aprender y repasar idiomas con audio, imágenes y repetici�
 - La teoría es MDX con componentes propios (registrados en `src/course/mdx/components.tsx`): `<Say p="ma3" />` (sílaba con audio), `<SayRow items="ma1 ma2" />`, `<SayWord w="你好" p="nǐ hǎo" t="hola" />`, `<Term id="tono">` (glosario), `<Note kind="tip|trap">`, `<ToneChart />`, `<StrokeDemo char="人" />`. Un componente nuevo hay que registrarlo ahí o la lección falla al cargar.
 - Tras añadir o cambiar lecciones: `node scripts/build-lesson-audio.mjs zh` genera el audio de sílabas (`public/audio/zh/syl/`) y de palabras/frases que falten (`--dry` para ver qué carácter usa cada sílaba).
 - Progreso en `lesson_progress` (Supabase) + `db.lessonProgress` (Dexie), sincronizado por `syncUserData` en `src/lib/sync.ts`.
+- Ruso: `content/ru/` (4 unidades: bases, plural, tiempos verbales, casos). Las palabras rusas se escriben con el acento marcado (U+0301, `кни́га`); el audio se genera sin él y las respuestas escritas lo ignoran (`src/course/answers.ts`). Ejercicio `type` para escribir terminaciones. Audio: `node scripts/build-lesson-audio.mjs ru`.
 
 ## Modelo de datos (agnóstico del idioma)
  

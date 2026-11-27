@@ -184,10 +184,15 @@ Cada fase termina con: **usarla unos días** → anotar fallos → siguiente.
 - [ ] Página de progreso: lecciones, vocabulario por estado, gramática, notas de tests, días estudiados.
 - [ ] Contenido: Unidades 8–12.
 
-### Fase 5: Ruso con la misma estructura
+### Fase 5: Ruso con la misma estructura (adelantada a petición de Carlo)
+- [x] Unidad 1 · Bases: acento, reducción, ensordecimiento, blandas; género y qué es un caso.
+- [x] Unidad 2 · Plural: regular (regla de las 7 letras) y especiales.
+- [x] Unidad 3 · Tiempos verbales: presente (1.ª y 2.ª conjugación), pasado, aspecto, futuro.
+- [x] Unidad 4 · Casos: prepositivo (repaso), acusativo (cosas, personas, dirección), genitivo, cantidades.
+- [x] Ejercicio de escribir la respuesta (terminaciones), sin tener en cuenta el acento.
+- [ ] Dativo e instrumental; genitivo y acusativo plural de animados; adjetivos en todos los casos.
 - [ ] Integrar el roadmap de ruso de Carlo.
-- [ ] Seed A1 de ruso (falta `scripts/build-seed.mjs` y la lista de palabras: ver CLAUDE.md).
-- [ ] Unidades 1–2 (alfabeto, pronunciación, terminología) y los primeros casos.
+- [ ] Seed A1 de ruso para el Repaso (falta `scripts/build-seed.mjs` y la lista de palabras: ver CLAUDE.md).
 
 ### Más adelante
 - [ ] Imágenes para el vocabulario concreto (Openverse / Wikimedia / emoji).

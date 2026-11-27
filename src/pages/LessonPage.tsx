@@ -7,6 +7,7 @@ import { useAuth } from '@/auth/auth-context'
 import { Button } from '@/components/ui/button'
 import { ChoiceExercise } from '@/course/exercises/ChoiceExercise'
 import { StrokeExercise } from '@/course/exercises/StrokeExercise'
+import { TypeExercise } from '@/course/exercises/TypeExercise'
 import { mdxComponents } from '@/course/mdx/components'
 import { CourseContext } from '@/course/mdx/context'
 import { nextLesson, saveLessonResult } from '@/course/progress'
@@ -87,6 +88,8 @@ function Practice({ lesson, lang, onFinish }: { lesson: Lesson; lang: Lang; onFi
       </div>
       {exercise.type === 'stroke' ? (
         <StrokeExercise key={index} exercise={exercise} onDone={done} />
+      ) : exercise.type === 'type' ? (
+        <TypeExercise key={index} exercise={exercise} lang={lang} onDone={done} />
       ) : (
         <ChoiceExercise key={index} exercise={exercise} lang={lang} onDone={done} />
       )}
