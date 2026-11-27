@@ -82,10 +82,21 @@ export async function speak(text: string, lang: SpeechLang, rate = 0.85): Promis
   utterance.lang = SPEECH_LOCALES[lang]
   utterance.voice = voice
   utterance.rate = rate
-  utterance.onerror = (e) => {
-    if (e.error !== 'interrupted' && e.error !== 'canceled') console.warn('Speech failed', e.error)
-  }
   current = utterance
+
+  // Resolves true only once speech actually starts; blocked or failing synthesis resolves false.
+  const started = new Promise<boolean>((resolve) => {
+    const timeout = window.setTimeout(() => resolve(false), SPEECH_START_TIMEOUT_MS)
+    utterance.onstart = () => {
+      window.clearTimeout(timeout)
+      resolve(true)
+    }
+    utterance.onerror = (e) => {
+      window.clearTimeout(timeout)
+      if (e.error !== 'interrupted' && e.error !== 'canceled') console.warn('Speech failed', e.error)
+      resolve(false)
+    }
+  })
 
   // Chrome drops an utterance queued in the same tick as cancel(), so wait a moment.
   if (synth.speaking || synth.pending) {
@@ -93,9 +104,12 @@ export async function speak(text: string, lang: SpeechLang, rate = 0.85): Promis
     await new Promise((r) => window.setTimeout(r, 60))
   }
   synth.resume() // Chrome can get stuck in a paused state after a tab switch.
-  if (current === utterance) synth.speak(utterance)
-  return true
+  if (current !== utterance) return false
+  synth.speak(utterance)
+  return started
 }
+
+const SPEECH_START_TIMEOUT_MS = 4000
 
 /** Whether the device has a voice for the language. Voices load asynchronously on some browsers. */
 export function useHasVoice(lang: SpeechLang): boolean | null {

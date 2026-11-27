@@ -14,9 +14,13 @@ export function useModeCounts<E extends Entry>(adapter: LanguageAdapter<E>, user
     const now = new Date()
     const counts: Record<string, ModeCounts> = {}
     for (const mode of adapter.modes) {
+      const fresh = availableNew(mode, adapter.entries, cards, now)
+      // "New" is what the daily limit caps (new words). Extra cards of words already known,
+      // like the reverse flashcards, count as review.
+      const newWords = fresh.filter((c) => c.exercise === mode.limitedExercise).length
       counts[mode.id] = {
-        due: dueCards(mode, byId, cards, now).length,
-        new: availableNew(mode, adapter.entries, cards, now).length,
+        due: dueCards(mode, byId, cards, now).length + (fresh.length - newWords),
+        new: newWords,
       }
     }
     return counts

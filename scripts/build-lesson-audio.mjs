@@ -3,8 +3,12 @@
 //  - Syllables (<Say p="ma3" />, <SayRow items="…" />, listen('ma3', …), audio: 'ma3')
 //    -> public/audio/<lang>/syl/ma3.mp3. TTS reads characters, not pinyin, so each syllable
 //    is voiced through a character that is only ever read that way (from data/raw/complete.json).
+//    Polyphonic characters are used only when listed in POLYPHONIC_OK after checking that the
+//    voice reads them with that reading when they stand alone.
 //  - Words and phrases (<SayWord w="你好" />, text: '你好') -> public/audio/<lang>/<hex>.mp3.
-// Existing files are skipped. Usage: node scripts/build-lesson-audio.mjs [lang] [--dry]
+// Existing files are skipped unless the character chosen for a syllable changed (tracked in
+// syl/_chars.json). Usage: node scripts/build-lesson-audio.mjs [lang] [--dry]
+// --dry prints the full syllable -> character table, flagging polyphonic characters.
 
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
@@ -26,11 +30,22 @@ mkdirSync(sylDir, { recursive: true })
 const HSK_URL = 'https://raw.githubusercontent.com/drkameleon/complete-hsk-vocabulary/main/complete.json'
 const hskPath = join(root, 'data', 'raw', 'complete.json')
 
-// Syllables with no unambiguous character, or where the TTS needs a nudge.
+// Syllables whose character is picked by hand (single reading, or a better-known one).
 const SYLLABLE_OVERRIDES = {
   ma5: '吗',
-  nü3: '女',
   nu3: '努',
+}
+
+// Syllables with no single-reading character in the HSK lists. Each character here has another
+// reading (shown by --dry), but its dictionary citation reading when it stands alone is the one
+// listed. Not yet verified by ear: if a clip sounds wrong, replace the character here.
+const POLYPHONIC_OK = {
+  nü3: '女', // also rǔ (archaic)
+  he1: '喝', // also hè (to shout)
+  da4: '大', // also dài (大夫)
+  ta4: '踏', // also tā (踏实)
+  hao3: '好', // also hào (to like)
+  yuan3: '远', // also yuàn (literary)
 }
 
 // Always needed by components (ToneChart plays ma1–ma4).
@@ -69,21 +84,20 @@ async function syllableCharacters() {
   const reading = (form) => form.transcriptions.numeric.toLowerCase().replace(/u:/g, 'ü').replace(/^([a-zü]+)$/, '$15')
   const singles = words.filter((w) => Array.from(w.simplified).length === 1).sort((a, b) => a.frequency - b.frequency)
 
-  const map = new Map(Object.entries(SYLLABLE_OVERRIDES))
-  // First choice: characters with a single reading, most frequent first.
-  for (const w of singles) {
-    const readings = new Set(w.forms.map(reading))
-    if (readings.size === 1) {
-      const r = [...readings][0]
-      if (!map.has(r)) map.set(r, w.simplified)
-    }
+  const readingsOf = new Map(singles.map((w) => [w.simplified, [...new Set(w.forms.map(reading))]]))
+  /** @type {Map<string, { char: string, others: string[] }>} */
+  const map = new Map()
+  const set = (syllable, char) => {
+    const others = (readingsOf.get(char) ?? []).filter((r) => r !== syllable)
+    map.set(syllable, { char, others })
   }
-  // Fallback: the reading of a polyphonic character's main form (the one with most meanings).
+  for (const [s, c] of Object.entries(SYLLABLE_OVERRIDES)) set(s, c)
+  // Characters with a single reading, most frequent first.
   for (const w of singles) {
-    const main = [...w.forms].sort((a, b) => b.meanings.length - a.meanings.length)[0]
-    const r = reading(main)
-    if (!map.has(r)) map.set(r, w.simplified)
+    const readings = readingsOf.get(w.simplified)
+    if (readings.length === 1 && !map.has(readings[0])) set(readings[0], w.simplified)
   }
+  for (const [s, c] of Object.entries(POLYPHONIC_OK)) if (!map.has(s)) set(s, c)
   return map
 }
 
@@ -91,23 +105,40 @@ const { syllables, texts } = collect()
 const chars = await syllableCharacters()
 
 const sylFile = (s) => join(sylDir, `${s.replace(/ü/g, 'v')}.mp3`)
+const manifestPath = join(sylDir, '_chars.json')
+const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {}
+
 const missing = syllables.filter((s) => !chars.has(s))
-const jobs = [
-  ...syllables.filter((s) => chars.has(s)).map((s) => ({ text: chars.get(s), out: sylFile(s), label: s })),
-  ...texts.map((text) => ({ text, out: join(outDir, audioFileName(text)), label: text })),
-].filter((job) => !existsSync(job.out))
+const sylJobs = syllables
+  .filter((s) => chars.has(s))
+  .map((s) => ({ text: chars.get(s).char, out: sylFile(s), label: s }))
+  // Regenerate when the file is missing or was made from a different character.
+  .filter((job) => !existsSync(job.out) || manifest[job.label] !== job.text)
+const textJobs = texts
+  .map((text) => ({ text, out: join(outDir, audioFileName(text)), label: text }))
+  .filter((job) => !existsSync(job.out))
+const jobs = [...sylJobs, ...textJobs]
 
 console.log(`${syllables.length} syllables, ${texts.length} words/phrases; ${jobs.length} to generate`)
-for (const job of jobs.filter((j) => j.out.startsWith(sylDir))) console.log(`  ${job.label} -> ${job.text}`)
-
 if (dry) {
-  if (missing.length) console.warn(`No character for: ${missing.join(', ')}`)
+  for (const s of [...syllables].sort()) {
+    const entry = chars.get(s)
+    if (!entry) continue
+    const flag = entry.others.length ? `  POLYPHONIC (also ${entry.others.join(', ')})` : ''
+    const todo = sylJobs.some((j) => j.label === s) ? '  [to generate]' : ''
+    console.log(`  ${s.padEnd(8)} ${entry.char}${flag}${todo}`)
+  }
+  if (missing.length) console.warn(`No single-reading character for: ${missing.join(', ')}`)
   process.exit(0)
 }
 
 const failed = await synthesizeAll(jobs, { voice: VOICES[lang] })
 
-if (missing.length) console.warn(`No character for: ${missing.join(', ')} (add them to SYLLABLE_OVERRIDES)`)
+for (const job of sylJobs) if (!failed.includes(job)) manifest[job.label] = job.text
+for (const s of syllables) if (chars.has(s) && existsSync(sylFile(s)) && !manifest[s]) manifest[s] = chars.get(s).char
+writeFileSync(manifestPath, JSON.stringify(Object.fromEntries(Object.entries(manifest).sort()), null, 1) + '\n')
+
+if (missing.length) console.warn(`No character for: ${missing.join(', ')} (add a checked one to POLYPHONIC_OK)`)
 if (failed.length) {
   console.warn(`${failed.length} failed; re-run to retry`)
   process.exitCode = 1

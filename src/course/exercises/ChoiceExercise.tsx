@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { Check, Volume2, X } from 'lucide-react'
 import { ExerciseLayout } from '@/components/ExerciseLayout'
 import { Button } from '@/components/ui/button'
@@ -7,6 +7,7 @@ import type { LessonExercise } from '@/course/types'
 import type { Lang } from '@/lib/languages'
 import { playFile, say } from '@/lib/speech'
 import { cn } from '@/lib/utils'
+import { useExerciseAudio } from '@/study/useExerciseAudio'
 
 type ChoiceLike = Extract<LessonExercise, { type: 'choice' | 'listen-choose' | 'listen-word' }>
 
@@ -35,10 +36,9 @@ export function ChoiceExercise({ exercise, lang, onDone }: Props) {
   const listening = exercise.type !== 'choice'
   const answered = picked !== null
   const correct = picked === exercise.answer
-
-  useEffect(() => {
-    if (exercise.type !== 'choice') void play(exercise, lang)
-  }, [exercise, lang])
+  // Listening questions can't be answered until the audio has actually played.
+  const audioKey = exercise.type === 'listen-choose' ? exercise.audio : exercise.type === 'listen-word' ? exercise.text : ''
+  const audio = useExerciseAudio(audioKey, () => play(exercise, lang), listening)
 
   const prompt =
     exercise.prompt ?? (exercise.type === 'listen-choose' ? 'Escucha: ¿qué sílaba es?' : 'Escucha y elige')
@@ -55,14 +55,17 @@ export function ChoiceExercise({ exercise, lang, onDone }: Props) {
       {listening && (
         <Button
           type="button"
-          variant="outline"
+          variant={audio.failed ? 'default' : 'outline'}
           size="icon-lg"
           className="size-16 rounded-full"
-          aria-label="Volver a escuchar"
-          onClick={() => void play(exercise, lang)}
+          aria-label={audio.failed ? 'Escuchar' : 'Volver a escuchar'}
+          onClick={audio.play}
         >
           <Volume2 className="size-6" />
         </Button>
+      )}
+      {listening && audio.failed && !audio.heard && (
+        <p className="text-sm text-amber-800">No se ha podido reproducir solo. Toca el altavoz para escuchar.</p>
       )}
 
       <div
@@ -80,7 +83,7 @@ export function ChoiceExercise({ exercise, lang, onDone }: Props) {
               type="button"
               role="radio"
               aria-checked={isPicked}
-              disabled={answered}
+              disabled={answered || !audio.heard}
               onClick={() => setPicked(i)}
               className={cn(
                 'flex min-h-12 items-center justify-center gap-2 rounded-xl border px-4 py-3 text-base transition-colors',

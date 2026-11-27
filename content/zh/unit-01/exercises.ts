@@ -65,7 +65,7 @@ export const unit1Exercises: Record<string, LessonExercise[]> = {
     },
     {
       type: 'choice',
-      prompt: 'En una frase, el tercer tono normalmente…',
+      prompt: 'Delante de un 1.º, 2.º o 4.º tono, el tercer tono normalmente…',
       options: ['Se dice entero, bajando y subiendo', 'Se queda solo en la parte baja', 'Se convierte en primero'],
       answer: 1,
     },
@@ -125,7 +125,7 @@ export const unit1Exercises: Record<string, LessonExercise[]> = {
     listen('shi1', ['xī', 'shī'], 1, 'Con sh la lengua va doblada hacia atrás.'),
     listen('qi1', ['qī', 'chī'], 0),
     listen('chi1', ['qī', 'chī'], 1),
-    listen('zi4', ['zì', 'cì'], 0, 'z: "ds" sin soplo.'),
+    listen('zi4', ['zì', 'cì'], 0, 'z: "ts" sin soplo.'),
     listen('ci2', ['zí', 'cí'], 1, 'c: "ts" con soplo.'),
     listen('si4', ['sì', 'shì'], 0),
     listen('ri4', ['rì', 'lì'], 0, 'La r china no es la española: es como una sh con voz.'),
@@ -144,7 +144,11 @@ export const unit1Exercises: Record<string, LessonExercise[]> = {
     {
       type: 'choice',
       prompt: 'En shì (是), la i…',
-      options: ['Suena como una i española', 'No suena i: se alarga la consonante', 'No se pronuncia nada'],
+      options: [
+        'Suena como una i española',
+        'No suena i: la lengua se queda en la posición de la consonante y se añade voz',
+        'No se pronuncia nada',
+      ],
       answer: 1,
     },
   ],
@@ -209,10 +213,10 @@ export const unit1Exercises: Record<string, LessonExercise[]> = {
     },
     {
       type: 'choice',
-      prompt: 'En esta app, ¿cómo escribes lǜ (verde) con números?',
+      prompt: 'En esta app, si tu teclado no tiene ü, ¿cómo escribes lǜ (verde) con números?',
       options: ['lu4', 'lv4', 'lü'],
       answer: 1,
-      explanation: 'La ü se escribe v y el tono va con un número detrás.',
+      explanation: 'Puedes usar v en lugar de ü, con el tono como número detrás. lu4 sería lù (camino).',
     },
     {
       type: 'choice',

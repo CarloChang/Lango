@@ -36,9 +36,15 @@ const OVERRIDES = {
   岁: { pinyin: 'suì', match: 'classifier' },
 }
 
+// Hand-picked glosses where the dictionary order hides the sense an HSK 1 learner needs.
+const GLOSS_OVERRIDES = {
+  一块儿: ['together; in the same place', 'a piece; a chunk'],
+  点: ["o'clock", 'a little; a bit', 'point; dot', 'to order (food); to tick'],
+}
+
 // Meanings that are never what an HSK 1 learner needs.
 const JUNK =
-  /^(surname |(old |archaic |unofficial )?variant of|see |used in|\(onom\.\)|euphemistic|abbr\. for|\(archaic\)|Japanese variant)/i
+  /^(surname |(old |archaic |unofficial |erhua )?variant of|see |used in|\(onom\.\)|euphemistic|abbr\. for|\(archaic\)|Japanese variant)/i
 
 async function loadSource() {
   if (!existsSync(inputPath)) {
@@ -83,6 +89,27 @@ function normalizeNumeric(numeric) {
     .join(' ')
 }
 
+// Erhua: the source writes the retroflex suffix as its own neutral syllable ("nǎ r", "na3 r5"),
+// but it is part of the previous syllable: nǎr / nar3. (女儿 nǚ ér is a real second syllable.)
+function mergeErhua(pinyin, numeric) {
+  const marked = pinyin.trim().split(/\s+/)
+  const numbered = numeric.split(' ')
+  if (marked.length !== numbered.length) throw new Error(`Syllable count mismatch: ${pinyin} / ${numeric}`)
+  const outMarked = []
+  const outNumbered = []
+  numbered.forEach((syllable, i) => {
+    if (syllable === 'r5' && i > 0) {
+      outMarked[outMarked.length - 1] += 'r'
+      const prev = outNumbered[outNumbered.length - 1]
+      outNumbered[outNumbered.length - 1] = `${prev.slice(0, -1)}r${prev.at(-1)}`
+    } else {
+      outMarked.push(marked[i])
+      outNumbered.push(syllable)
+    }
+  })
+  return { pinyin: outMarked.join(' '), numeric: outNumbered.join(' ') }
+}
+
 function tonesFromNumeric(numeric) {
   return numeric.split(/\s+/).map((syllable) => {
     const tone = Number(syllable.at(-1))
@@ -102,8 +129,8 @@ for (const word of words) {
   if (seen.has(id)) id = `${id}:${entries.length}`
   seen.add(id)
 
-  const meanings = usefulMeanings(form)
-  const numeric = normalizeNumeric(form.transcriptions.numeric)
+  const meanings = GLOSS_OVERRIDES[word.simplified] ?? usefulMeanings(form)
+  const { pinyin, numeric } = mergeErhua(form.transcriptions.pinyin, normalizeNumeric(form.transcriptions.numeric))
   entries.push({
     id,
     lang: 'zh',
@@ -116,7 +143,7 @@ for (const word of words) {
     audio: existsSync(`${root}/public/audio/zh/${audioFileName(word.simplified)}`) ? [audioUrl('zh', word.simplified)] : [],
     simplified: word.simplified,
     traditional: form.traditional,
-    pinyin: form.transcriptions.pinyin,
+    pinyin,
     pinyinNumbered: numeric,
     tones: tonesFromNumeric(numeric),
   })

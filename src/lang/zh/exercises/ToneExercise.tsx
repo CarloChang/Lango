@@ -1,52 +1,54 @@
-import { useEffect, useMemo, useState, type FormEvent } from 'react'
-import { Check, X } from 'lucide-react'
+import { useMemo, useState, type FormEvent } from 'react'
+import { Check, Volume2, X } from 'lucide-react'
 import { ExerciseLayout } from '@/components/ExerciseLayout'
-import { SpeakButton } from '@/components/SpeakButton'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import type { ZhEntry } from '@/lib/entry'
-import { numberedToMarked, pinyinMatches } from '@/lib/pinyin'
+import { numberedToMarked, parseNumbered, pinyinMatches, spokenTones, syllableChars } from '@/lib/pinyin'
 import { say } from '@/lib/speech'
 import { Rating } from '@/lib/srs'
 import { cn } from '@/lib/utils'
+import { useExerciseAudio } from '@/study/useExerciseAudio'
 import type { ExerciseProps } from '@/study/types'
 
 const TONES = [1, 2, 3, 4, 5] as const
 
-type Syllable = { base: string; tone: number; choosable: boolean }
+type Syllable = { base: string; tone: number; spoken: number }
 
 function syllablesOf(entry: ZhEntry): Syllable[] {
-  return entry.pinyinNumbered.split(' ').map((s, i) => {
-    const base = s.replace(/[0-5]$/, '').replace(/u:|v/g, 'ü')
-    // Erhua "r" has no vowel to mark, so there is nothing to choose.
-    return { base, tone: entry.tones[i], choosable: /[aeiouü]/.test(base) }
-  })
+  const parsed = parseNumbered(entry.pinyinNumbered)
+  const spoken = spokenTones(syllableChars(entry.simplified, parsed.length), entry.tones)
+  return parsed.map((s, i) => ({ base: s.letters, tone: entry.tones[i], spoken: spoken[i] }))
 }
+
+const toNumbered = (syllables: Syllable[], key: 'tone' | 'spoken') =>
+  syllables.map((s) => `${s.base}${s[key]}`).join(' ')
 
 export function ToneExercise({ entry, onAnswer }: ExerciseProps<ZhEntry>) {
   const syllables = useMemo(() => syllablesOf(entry), [entry])
-  const [chosen, setChosen] = useState<(number | null)[]>(() => syllables.map((s) => (s.choosable ? null : 5)))
+  const changed = syllables.some((s) => s.spoken !== s.tone)
+  const [chosen, setChosen] = useState<(number | null)[]>(() => syllables.map(() => null))
   const [typed, setTyped] = useState('')
   const [result, setResult] = useState<boolean | null>(null)
-
-  useEffect(() => {
-    void say(entry.simplified, 'zh', entry.audio[0])
-  }, [entry])
+  const audio = useExerciseAudio(entry.id, () => say(entry.simplified, 'zh', entry.audio[0]))
 
   const usingTyped = typed.trim() !== ''
-  const canCheck = usingTyped || chosen.every((t) => t !== null)
+  const canCheck = audio.heard && (usingTyped || chosen.every((t) => t !== null))
 
   function check(e?: FormEvent) {
     e?.preventDefault()
     if (!canCheck || result !== null) return
+    // What you hear (after tone changes) and the dictionary tones are both right.
     const correct = usingTyped
-      ? pinyinMatches(typed, entry.pinyin)
-      : chosen.every((tone, i) => tone === syllables[i].tone)
+      ? pinyinMatches(typed, [toNumbered(syllables, 'spoken'), toNumbered(syllables, 'tone')])
+      : chosen.every((t, i) => t === syllables[i].spoken) || chosen.every((t, i) => t === syllables[i].tone)
     setResult(correct)
   }
 
   const answered = result !== null
+  const written = syllables.map((s) => numberedToMarked(`${s.base}${s.tone}`)).join(' ')
+  const said = syllables.map((s) => numberedToMarked(`${s.base}${s.spoken}`)).join(' ')
 
   return (
     <ExerciseLayout
@@ -57,47 +59,55 @@ export function ToneExercise({ entry, onAnswer }: ExerciseProps<ZhEntry>) {
           </Button>
         ) : (
           <Button size="lg" className="w-full" disabled={!canCheck} onClick={() => check()}>
-            Comprobar
+            {audio.heard ? 'Comprobar' : 'Escucha primero el audio'}
           </Button>
         )
       }
     >
-      <p className="text-sm text-muted-foreground">Escucha y elige el tono de cada sílaba</p>
-      <SpeakButton text={entry.simplified} lang="zh" audio={entry.audio[0]} label="Volver a escuchar" className="size-16" />
+      <p className="text-sm text-muted-foreground">Escucha y elige el tono de cada sílaba, tal como suena</p>
+      <Button
+        type="button"
+        variant={audio.failed ? 'default' : 'outline'}
+        size="icon-lg"
+        className="size-16 rounded-full"
+        aria-label={audio.failed ? 'Escuchar' : 'Volver a escuchar'}
+        onClick={audio.play}
+      >
+        <Volume2 className="size-6" />
+      </Button>
+      {audio.failed && <p className="text-sm text-amber-800">No se ha podido reproducir solo. Toca el altavoz.</p>}
 
       <div className="flex w-full max-w-md flex-col gap-3">
-        {syllables.map((syllable, i) =>
-          syllable.choosable ? (
-            <div key={i} role="radiogroup" aria-label={`Tono de la sílaba ${i + 1}`} className="grid grid-cols-5 gap-2">
-              {TONES.map((tone) => {
-                const selected = chosen[i] === tone
-                const isRight = answered && syllable.tone === tone
-                const isWrong = answered && selected && syllable.tone !== tone
-                return (
-                  <button
-                    key={tone}
-                    type="button"
-                    role="radio"
-                    aria-checked={selected}
-                    disabled={answered || usingTyped}
-                    onClick={() => setChosen((prev) => prev.map((t, j) => (j === i ? tone : t)))}
-                    className={cn(
-                      'flex min-h-12 items-center justify-center rounded-lg border text-base transition-colors',
-                      'focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none',
-                      'active:bg-accent disabled:cursor-default',
-                      selected && !answered && 'border-primary bg-primary text-primary-foreground',
-                      isRight && 'border-emerald-500 bg-emerald-50 text-emerald-900',
-                      isWrong && 'border-red-500 bg-red-50 text-red-900',
-                      usingTyped && !answered && 'opacity-40',
-                    )}
-                  >
-                    {numberedToMarked(`${syllable.base}${tone}`)}
-                  </button>
-                )
-              })}
-            </div>
-          ) : null,
-        )}
+        {syllables.map((syllable, i) => (
+          <div key={i} role="radiogroup" aria-label={`Tono de la sílaba ${i + 1}`} className="grid grid-cols-5 gap-2">
+            {TONES.map((tone) => {
+              const selected = chosen[i] === tone
+              const isRight = answered && syllable.spoken === tone
+              const isWrong = answered && selected && !result
+              return (
+                <button
+                  key={tone}
+                  type="button"
+                  role="radio"
+                  aria-checked={selected}
+                  disabled={answered || usingTyped}
+                  onClick={() => setChosen((prev) => prev.map((t, j) => (j === i ? tone : t)))}
+                  className={cn(
+                    'flex min-h-12 items-center justify-center rounded-lg border text-base transition-colors',
+                    'focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none',
+                    'active:bg-accent disabled:cursor-default',
+                    selected && !answered && 'border-primary bg-primary text-primary-foreground',
+                    isWrong && !isRight && 'border-red-500 bg-red-50 text-red-900',
+                    isRight && 'border-emerald-500 bg-emerald-50 text-emerald-900',
+                    usingTyped && !answered && 'opacity-40',
+                  )}
+                >
+                  {numberedToMarked(`${syllable.base}${tone}`)}
+                </button>
+              )
+            })}
+          </div>
+        ))}
       </div>
 
       <form onSubmit={check} className="flex w-full max-w-md flex-col gap-2 text-left">
@@ -130,7 +140,13 @@ export function ToneExercise({ entry, onAnswer }: ExerciseProps<ZhEntry>) {
           <p lang="zh-CN" className="font-hanzi text-4xl">
             {entry.simplified}
           </p>
-          <p className="text-xl">{entry.pinyin}</p>
+          <p className="text-xl">{changed ? said : written}</p>
+          {changed && (
+            <p className="text-sm">
+              Se escribe <span className="font-medium">{written}</span>, pero se dice{' '}
+              <span className="font-medium">{said}</span> por un cambio de tono.
+            </p>
+          )}
           <p lang="en" className="text-sm text-muted-foreground">
             {entry.glosses[0]}
           </p>

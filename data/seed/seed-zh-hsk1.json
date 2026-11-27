@@ -964,10 +964,10 @@
   "topic": null,
   "pos": "qt",
   "glosses": [
-   "point",
-   "dot",
-   "drop",
-   "speck"
+   "o'clock",
+   "a little; a bit",
+   "point; dot",
+   "to order (food); to tick"
   ],
   "audio": [
    "/audio/zh/70b9.mp3"
@@ -8098,12 +8098,11 @@
   ],
   "simplified": "一会儿",
   "traditional": "一會兒",
-  "pinyin": "yī huì r",
-  "pinyinNumbered": "yi1 hui4 r5",
+  "pinyin": "yī huìr",
+  "pinyinNumbered": "yi1 huir4",
   "tones": [
    1,
-   4,
-   5
+   4
   ]
  },
  {
@@ -8555,11 +8554,10 @@
   ],
   "simplified": "这儿",
   "traditional": "這兒",
-  "pinyin": "zhè r",
-  "pinyinNumbered": "zhe4 r5",
+  "pinyin": "zhèr",
+  "pinyinNumbered": "zher4",
   "tones": [
-   4,
-   5
+   4
   ]
  },
  {
@@ -8579,11 +8577,10 @@
   ],
   "simplified": "哪儿",
   "traditional": "哪兒",
-  "pinyin": "nǎ r",
-  "pinyinNumbered": "na3 r5",
+  "pinyin": "nǎr",
+  "pinyinNumbered": "nar3",
   "tones": [
-   3,
-   5
+   3
   ]
  },
  {
@@ -9225,11 +9222,10 @@
   ],
   "simplified": "那儿",
   "traditional": "那兒",
-  "pinyin": "nà r",
-  "pinyinNumbered": "na4 r5",
+  "pinyin": "nàr",
+  "pinyinNumbered": "nar4",
   "tones": [
-   4,
-   5
+   4
   ]
  },
  {
@@ -10473,7 +10469,6 @@
   "topic": null,
   "pos": "mq",
   "glosses": [
-   "erhua variant of 一点",
    "a bit; a little bit",
    "(used in negative expressions) (not) the least bit",
    "(after an adjective, used to form the comparative) a bit more"
@@ -10483,12 +10478,11 @@
   ],
   "simplified": "一点儿",
   "traditional": "一點兒",
-  "pinyin": "yī diǎn r",
-  "pinyinNumbered": "yi1 dian3 r5",
+  "pinyin": "yī diǎnr",
+  "pinyinNumbered": "yi1 dianr3",
   "tones": [
    1,
-   3,
-   5
+   3
   ]
  },
  {
@@ -10575,11 +10569,10 @@
   ],
   "simplified": "玩儿",
   "traditional": "玩兒",
-  "pinyin": "wán r",
-  "pinyinNumbered": "wan2 r5",
+  "pinyin": "wánr",
+  "pinyinNumbered": "wanr2",
   "tones": [
-   2,
-   5
+   2
   ]
  },
  {
@@ -10922,12 +10915,11 @@
   ],
   "simplified": "没事儿",
   "traditional": "沒事兒",
-  "pinyin": "méi shì r",
-  "pinyinNumbered": "mei2 shi4 r5",
+  "pinyin": "méi shìr",
+  "pinyinNumbered": "mei2 shir4",
   "tones": [
    2,
-   4,
-   5
+   4
   ]
  },
  {
@@ -10938,21 +10930,19 @@
   "topic": null,
   "pos": "d",
   "glosses": [
-   "erhua variant of 一块",
-   "a piece; a chunk",
-   "(coll.) one yuan; one dollar"
+   "together; in the same place",
+   "a piece; a chunk"
   ],
   "audio": [
    "/audio/zh/4e00-5757-513f.mp3"
   ],
   "simplified": "一块儿",
   "traditional": "一塊兒",
-  "pinyin": "yī kuài r",
-  "pinyinNumbered": "yi1 kuai4 r5",
+  "pinyin": "yī kuàir",
+  "pinyinNumbered": "yi1 kuair4",
   "tones": [
    1,
-   4,
-   5
+   4
   ]
  },
  {
@@ -11373,7 +11363,6 @@
   "topic": null,
   "pos": "x",
   "glosses": [
-   "erhua variant of 女孩",
    "girl"
   ],
   "audio": [
@@ -11381,12 +11370,11 @@
   ],
   "simplified": "女孩儿",
   "traditional": "女孩兒",
-  "pinyin": "nǚ hái r",
-  "pinyinNumbered": "nü3 hai2 r5",
+  "pinyin": "nǚ háir",
+  "pinyinNumbered": "nü3 hair2",
   "tones": [
    3,
-   2,
-   5
+   2
   ]
  },
  {
@@ -11468,7 +11456,6 @@
   "topic": null,
   "pos": "a",
   "glosses": [
-   "erhua variant of 好玩",
    "amusing",
    "fun",
    "interesting"
@@ -11478,12 +11465,11 @@
   ],
   "simplified": "好玩儿",
   "traditional": "好玩兒",
-  "pinyin": "hǎo wán r",
-  "pinyinNumbered": "hao3 wan2 r5",
+  "pinyin": "hǎo wánr",
+  "pinyinNumbered": "hao3 wanr2",
   "tones": [
    3,
-   2,
-   5
+   2
   ]
  },
  {
@@ -11518,7 +11504,6 @@
   "topic": null,
   "pos": "x",
   "glosses": [
-   "erhua variant of 小孩",
    "child"
   ],
   "audio": [
@@ -11526,12 +11511,11 @@
   ],
   "simplified": "小孩儿",
   "traditional": "小孩兒",
-  "pinyin": "xiǎo hái r",
-  "pinyinNumbered": "xiao3 hai2 r5",
+  "pinyin": "xiǎo háir",
+  "pinyinNumbered": "xiao3 hair2",
   "tones": [
    3,
-   2,
-   5
+   2
   ]
  },
  {
@@ -11679,7 +11663,6 @@
   "topic": null,
   "pos": "x",
   "glosses": [
-   "erhua variant of 面条",
    "noodles"
   ],
   "audio": [
@@ -11687,12 +11670,11 @@
   ],
   "simplified": "面条儿",
   "traditional": "麵條兒",
-  "pinyin": "miàn tiáo r",
-  "pinyinNumbered": "mian4 tiao2 r5",
+  "pinyin": "miàn tiáor",
+  "pinyinNumbered": "mian4 tiaor2",
   "tones": [
    4,
-   2,
-   5
+   2
   ]
  },
  {
@@ -11703,7 +11685,6 @@
   "topic": null,
   "pos": "x",
   "glosses": [
-   "erhua variant of 男孩",
    "boy"
   ],
   "audio": [
@@ -11711,12 +11692,11 @@
   ],
   "simplified": "男孩儿",
   "traditional": "男孩兒",
-  "pinyin": "nán hái r",
-  "pinyinNumbered": "nan2 hai2 r5",
+  "pinyin": "nán háir",
+  "pinyinNumbered": "nan2 hair2",
   "tones": [
    2,
-   2,
-   5
+   2
   ]
  },
  {
@@ -11727,7 +11707,6 @@
   "topic": null,
   "pos": "x",
   "glosses": [
-   "erhua variant of 一下",
    "one time; once",
    "all of sudden"
   ],
@@ -11736,12 +11715,11 @@
   ],
   "simplified": "一下儿",
   "traditional": "一下兒",
-  "pinyin": "yī xià r",
-  "pinyinNumbered": "yi1 xia4 r5",
+  "pinyin": "yī xiàr",
+  "pinyinNumbered": "yi1 xiar4",
   "tones": [
    1,
-   4,
-   5
+   4
   ]
  },
  {

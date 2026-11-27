@@ -12,6 +12,22 @@ function Session({ adapter, mode, userId }: { adapter: LanguageAdapter; mode: St
 
   if (session.loading) return <p className="py-8 text-center text-muted-foreground">Cargando…</p>
 
+  if (!session.current && session.nextDue) {
+    const time = session.nextDue.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })
+    return (
+      <div className="flex flex-1 flex-col items-center justify-center gap-4 py-12 text-center">
+        <p className="text-2xl font-semibold">Un momento</p>
+        <p className="max-w-sm text-muted-foreground">
+          Te quedan tarjetas que acabas de aprender. Para que se fijen, vuelven a las <strong>{time}</strong>. Puedes
+          esperar aquí (aparecerán solas) o volver más tarde.
+        </p>
+        <Button asChild size="lg" variant="outline">
+          <Link to=".." relative="path">Volver</Link>
+        </Button>
+      </div>
+    )
+  }
+
   if (!session.current) {
     return (
       <div className="flex flex-1 flex-col items-center justify-center gap-4 py-12 text-center">

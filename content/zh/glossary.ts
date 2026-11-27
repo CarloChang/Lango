@@ -79,7 +79,7 @@ export const zhGlossary: GlossaryTerm[] = [
   {
     id: 'radical',
     term: 'Radical',
-    short: 'Componente de un carácter que da una pista del significado y sirve para buscarlo en el diccionario: 女 (mujer) en 妈 (madre).',
+    short: 'Componente con el que se clasifica un carácter en el diccionario. A menudo está relacionado con el significado: 女 (mujer) en 妈 (madre).',
   },
   {
     id: 'componente-fonetico',

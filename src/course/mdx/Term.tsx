@@ -15,7 +15,8 @@ export function Term({ id, children }: { id: string; children?: ReactNode }) {
       <PopoverTrigger asChild>
         <button
           type="button"
-          className="cursor-help underline decoration-sky-600 decoration-dotted decoration-2 underline-offset-4"
+          // The ::after box enlarges the tap target to ~48px tall without changing the text layout.
+          className="relative cursor-help underline decoration-sky-600 decoration-dotted decoration-2 underline-offset-4 after:absolute after:-inset-x-1 after:-inset-y-2.5 after:content-['']"
         >
           {children ?? term.term}
         </button>
