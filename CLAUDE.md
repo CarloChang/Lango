@@ -1,0 +1,67 @@
+# App de idiomas (nombre provisional)
+ 
+Web interactiva para aprender y repasar idiomas con audio, imágenes y repetición espaciada. Proyecto personal, todo con herramientas gratuitas.
+ 
+## Usuarios
+ 
+- Dos usuarios: Carlo (desarrollador) y su novia. Cada uno tiene su propio progreso → **multiusuario desde el principio**.
+- La interfaz va en **español**. Las definiciones de las fuentes vienen en inglés y se dejan así (los dos lo leen bien).
+## Prioridad de idiomas
+ 
+1. **Chino mandarín (simplificado)**: desde cero, lo aprenden los dos juntos. **Es el idioma principal del MVP.**
+2. **Ruso**: repaso de nivel A1 para Carlo (tenía base: alfabeto, presente, prepositivo; le cuestan las terminaciones y los casos).
+3. **Alemán**: en el futuro. No se implementa nada específico todavía, pero el diseño no debe impedirlo.
+## Stack
+ 
+- **Vite + React + TypeScript** (SPA) + **Tailwind** + **shadcn/ui**. Despliegue estático en Cloudflare Pages o Vercel.
+- Rutas con React Router (o TanStack Router). Nada de Next.js: no hace falta SSR ni API propia.
+- Componentes de UI: usar shadcn/ui (`npx shadcn@latest add …`) antes de crear componentes propios.
+- Si en el futuro hay lecciones largas en MDX: `@mdx-js/rollup` en Vite, sin cambiar de framework.
+- **Supabase** (plan gratuito): auth + tablas de progreso por usuario. Ojo: los proyectos gratuitos se pausan tras un tiempo sin actividad.
+- **IndexedDB** (Dexie + `useLiveQuery`) como caché local y para funcionar offline; se sincroniza con Supabase.
+- **ts-fsrs**: repetición espaciada (el algoritmo FSRS de Anki).
+- **Web Speech API**:
+  - `speechSynthesis` para TTS (voces `zh-CN`, `ru-RU`, `de-DE`).
+  - `SpeechRecognition` para comprobar la pronunciación de forma aproximada ("¿el reconocedor entendió lo que tocaba?"). No es una evaluación fonética real; no venderlo como tal.
+- **hanzi-writer**: animación del orden de trazos y modo quiz para practicar la escritura de caracteres.
+- Sin VPS. Si hace falta audio de más calidad, se pregenera en el build con un TTS en la nube y se sirve como ficheros estáticos.
+## Fuentes de datos
+ 
+| Idioma | Fuente | Uso |
+|---|---|---|
+| ru, de | kaikki.org (wiktextract, Wiktionary en inglés; CC BY-SA) | lemas, formas flexionadas con etiquetas, acento, IPA, audio de Wikimedia |
+| zh | CC-CEDICT (CC BY-SA) | caracteres, pinyin con tonos, definiciones |
+| zh | listas HSK (p. ej. el repo `complete-hsk-vocabulary`) | qué palabras entran y en qué nivel |
+| zh | datos de trazos de hanzi-writer (derivados de Make Me a Hanzi; revisar licencia) | orden de trazos |
+| todos | Wikimedia Commons / Lingua Libre | audio de nativos cuando exista |
+| todos | Openverse / Wikimedia Commons / emoji | imágenes para vocabulario concreto |
+ 
+- Los volcados grandes van en `data/raw/` (**en `.gitignore`**). Los scripts generan semillas JSON pequeñas en `data/seed/`, que sí van al repo.
+- Ya existe `scripts/build-seed.mjs`: Node sin dependencias, lee el JSONL de kaikki (también `.gz`) y la lista `scripts/words-ru-a1.tsv` (438 palabras A1, curadas a mano) y genera `seed-ru-a1.json`. Se ha probado solo con datos de ejemplo: en la primera ejecución con el volcado real hay que revisar el aviso de palabras no encontradas y comprobar que `gender`/`aspect` se extraen bien de `head_templates`.
+- Pendiente: un script equivalente para chino (CC-CEDICT + lista HSK 1 → `seed-zh-hsk1.json`).
+## Modelo de datos (agnóstico del idioma)
+ 
+- `Entry`: `id` (`lang:lemma:pos`), `lang`, `lemma`, `level`, `topic`, `pos`, `glosses[]`, `audio[]`, `image?` y un bloque específico por idioma:
+  - ru/de: `stressed`, `gender`, `animate`, `aspect`, `aspectPartner`, `forms[{ form, tags[] }]`
+  - zh: `simplified`, `traditional`, `pinyin` (con diacríticos), `pinyinNumbered`, `tones[]`, `strokeCount?`
+- `Card`: estado FSRS por usuario y por (entrada, tipo de ejercicio).
+- `Lesson`: Markdown/MDX por idioma (la gramática es lo que cambia entre idiomas).
+- Cada idioma tiene un **adaptador** que sabe generar sus ejercicios; el motor (tarjetas, audio, progreso, FSRS) es común.
+## MVP (en este orden)
+ 
+1. Auth con Supabase + selector de idioma.
+2. **Chino HSK 1**: tarjetas carácter → pinyin/significado y significado → carácter, con audio.
+3. **Tonos**: oír una sílaba y elegir el tono; pinyin aceptado con números (`ni3`) o con diacríticos (`nǐ`).
+4. **Escritura**: hanzi-writer en modo quiz para los caracteres de las tarjetas.
+5. **Ruso**: ejercicio de terminaciones ("pon **книга** en prepositivo") generado a partir de `forms` + tarjetas de vocabulario.
+6. Repetición espaciada con FSRS en todo lo anterior.
+Fuera del MVP: lecciones de gramática largas, gamificación, estadísticas, alemán, app nativa (más adelante, Capacitor o PWA).
+ 
+## Reglas de trabajo
+ 
+- **El MVP es pequeño a propósito.** El riesgo de este proyecto es pasarse meses construyendo la herramienta y no estudiar (ya pasó con otro proyecto personal). Regla: no se añade una funcionalidad nueva hasta haber usado lo que ya existe durante unos días. Si una petición se sale del MVP, avisar antes de ponerse con ella.
+- Las respuestas en ruso se comprueban **sin tener en cuenta el acento tónico**: `s.normalize('NFD').replace(/́/g, '').normalize('NFC')`. Ojo: no quitar otras marcas combinantes, que romperían ё y й.
+- Las respuestas en chino aceptan el pinyin con o sin espacios, y con números o diacríticos.
+- Todo debe seguir siendo gratis: si algo necesita un servicio de pago, proponer una alternativa.
+- **Código siempre en inglés**: comentarios, nombres de funciones/variables/archivos, tablas, columnas, políticas RLS, migraciones, mensajes de error internos y de consola, comentarios de `.env`/`.gitignore`. Lo único en español son los textos que ve el usuario en la interfaz.
+ 
