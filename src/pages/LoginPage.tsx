@@ -47,8 +47,8 @@ export function LoginPage() {
   const isSignup = mode === 'signup'
 
   return (
-    <main className="flex min-h-svh items-center justify-center p-4">
-      <Card className="w-full max-w-sm">
+    <main className="flex min-h-dvh justify-center px-4 pt-[max(3rem,env(safe-area-inset-top))] pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:items-center sm:py-8">
+      <Card className="h-fit w-full max-w-sm">
         <CardHeader>
           <CardTitle className="text-2xl">Lango</CardTitle>
           <CardDescription>{isSignup ? 'Crea tu cuenta' : 'Inicia sesión para seguir con tu progreso'}</CardDescription>

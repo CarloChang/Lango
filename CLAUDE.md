@@ -63,5 +63,6 @@ Fuera del MVP: lecciones de gramática largas, gamificación, estadísticas, ale
 - Las respuestas en ruso se comprueban **sin tener en cuenta el acento tónico**: `s.normalize('NFD').replace(/́/g, '').normalize('NFC')`. Ojo: no quitar otras marcas combinantes, que romperían ё y й.
 - Las respuestas en chino aceptan el pinyin con o sin espacios, y con números o diacríticos.
 - Todo debe seguir siendo gratis: si algo necesita un servicio de pago, proponer una alternativa.
+- **Mobile first**: se usará sobre todo en el móvil. Los estilos base son los del móvil y se amplían con `sm:`/`md:`/`lg:`. Controles táctiles de 44 px como mínimo (los botones e inputs de shadcn ya están ajustados: grandes por defecto, compactos solo con `pointer-fine`). Respetar las zonas seguras (`env(safe-area-inset-*)`), usar `dvh` en lugar de `vh` y nada de interacciones que solo funcionen con hover. Al añadir componentes nuevos de shadcn, ajustar igual sus tamaños.
 - **Código siempre en inglés**: comentarios, nombres de funciones/variables/archivos, tablas, columnas, políticas RLS, migraciones, mensajes de error internos y de consola, comentarios de `.env`/`.gitignore`. Lo único en español son los textos que ve el usuario en la interfaz.
  

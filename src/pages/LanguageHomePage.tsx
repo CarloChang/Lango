@@ -7,8 +7,8 @@ export function LanguageHomePage() {
   const info = getLanguage(lang)
 
   return (
-    <section className="flex flex-col gap-2 py-6">
-      <h1 className="text-2xl font-semibold">
+    <section className="flex flex-col gap-2">
+      <h1 className="text-xl font-semibold sm:text-2xl">
         {info.name} <span className="text-muted-foreground">{info.native}</span>
       </h1>
       {/* MVP step 2: flashcards go here. */}
