@@ -22,7 +22,7 @@ Valen para todos los idiomas (chino ahora, ruso después, alemán algún día).
 4. **Gramática con nombres que conocemos.** Se parte de lo que se haría en español y se explica cómo lo hace el chino. Por ejemplo, "tiempos verbales": el chino no conjuga, usa marcas de aspecto y palabras de tiempo (pasado con 了 / 过 / 没, futuro con 要 / 会 / 明天, acción en curso con 在 / 正在). Lo mismo con adjetivos (很 + adjetivo, sin 是), comparativos (比), preguntas, negación, etc.
 5. **De menos a más.** Cada lección usa solo lo ya visto más lo nuevo, y repasa lo anterior en sus ejercicios.
 6. **Frases útiles desde muy pronto.** Saludar, dar las gracias, pedir perdón, decir que no entiendes… aparecen en la Unidad 2 aunque la gramática se explique más tarde.
-7. **Ayudas visuales.** Diagramas propios desde el principio (contorno de los tonos, posición de la lengua, tablas de iniciales y finales). Imágenes de vocabulario (Openverse / Wikimedia / emoji) en una fase posterior.
+7. **Ayudas visuales.** Diagramas propios desde el principio (contorno de los tonos, posición de la lengua, tablas de iniciales y finales). El test piloto de chino ya usa imágenes para reconocer caracteres. Se incorporarán imágenes al vocabulario lección a lección.
 
 ## Reglas del curso (decididas)
 
@@ -63,6 +63,7 @@ Un motor común; cada ejercicio es un objeto tipado y se corrige solo.
 | Tonos | Ya existe | Generado |
 | Escribir pinyin | Oyes y escribes `ni3 hao3` | Generado |
 | Elección múltiple | ¿Qué significa 你好? | Generado desde el vocabulario |
+| Imagen y elección | Ves una flor y eliges 花 | Escrito a mano para el test piloto |
 | Escuchar y elegir | Oyes una palabra, eliges el carácter | Generado + audio |
 | Emparejar | 4 caracteres ↔ 4 significados | Generado |
 | Ordenar la frase | 我 / 是 / 学生 → 我是学生 | Escrito a mano por lección |
@@ -121,7 +122,7 @@ Sin caracteres hasta la última lección. Todo con audio y comparando con el esp
 8. **Cambios de tono**: 3.º + 3.º, 不 y 一.
 9. **Primer contacto con los caracteres**: trazos básicos, orden de trazos, qué es un radical.
 
-Test de la Unidad 1: escuchar y elegir, tonos, escribir pinyin.
+Test de la Unidad 1 disponible: 16 ejercicios de escucha, tonos, cambios de tono, pinyin escrito, parejas y reconocimiento de caracteres con imágenes. Cubre ejemplos ya vistos en la unidad. La nota se desglosa por tema al terminar. Las cuatro imágenes de práctica se generaron para Lango y se guardan en `public/images/zh/unit-01/`.
 
 ### Unidades siguientes (HSK 1, se ajustan al escribirlas)
 
@@ -163,20 +164,22 @@ Cada fase termina con: **usarla unos días** → anotar fallos → siguiente.
 - [x] Glosario básico (`content/zh/glossary.ts`).
 - [x] Audio de sílabas y frases de las lecciones (`scripts/build-lesson-audio.mjs`).
 - [x] Tabla `lesson_progress` + sincronización.
-- [x] Contenido: **Unidad 1 completa** (9 lecciones, 73 ejercicios).
+- [x] Contenido: **Unidad 1 completa** (9 lecciones, 75 ejercicios de lección).
+- [x] Selector de tema en la navegación: automático según idioma (rojo en chino, azul en ruso), tema original y selección manual guardada en el navegador.
 - [ ] ~~Las tarjetas pasan a ser Repaso: solo palabras de lecciones completadas.~~ Movido a la Fase 2: la Unidad 1 no introduce vocabulario HSK, así que el filtro dejaría el repaso vacío. Se hace junto con la Unidad 2.
 
 ### Fase 2: Ejercicios variados y frases básicas
 - [ ] El Repaso solo usa las palabras de las lecciones completadas (con opción de "modo libre" con todo HSK 1).
-- [ ] Motor de ejercicios con tipos: escuchar y elegir pinyin, elección múltiple, escuchar y elegir, emparejar, escribir pinyin.
+- [x] Motor de ejercicios con escucha, elección múltiple, imágenes, parejas y pinyin escrito. Probado en el piloto de chino.
 - [ ] Ejercicios escritos a mano: ordenar frase, completar hueco, traducir con bloques.
 - [ ] Frases de Tatoeba para HSK 1 (script en `scripts/`), con audio pregenerado.
 - [ ] Contenido: Unidades 2–3.
 
 ### Fase 3: Tests
-- [ ] Test de unidad con nota (80 % para superarla).
+- [x] Piloto del test de la Unidad 1 de chino con nota (80 % para superar el test). Guarda la mejor nota en el progreso existente con el identificador `zh-u1-test`.
+- [ ] Ampliar los tests a las próximas unidades e incorporar variantes de las preguntas en cada intento.
 - [ ] Test de repaso mixto (todo lo visto, para ver si se ha olvidado).
-- [ ] Tabla `test_attempts`.
+- [ ] Tabla `test_attempts` para el historial y el detalle de las respuestas por intento.
 - [ ] Contenido: Unidades 4–7.
 
 ### Fase 4: Progreso

@@ -9,9 +9,9 @@ import { playFile, say } from '@/lib/speech'
 import { cn } from '@/lib/utils'
 import { useExerciseAudio } from '@/study/useExerciseAudio'
 
-type ChoiceLike = Extract<LessonExercise, { type: 'choice' | 'listen-choose' | 'listen-word' }>
+type ChoiceLike = Extract<LessonExercise, { type: 'choice' | 'image-choice' | 'listen-choose' | 'listen-word' }>
 
-type Props = { exercise: ChoiceLike; lang: Lang; onDone: (correct: boolean) => void }
+type Props = { exercise: ChoiceLike; lang: Lang; onDone: (correct: boolean | null) => void }
 
 /** Display order of the options: text questions are shuffled so the answer's position can't be memorised. */
 function optionOrder(exercise: ChoiceLike): number[] {
@@ -33,7 +33,9 @@ function play(exercise: ChoiceLike, lang: Lang) {
 export function ChoiceExercise({ exercise, lang, onDone }: Props) {
   const [picked, setPicked] = useState<number | null>(null)
   const [order] = useState(() => optionOrder(exercise))
-  const listening = exercise.type !== 'choice'
+  const [imageFailed, setImageFailed] = useState(false)
+  const listening = exercise.type === 'listen-choose' || exercise.type === 'listen-word'
+  const visual = exercise.type === 'image-choice'
   const answered = picked !== null
   const correct = picked === exercise.answer
   // Listening questions can't be answered until the audio has actually played.
@@ -46,12 +48,30 @@ export function ChoiceExercise({ exercise, lang, onDone }: Props) {
   return (
     <ExerciseLayout
       actions={
-        <Button size="lg" className="w-full" disabled={!answered} onClick={() => onDone(correct)}>
-          Continuar
-        </Button>
+        listening && audio.failed && !audio.heard ? (
+          <Button size="lg" variant="outline" className="w-full" onClick={() => onDone(null)}>
+            Saltar por falta de audio
+          </Button>
+        ) : (
+          <Button size="lg" className="w-full" disabled={!answered} onClick={() => onDone(correct)}>
+            Continuar
+          </Button>
+        )
       }
     >
       <p className="max-w-md text-lg font-medium">{prompt}</p>
+      {visual && (
+        imageFailed ? (
+          <p className="w-full max-w-sm rounded-xl border bg-card p-4 text-sm">{exercise.image.alt}</p>
+        ) : (
+          <img
+            src={exercise.image.src}
+            alt={exercise.image.alt}
+            onError={() => setImageFailed(true)}
+            className="aspect-[3/2] w-full max-w-sm rounded-xl border bg-muted object-cover"
+          />
+        )
+      )}
       {listening && (
         <Button
           type="button"
@@ -69,8 +89,8 @@ export function ChoiceExercise({ exercise, lang, onDone }: Props) {
       )}
 
       <div
-        className={cn('grid w-full max-w-md gap-2', listening && exercise.options.length <= 4 && 'grid-cols-2')}
-        role="radiogroup"
+        className={cn('grid w-full max-w-md gap-2', (listening || visual) && exercise.options.length <= 4 && 'grid-cols-2')}
+        role="group"
         aria-label="Opciones"
       >
         {order.map((i) => {
@@ -81,8 +101,8 @@ export function ChoiceExercise({ exercise, lang, onDone }: Props) {
             <button
               key={option}
               type="button"
-              role="radio"
-              aria-checked={isPicked}
+              aria-pressed={isPicked}
+              lang={visual && lang === 'zh' ? 'zh-CN' : undefined}
               disabled={answered || !audio.heard}
               onClick={() => setPicked(i)}
               className={cn(
@@ -90,6 +110,7 @@ export function ChoiceExercise({ exercise, lang, onDone }: Props) {
                 'hover:bg-accent active:bg-accent focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none',
                 'disabled:cursor-default disabled:hover:bg-transparent',
                 listening && 'text-xl',
+                visual && 'font-hanzi text-2xl',
                 answered && isAnswer && 'border-emerald-500 bg-emerald-50 text-emerald-900 disabled:hover:bg-emerald-50',
                 answered && isPicked && !isAnswer && 'border-red-500 bg-red-50 text-red-900 disabled:hover:bg-red-50',
               )}

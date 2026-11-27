@@ -12,6 +12,8 @@ export type LessonExercise =
   | { type: 'listen-word'; text: string; options: string[]; answer: number; prompt?: string; explanation?: string }
   /** Plain multiple choice. */
   | { type: 'choice'; prompt: string; options: string[]; answer: number; explanation?: string }
+  | { type: 'image-choice'; prompt: string; image: { src: string; alt: string }; options: string[]; answer: number; explanation: string }
+  | { type: 'match'; prompt: string; pairs: { left: string; right: string }[]; explanation: string }
   /** Trace a character with its outline shown. */
   | { type: 'stroke'; char: string; prompt?: string }
   /**
@@ -19,6 +21,8 @@ export type LessonExercise =
    * final punctuation and, in Russian, stress marks and ё/е.
    */
   | { type: 'type'; prompt: string; answers: string[]; hint?: string; explanation?: string }
+  /** Pinyin answers are stored with numbered tones, including neutral tone. */
+  | { type: 'pinyin'; prompt: string; answers: string[]; hint?: string; explanation: string }
 
 export type Lesson = {
   id: string
@@ -35,6 +39,10 @@ export type Unit = {
   title: string
   description: string
   lessons: Lesson[]
+  test?: {
+    id: string
+    exercises: (LessonExercise & { topic: string })[]
+  }
 }
 
 export type Course = {

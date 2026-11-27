@@ -6,10 +6,11 @@ import { Input } from '@/components/ui/input'
 import { answerMatches } from '@/course/answers'
 import type { LessonExercise } from '@/course/types'
 import type { Lang } from '@/lib/languages'
+import { numberedToMarked, pinyinMatches } from '@/lib/pinyin'
 import { cn } from '@/lib/utils'
 
 type Props = {
-  exercise: Extract<LessonExercise, { type: 'type' }>
+  exercise: Extract<LessonExercise, { type: 'type' | 'pinyin' }>
   lang: Lang
   onDone: (correct: boolean) => void
 }
@@ -23,11 +24,14 @@ export function TypeExercise({ exercise, lang, onDone }: Props) {
   const [value, setValue] = useState('')
   const [result, setResult] = useState<boolean | null>(null)
   const answered = result !== null
+  const pinyin = exercise.type === 'pinyin'
+  const answer = pinyin ? numberedToMarked(exercise.answers[0]) : exercise.answers[0]
+  const keyboardHint = pinyin ? 'Puedes usar números o tildes para los tonos.' : KEYBOARD_HINT[lang]
 
   function check(e?: FormEvent) {
     e?.preventDefault()
     if (answered || value.trim() === '') return
-    setResult(answerMatches(lang, value, exercise.answers))
+    setResult(pinyin ? pinyinMatches(value, exercise.answers) : answerMatches(lang, value, exercise.answers))
   }
 
   return (
@@ -50,7 +54,7 @@ export function TypeExercise({ exercise, lang, onDone }: Props) {
       <form onSubmit={check} className="flex w-full max-w-md flex-col gap-2 text-left">
         <Input
           aria-label="Tu respuesta"
-          lang={lang}
+          lang={pinyin ? 'zh-Latn' : lang}
           value={value}
           onChange={(e) => setValue(e.target.value)}
           autoCapitalize="off"
@@ -63,7 +67,7 @@ export function TypeExercise({ exercise, lang, onDone }: Props) {
             answered && (result ? 'border-emerald-500 bg-emerald-50' : 'border-red-500 bg-red-50'),
           )}
         />
-        {KEYBOARD_HINT[lang] && !answered && <p className="text-xs text-muted-foreground">{KEYBOARD_HINT[lang]}</p>}
+        {keyboardHint && !answered && <p className="text-xs text-muted-foreground">{keyboardHint}</p>}
       </form>
 
       {answered && (
@@ -74,7 +78,7 @@ export function TypeExercise({ exercise, lang, onDone }: Props) {
           </p>
           {!result && (
             <p className="mt-1 text-foreground">
-              Respuesta: <span lang={lang} className="font-semibold">{exercise.answers[0]}</span>
+              Respuesta: <span lang={pinyin ? 'zh-Latn' : lang} className="font-semibold">{answer}</span>
             </p>
           )}
           {exercise.explanation && <p className="mt-1 text-foreground">{exercise.explanation}</p>}

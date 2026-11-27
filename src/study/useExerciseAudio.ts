@@ -18,13 +18,16 @@ export function useExerciseAudio(key: string, play: () => Promise<boolean>, enab
   const [heard, setHeard] = useState(!enabled)
   const [failed, setFailed] = useState(false)
   const playRef = useRef(play)
+  const request = useRef({ id: 0 })
 
   useEffect(() => {
     playRef.current = play
   })
 
   const run = useCallback(async (fromTap: boolean) => {
+    const id = ++request.current.id
     const ok = await playRef.current()
+    if (id !== request.current.id) return
     if (ok) {
       setHeard(true)
       setFailed(false)
@@ -35,7 +38,11 @@ export function useExerciseAudio(key: string, play: () => Promise<boolean>, enab
   }, [])
 
   useEffect(() => {
+    const playback = request.current
     if (enabled) void run(false)
+    return () => {
+      playback.id++
+    }
   }, [key, enabled, run])
 
   return { heard, failed, play: () => void run(true) }

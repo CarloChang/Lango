@@ -136,3 +136,23 @@
     @apply font-sans;
     }
 }
+
+:root[data-course-theme="zh"] {
+  --background: #fffaf8;
+  --primary: #a42635;
+  --primary-foreground: #fff;
+  --accent: #f9e7e5;
+  --accent-foreground: #68212a;
+  --border: #e5d3d0;
+  --ring: #a42635;
+}
+
+:root[data-course-theme="ru"] {
+  --background: #f8fafc;
+  --primary: #255181;
+  --primary-foreground: #fff;
+  --accent: #e6eef8;
+  --accent-foreground: #203e62;
+  --border: #d5deeb;
+  --ring: #255181;
+}

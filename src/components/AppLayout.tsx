@@ -1,6 +1,7 @@
 import { LogOut } from 'lucide-react'
 import { Link, Outlet } from 'react-router'
 import { useAuth } from '@/auth/auth-context'
+import { ThemePicker } from '@/components/ThemePicker'
 import { Button } from '@/components/ui/button'
 import { useCardSync } from '@/study/useCardSync'
 
@@ -14,11 +15,12 @@ export function AppLayout() {
       {/* Compact sticky header; safe-area padding keeps it clear of the notch. */}
       <header className="sticky top-0 z-10 border-b bg-background/95 pt-[env(safe-area-inset-top)] backdrop-blur supports-backdrop-filter:bg-background/80">
         <div className="mx-auto flex h-14 max-w-3xl items-center justify-between gap-3 pr-[max(0.5rem,env(safe-area-inset-right))] pl-[max(1rem,env(safe-area-inset-left))] sm:px-6">
-          <Link to="/" className="-ml-2 flex h-11 items-center px-2 text-lg font-semibold">
+          <Link to="/" className="-ml-2 flex h-11 shrink-0 items-center px-2 text-lg font-semibold text-primary">
             Lango
           </Link>
           <div className="flex min-w-0 items-center gap-1 sm:gap-3">
             <span className="truncate text-sm text-muted-foreground">{name}</span>
+            <ThemePicker />
             <Button variant="ghost" onClick={signOut} aria-label="Cerrar sesión">
               <LogOut />
               <span className="hidden sm:inline">Salir</span>

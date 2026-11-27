@@ -74,9 +74,12 @@ export function LanguageHomePage() {
 
   return (
     <div className="flex flex-col gap-6">
-      <h1 className="text-xl font-semibold sm:text-2xl">
-        {info.name} <span className="text-muted-foreground">{info.native}</span>
-      </h1>
+      <header className="flex items-center justify-between gap-4 rounded-2xl border bg-accent px-5 py-5 text-accent-foreground sm:px-7">
+        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{info.name}</h1>
+        <span lang={lang === 'zh' ? 'zh-CN' : lang} className={cn('shrink-0 text-lg font-medium', lang === 'zh' && 'font-hanzi')}>
+          {info.native}
+        </span>
+      </header>
       {/* Only matters when some words fall back to the device voice. */}
       {adapter && adapter.entries.some((e) => e.audio.length === 0) && <VoiceWarning lang={lang} />}
 

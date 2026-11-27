@@ -1,5 +1,6 @@
 import type { Course } from '@/course/types'
 import { unit1Exercises } from './unit-01/exercises'
+import { unit1Test } from './unit-01/test'
 
 const unit1Lessons = [
   { slug: 'l1', file: '01-como-funciona', title: 'Cómo funciona el chino', summary: 'Caracteres, pinyin y tonos.' },
@@ -23,6 +24,7 @@ export const zhCourse: Course = {
       id: 'zh-u1',
       title: 'Leer y pronunciar',
       description: 'Pinyin y tonos: cómo suena el chino antes de los caracteres.',
+      test: unit1Test,
       lessons: unit1Lessons.map(({ slug, file, title, summary }) => {
         const id = `zh-u1-${slug}`
         const theory = theories[`./unit-01/${file}.mdx`]

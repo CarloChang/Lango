@@ -5,9 +5,7 @@ import { Link, Navigate, useParams } from 'react-router'
 import { toast } from 'sonner'
 import { useAuth } from '@/auth/auth-context'
 import { Button } from '@/components/ui/button'
-import { ChoiceExercise } from '@/course/exercises/ChoiceExercise'
-import { StrokeExercise } from '@/course/exercises/StrokeExercise'
-import { TypeExercise } from '@/course/exercises/TypeExercise'
+import { CoursePractice, type PracticeOutcome } from '@/course/CoursePractice'
 import { mdxComponents } from '@/course/mdx/components'
 import { CourseContext } from '@/course/mdx/context'
 import { nextLesson, saveLessonResult } from '@/course/progress'
@@ -52,51 +50,6 @@ function Theory({ lesson, onPractice }: { lesson: Lesson; onPractice: () => void
   )
 }
 
-type Outcome = { score: number; skipped: number }
-
-function Practice({ lesson, lang, onFinish }: { lesson: Lesson; lang: Lang; onFinish: (outcome: Outcome) => void }) {
-  const [index, setIndex] = useState(0)
-  const [results, setResults] = useState<(boolean | null)[]>([])
-  const exercise = lesson.exercises[index]
-  const total = lesson.exercises.length
-
-  function done(correct: boolean | null) {
-    // null = could not be done (e.g. stroke data offline). It counts as not done, so a lesson
-    // can't be passed without its exercises; the result screen says to repeat it online.
-    const next = [...results, correct]
-    setResults(next)
-    if (index + 1 < total) setIndex(index + 1)
-    else onFinish({ score: next.filter((r) => r === true).length / total, skipped: next.filter((r) => r === null).length })
-  }
-
-  return (
-    <>
-      <div className="flex items-center gap-3 pb-2">
-        <div
-          className="h-1.5 flex-1 overflow-hidden rounded-full bg-muted"
-          role="progressbar"
-          aria-label="Progreso de la práctica"
-          aria-valuemin={0}
-          aria-valuemax={total}
-          aria-valuenow={index}
-        >
-          <div className="h-full rounded-full bg-primary transition-[width]" style={{ width: `${(index / total) * 100}%` }} />
-        </div>
-        <span className="text-xs text-muted-foreground tabular-nums">
-          {index + 1}/{total}
-        </span>
-      </div>
-      {exercise.type === 'stroke' ? (
-        <StrokeExercise key={index} exercise={exercise} onDone={done} />
-      ) : exercise.type === 'type' ? (
-        <TypeExercise key={index} exercise={exercise} lang={lang} onDone={done} />
-      ) : (
-        <ChoiceExercise key={index} exercise={exercise} lang={lang} onDone={done} />
-      )}
-    </>
-  )
-}
-
 function Result({
   course,
   lesson,
@@ -106,7 +59,7 @@ function Result({
 }: {
   course: Course
   lesson: Lesson
-  outcome: Outcome
+  outcome: PracticeOutcome
   onRetry: () => void
   onReread: () => void
 }) {
@@ -127,8 +80,8 @@ function Result({
       </p>
       {skipped > 0 && (
         <p className="max-w-sm rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
-          {skipped === 1 ? 'Un ejercicio no se pudo hacer' : `${skipped} ejercicios no se pudieron hacer`} sin conexión y
-          cuentan como no hechos. Repite la práctica con internet para completarla.
+          {skipped === 1 ? 'Quedó 1 ejercicio sin hacer.' : `Quedaron ${skipped} ejercicios sin hacer.`}{' '}
+          Los ejercicios omitidos cuentan en la nota.
         </p>
       )}
       <div className="flex w-full max-w-sm flex-col gap-2">
@@ -171,7 +124,7 @@ function LessonFlow({
   userId: string
 }) {
   const [step, setStep] = useState<Step>('theory')
-  const [outcome, setOutcome] = useState<Outcome>({ score: 0, skipped: 0 })
+  const [outcome, setOutcome] = useState<PracticeOutcome>({ score: 0, skipped: 0, results: [] })
   const [attempt, setAttempt] = useState(0)
   const context = useMemo(() => ({ lang, glossary }), [lang, glossary])
 
@@ -179,7 +132,7 @@ function LessonFlow({
     window.scrollTo({ top: 0 })
   }, [step])
 
-  async function save(result: Outcome) {
+  async function save(result: PracticeOutcome) {
     try {
       await saveLessonResult(userId, lang, lesson.id, result.score)
     } catch (error) {
@@ -193,7 +146,7 @@ function LessonFlow({
     }
   }
 
-  async function finish(result: Outcome) {
+  async function finish(result: PracticeOutcome) {
     setOutcome(result)
     await save(result)
     setStep('result')
@@ -202,7 +155,7 @@ function LessonFlow({
   return (
     <CourseContext.Provider value={context}>
       {step === 'theory' && <Theory lesson={lesson} onPractice={() => setStep('practice')} />}
-      {step === 'practice' && <Practice key={attempt} lesson={lesson} lang={lang} onFinish={finish} />}
+      {step === 'practice' && <CoursePractice key={attempt} exercises={lesson.exercises} lang={lang} onFinish={finish} />}
       {step === 'result' && (
         <Result
           course={course}

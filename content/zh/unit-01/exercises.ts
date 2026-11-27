@@ -224,6 +224,12 @@ export const unit1Exercises: Record<string, LessonExercise[]> = {
       options: ['Marca un tono', 'Separa dos sílabas que se podrían leer como una', 'Indica que es un nombre propio'],
       answer: 1,
     },
+    {
+      type: 'pinyin',
+      prompt: 'Escribe el pinyin de 去, que se pronuncia con ü y cuarto tono.',
+      answers: ['qu4'],
+      explanation: 'Se escribe qù. Tras q, los dos puntos de la ü se omiten.',
+    },
   ],
 
   'zh-u1-l8': [
@@ -294,6 +300,17 @@ export const unit1Exercises: Record<string, LessonExercise[]> = {
       prompt: '吃 (comer) y 喝 (beber) tienen el radical 口. ¿Qué significa?',
       options: ['Agua', 'Boca', 'Persona'],
       answer: 1,
+    },
+    {
+      type: 'match',
+      prompt: 'Empareja cada radical con su pista de significado.',
+      pairs: [
+        { left: '女', right: 'Mujer' },
+        { left: '口', right: 'Boca' },
+        { left: '氵', right: 'Agua' },
+        { left: '亻', right: 'Persona' },
+      ],
+      explanation: '女 aparece en 妈, 口 en 吃, 氵 en 河 y 亻 en 你.',
     },
   ],
 }
