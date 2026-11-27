@@ -22,10 +22,24 @@ export type CardRow = {
   dirty: 0 | 1
 }
 
+/** Local copy of a row of public.lesson_progress. */
+export type LessonProgressRow = {
+  user_id: string
+  lesson_id: string
+  lang: Lang
+  best_score: number
+  last_score: number
+  attempts: number
+  completed_at: string | null
+  updated_at: string
+  dirty: 0 | 1
+}
+
 type MetaRow = { key: string; value: string }
 
 class LangoDb extends Dexie {
   cards!: Table<CardRow, [string, string, string]>
+  lessonProgress!: Table<LessonProgressRow, [string, string]>
   meta!: EntityTable<MetaRow, 'key'>
 
   constructor() {
@@ -33,6 +47,9 @@ class LangoDb extends Dexie {
     this.version(1).stores({
       cards: '[user_id+entry_id+exercise], [user_id+lang], [user_id+lang+exercise], dirty',
       meta: 'key',
+    })
+    this.version(2).stores({
+      lessonProgress: '[user_id+lesson_id], [user_id+lang], dirty',
     })
   }
 }

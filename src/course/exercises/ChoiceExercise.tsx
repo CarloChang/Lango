@@ -1,0 +1,113 @@
+import { useEffect, useState } from 'react'
+import { Check, Volume2, X } from 'lucide-react'
+import { ExerciseLayout } from '@/components/ExerciseLayout'
+import { Button } from '@/components/ui/button'
+import { syllableAudioUrl, textAudioUrl } from '@/course/audio'
+import type { LessonExercise } from '@/course/types'
+import type { Lang } from '@/lib/languages'
+import { playFile, say } from '@/lib/speech'
+import { cn } from '@/lib/utils'
+
+type ChoiceLike = Extract<LessonExercise, { type: 'choice' | 'listen-choose' | 'listen-word' }>
+
+type Props = { exercise: ChoiceLike; lang: Lang; onDone: (correct: boolean) => void }
+
+/** Display order of the options: text questions are shuffled so the answer's position can't be memorised. */
+function optionOrder(exercise: ChoiceLike): number[] {
+  const order = exercise.options.map((_, i) => i)
+  if (exercise.type === 'listen-choose') return order // syllable sets read best in tone order
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[order[i], order[j]] = [order[j], order[i]]
+  }
+  return order
+}
+
+function play(exercise: ChoiceLike, lang: Lang) {
+  if (exercise.type === 'listen-choose') return playFile(syllableAudioUrl(lang, exercise.audio))
+  if (exercise.type === 'listen-word') return say(exercise.text, lang, textAudioUrl(lang, exercise.text))
+  return Promise.resolve(true)
+}
+
+export function ChoiceExercise({ exercise, lang, onDone }: Props) {
+  const [picked, setPicked] = useState<number | null>(null)
+  const [order] = useState(() => optionOrder(exercise))
+  const listening = exercise.type !== 'choice'
+  const answered = picked !== null
+  const correct = picked === exercise.answer
+
+  useEffect(() => {
+    if (exercise.type !== 'choice') void play(exercise, lang)
+  }, [exercise, lang])
+
+  const prompt =
+    exercise.prompt ?? (exercise.type === 'listen-choose' ? 'Escucha: ¿qué sílaba es?' : 'Escucha y elige')
+
+  return (
+    <ExerciseLayout
+      actions={
+        <Button size="lg" className="w-full" disabled={!answered} onClick={() => onDone(correct)}>
+          Continuar
+        </Button>
+      }
+    >
+      <p className="max-w-md text-lg font-medium">{prompt}</p>
+      {listening && (
+        <Button
+          type="button"
+          variant="outline"
+          size="icon-lg"
+          className="size-16 rounded-full"
+          aria-label="Volver a escuchar"
+          onClick={() => void play(exercise, lang)}
+        >
+          <Volume2 className="size-6" />
+        </Button>
+      )}
+
+      <div
+        className={cn('grid w-full max-w-md gap-2', listening && exercise.options.length <= 4 && 'grid-cols-2')}
+        role="radiogroup"
+        aria-label="Opciones"
+      >
+        {order.map((i) => {
+          const option = exercise.options[i]
+          const isAnswer = i === exercise.answer
+          const isPicked = i === picked
+          return (
+            <button
+              key={option}
+              type="button"
+              role="radio"
+              aria-checked={isPicked}
+              disabled={answered}
+              onClick={() => setPicked(i)}
+              className={cn(
+                'flex min-h-12 items-center justify-center gap-2 rounded-xl border px-4 py-3 text-base transition-colors',
+                'hover:bg-accent active:bg-accent focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none',
+                'disabled:cursor-default disabled:hover:bg-transparent',
+                listening && 'text-xl',
+                answered && isAnswer && 'border-emerald-500 bg-emerald-50 text-emerald-900 disabled:hover:bg-emerald-50',
+                answered && isPicked && !isAnswer && 'border-red-500 bg-red-50 text-red-900 disabled:hover:bg-red-50',
+              )}
+            >
+              {answered && isAnswer && <Check className="size-4 shrink-0" aria-hidden />}
+              {answered && isPicked && !isAnswer && <X className="size-4 shrink-0" aria-hidden />}
+              {option}
+            </button>
+          )
+        })}
+      </div>
+
+      {answered && (
+        <p
+          role="status"
+          className={cn('max-w-md text-sm', correct ? 'text-emerald-800' : 'text-red-800')}
+        >
+          <span className="font-semibold">{correct ? '¡Correcto!' : 'No era esa.'}</span>
+          {exercise.explanation && <span className="text-foreground"> {exercise.explanation}</span>}
+        </p>
+      )}
+    </ExerciseLayout>
+  )
+}

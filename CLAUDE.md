@@ -39,6 +39,13 @@ Web interactiva para aprender y repasar idiomas con audio, imágenes y repetici�
 - Los volcados grandes van en `data/raw/` (**en `.gitignore`**). Los scripts generan semillas JSON pequeñas en `data/seed/`, que sí van al repo.
 - Ya existe `scripts/build-seed.mjs`: Node sin dependencias, lee el JSONL de kaikki (también `.gz`) y la lista `scripts/words-ru-a1.tsv` (438 palabras A1, curadas a mano) y genera `seed-ru-a1.json`. Se ha probado solo con datos de ejemplo: en la primera ejecución con el volcado real hay que revisar el aviso de palabras no encontradas y comprobar que `gender`/`aspect` se extraen bien de `head_templates`.
 - `scripts/build-seed-zh.mjs` (Node sin dependencias) genera `data/seed/seed-zh-hsk1.json` a partir de la banda 1 de HSK 3.0 de `complete-hsk-vocabulary` (506 palabras, ordenadas por frecuencia; pinyin y significados ya vienen de CC-CEDICT, así que no hace falta el volcado de CEDICT). Si falta el JSON de origen, lo descarga en `data/raw/`. Las palabras con varias lecturas se resuelven con una heurística y una lista `OVERRIDES` a mano: si una palabra sale con la lectura equivocada, añadirla ahí.
+## Curso (lecciones)
+
+- Contenido en `content/<lang>/`: `course.ts` (unidades y lecciones), `glossary.ts`, y por unidad los `.mdx` de teoría y un `exercises.ts`. Tipos en `src/course/types.ts`.
+- La teoría es MDX con componentes propios (registrados en `src/course/mdx/components.tsx`): `<Say p="ma3" />` (sílaba con audio), `<SayRow items="ma1 ma2" />`, `<SayWord w="你好" p="nǐ hǎo" t="hola" />`, `<Term id="tono">` (glosario), `<Note kind="tip|trap">`, `<ToneChart />`, `<StrokeDemo char="人" />`. Un componente nuevo hay que registrarlo ahí o la lección falla al cargar.
+- Tras añadir o cambiar lecciones: `node scripts/build-lesson-audio.mjs zh` genera el audio de sílabas (`public/audio/zh/syl/`) y de palabras/frases que falten (`--dry` para ver qué carácter usa cada sílaba).
+- Progreso en `lesson_progress` (Supabase) + `db.lessonProgress` (Dexie), sincronizado por `syncUserData` en `src/lib/sync.ts`.
+
 ## Modelo de datos (agnóstico del idioma)
  
 - `Entry`: `id` (`lang:lemma:pos`), `lang`, `lemma`, `level`, `topic`, `pos`, `glosses[]`, `audio[]`, `image?` y un bloque específico por idioma:
@@ -55,11 +62,15 @@ Web interactiva para aprender y repasar idiomas con audio, imágenes y repetici�
 4. **Escritura**: hanzi-writer en modo quiz para los caracteres de las tarjetas.
 5. **Ruso**: ejercicio de terminaciones ("pon **книга** en prepositivo") generado a partir de `forms` + tarjetas de vocabulario.
 6. Repetición espaciada con FSRS en todo lo anterior.
-Fuera del MVP: lecciones de gramática largas, gamificación, estadísticas, alemán, app nativa (más adelante, Capacitor o PWA).
+Pasos 1–4 y 6 hechos para chino (tarjetas, tonos, escritura, FSRS, audio pregenerado).
+
+**Ampliación (decidida por Carlo):** las tarjetas solas no bastan para empezar desde cero. El plan pasa a ser un curso con unidades, lecciones con teoría, ejercicios variados, tests y una página de progreso. Ver **[docs/ROADMAP.md](docs/ROADMAP.md)**: es la fuente de verdad del alcance y de las fases. Las tarjetas actuales pasan a ser el "Repaso" del curso.
+
+Sigue fuera: gamificación (puntos, ligas), alemán, app nativa (más adelante, Capacitor o PWA).
  
 ## Reglas de trabajo
  
-- **El MVP es pequeño a propósito.** El riesgo de este proyecto es pasarse meses construyendo la herramienta y no estudiar (ya pasó con otro proyecto personal). Regla: no se añade una funcionalidad nueva hasta haber usado lo que ya existe durante unos días. Si una petición se sale del MVP, avisar antes de ponerse con ella.
+- **Fases cortas a propósito.** El riesgo de este proyecto es pasarse meses construyendo la herramienta y no estudiar (ya pasó con otro proyecto personal). Regla: se trabaja por las fases de `docs/ROADMAP.md`; cada fase deja algo usable y se usa unos días antes de empezar la siguiente. El contenido (lecciones) va por delante del código. Si una petición se sale de la fase actual, avisar antes de ponerse con ella.
 - Las respuestas en ruso se comprueban **sin tener en cuenta el acento tónico**: `s.normalize('NFD').replace(/́/g, '').normalize('NFC')`. Ojo: no quitar otras marcas combinantes, que romperían ё y й.
 - Las respuestas en chino aceptan el pinyin con o sin espacios, y con números o diacríticos.
 - Todo debe seguir siendo gratis: si algo necesita un servicio de pago, proponer una alternativa.

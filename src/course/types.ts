@@ -1,0 +1,47 @@
+import type { MDXContent } from 'mdx/types'
+import type { Lang } from '@/lib/languages'
+
+/**
+ * Practice exercises written by hand for each lesson. Syllables use numbered pinyin
+ * ('ma3'); their audio lives in /audio/<lang>/syl/ (see scripts/build-lesson-audio.mjs).
+ */
+export type LessonExercise =
+  /** Hear a syllable and pick what was said. */
+  | { type: 'listen-choose'; audio: string; options: string[]; answer: number; prompt?: string; explanation?: string }
+  /** Hear a word or phrase (by its text) and pick what was said. */
+  | { type: 'listen-word'; text: string; options: string[]; answer: number; prompt?: string; explanation?: string }
+  /** Plain multiple choice. */
+  | { type: 'choice'; prompt: string; options: string[]; answer: number; explanation?: string }
+  /** Trace a character with its outline shown. */
+  | { type: 'stroke'; char: string; prompt?: string }
+
+export type Lesson = {
+  id: string
+  title: string
+  summary: string
+  /** Entry ids introduced in this lesson; they join the review once the lesson is done. */
+  words: string[]
+  theory: () => Promise<{ default: MDXContent }>
+  exercises: LessonExercise[]
+}
+
+export type Unit = {
+  id: string
+  title: string
+  description: string
+  lessons: Lesson[]
+}
+
+export type Course = {
+  lang: Lang
+  units: Unit[]
+}
+
+export type GlossaryTerm = {
+  id: string
+  term: string
+  /** One or two sentences, shown when tapping the term in a lesson. */
+  short: string
+}
+
+export const PASS_SCORE = 0.8

@@ -1,6 +1,8 @@
 import { ChevronRight } from 'lucide-react'
 import { Link, Navigate, useParams } from 'react-router'
 import { useAuth } from '@/auth/auth-context'
+import { CoursePath } from '@/course/CoursePath'
+import { getCourse } from '@/course/registry'
 import { getAdapter } from '@/lang/registry'
 import { getLanguage, isLang } from '@/lib/languages'
 import { useHasVoice } from '@/lib/speech'
@@ -68,20 +70,34 @@ export function LanguageHomePage() {
   if (!isLang(lang) || !getLanguage(lang).available) return <Navigate to="/" replace />
   const info = getLanguage(lang)
   const adapter = getAdapter(lang)
+  const course = getCourse(lang)?.course
 
   return (
-    <section className="flex flex-col gap-4">
+    <div className="flex flex-col gap-6">
       <h1 className="text-xl font-semibold sm:text-2xl">
         {info.name} <span className="text-muted-foreground">{info.native}</span>
       </h1>
       {/* Only matters when some words fall back to the device voice. */}
       {(!adapter || adapter.entries.some((e) => e.audio.length === 0)) && <VoiceWarning lang={lang} />}
-      {adapter && session ? (
-        <ModeList adapter={adapter} userId={session.user.id} />
-      ) : (
-        <p className="text-muted-foreground">Todavía no hay ejercicios para este idioma.</p>
+
+      {course && session && <CoursePath course={course} userId={session.user.id} />}
+
+      {adapter && session && (
+        <section aria-labelledby="review-title" className="flex flex-col gap-3">
+          <header>
+            <h2 id="review-title" className="text-lg font-semibold">
+              Repaso
+            </h2>
+            <p className="text-sm text-muted-foreground">
+              Las 506 palabras de HSK 1 con repetición espaciada: vuelven justo antes de que se te olviden.
+            </p>
+          </header>
+          <ModeList adapter={adapter} userId={session.user.id} />
+        </section>
       )}
-      {adapter?.credits && <p className="pt-4 text-xs text-muted-foreground">{adapter.credits}</p>}
-    </section>
+
+      {!course && !adapter && <p className="text-muted-foreground">Todavía no hay contenido para este idioma.</p>}
+      {adapter?.credits && <p className="text-xs text-muted-foreground">{adapter.credits}</p>}
+    </div>
   )
 }

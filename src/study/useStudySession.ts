@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { db } from '@/lib/db'
 import type { Entry } from '@/lib/entry'
 import { reviewCard, type Grade } from '@/lib/srs'
-import { syncCards } from '@/lib/sync'
+import { syncUserData } from '@/lib/sync'
 import { buildQueue, type QueueItem } from './queue'
 import type { StudyMode } from './types'
 
@@ -47,7 +47,7 @@ export function useStudySession<E extends Entry>(mode: StudyMode<E>, entries: E[
         const now = new Date()
         const updated = reviewCard(item.card, grade, now)
         await db.cards.put(updated)
-        void syncCards(userId)
+        void syncUserData(userId)
 
         const comesBack = new Date(updated.due).getTime() - now.getTime() < REQUEUE_WINDOW_MS
         setQueue(comesBack ? [...rest, { ...item, card: updated, isNew: false }] : rest)

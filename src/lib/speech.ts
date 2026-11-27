@@ -38,7 +38,7 @@ function voicesReady(): Promise<void> {
 // without one (e.g. auto-playing the next card).
 let player: HTMLAudioElement | null = null
 
-async function playFile(url: string): Promise<boolean> {
+export async function playFile(url: string): Promise<boolean> {
   if (supported) window.speechSynthesis.cancel()
   player ??= new Audio()
   player.pause()
