@@ -96,5 +96,5 @@ export const zhAdapter: LanguageAdapter<ZhEntry> = {
     [ZH_EXERCISES.writing]: WritingExercise,
   },
   credits:
-    'Diccionario: CC-CEDICT (CC BY-SA 4.0), vía complete-hsk-vocabulary. Trazos: Make Me a Hanzi / hanzi-writer-data (Arphic Public License).',
+    'Diccionario: CC-CEDICT (CC BY-SA 4.0), vía complete-hsk-vocabulary; significados traducidos al español a partir de él. Trazos: Make Me a Hanzi / hanzi-writer-data (Arphic Public License).',
 }

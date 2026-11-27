@@ -5,7 +5,7 @@ Web interactiva para aprender y repasar idiomas con audio, imágenes y repetici�
 ## Usuarios
  
 - Dos usuarios: Carlo (desarrollador) y su novia. Cada uno tiene su propio progreso → **multiusuario desde el principio**.
-- La interfaz va en **español**. Las definiciones de las fuentes vienen en inglés y se dejan así (los dos lo leen bien).
+- La interfaz va en **español**, también los significados de las palabras. Las fuentes (CC-CEDICT) vienen en inglés: las traducciones al español están en `data/i18n/zh-hsk1.es.json` (por carácter) y el script del seed las usa como `glosses`, guardando el inglés en `glossesEn`. Si se añaden palabras, hay que traducirlas ahí (el script avisa de las que faltan).
 ## Prioridad de idiomas
  
 1. **Chino mandarín (simplificado)**: desde cero, lo aprenden los dos juntos. **Es el idioma principal del MVP.**

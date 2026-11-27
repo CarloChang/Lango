@@ -14,6 +14,9 @@ const SOURCE_URL =
   'https://raw.githubusercontent.com/drkameleon/complete-hsk-vocabulary/main/wordlists/exclusive/new/1.json'
 const inputPath = resolve(process.argv[2] ?? `${root}/data/raw/wordlists_exclusive_new_1.json`)
 const outputPath = `${root}/data/seed/seed-zh-hsk1.json`
+// Spanish glosses, keyed by the simplified form. Translated by hand (with AI help) from the
+// CC-CEDICT senses that matter at HSK 1; the English ones are kept in `glossesEn`.
+const spanishPath = `${root}/data/i18n/zh-hsk1.es.json`
 const MAX_GLOSSES = 4
 
 // Manual picks for polyphonic words where the heuristic below chooses the wrong reading.
@@ -117,6 +120,7 @@ function tonesFromNumeric(numeric) {
   })
 }
 
+const spanish = existsSync(spanishPath) ? JSON.parse(readFileSync(spanishPath, 'utf8')) : {}
 const words = await loadSource()
 words.sort((a, b) => a.frequency - b.frequency)
 
@@ -138,7 +142,8 @@ for (const word of words) {
     level: 'hsk1',
     topic: null,
     pos,
-    glosses: (meanings.length > 0 ? meanings : form.meanings).slice(0, MAX_GLOSSES),
+    glosses: spanish[word.simplified] ?? (meanings.length > 0 ? meanings : form.meanings).slice(0, MAX_GLOSSES),
+    glossesEn: (meanings.length > 0 ? meanings : form.meanings).slice(0, MAX_GLOSSES),
     // Filled when scripts/build-audio.mjs has generated the file.
     audio: existsSync(`${root}/public/audio/zh/${audioFileName(word.simplified)}`) ? [audioUrl('zh', word.simplified)] : [],
     simplified: word.simplified,
@@ -152,3 +157,7 @@ for (const word of words) {
 mkdirSync(dirname(outputPath), { recursive: true })
 writeFileSync(outputPath, JSON.stringify(entries, null, 1) + '\n')
 console.log(`Wrote ${entries.length} entries to ${outputPath}`)
+const untranslated = entries.filter((e) => !spanish[e.simplified]).map((e) => e.simplified)
+if (untranslated.length) console.warn(`No Spanish gloss (English used): ${untranslated.join(' ')} — add them to ${spanishPath}`)
+const unused = Object.keys(spanish).filter((w) => !entries.some((e) => e.simplified === w))
+if (unused.length) console.warn(`Spanish glosses for words not in the list: ${unused.join(' ')}`)

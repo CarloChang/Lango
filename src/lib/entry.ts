@@ -7,7 +7,10 @@ type BaseEntry = {
   level: string
   topic: string | null
   pos: string
+  /** Meanings shown to the learner, in Spanish (the interface language). */
   glosses: string[]
+  /** Original dictionary meanings in English, when the source is English. */
+  glossesEn?: string[]
   audio: string[]
   image?: string
 }

@@ -108,7 +108,7 @@ export function WritingExercise({ entry, onAnswer, onSkip }: ExerciseProps<ZhEnt
         <p className="text-2xl">{entry.pinyin}</p>
         <SpeakButton text={entry.simplified} lang="zh" audio={entry.audio[0]} />
       </div>
-      <p lang="en" className="max-w-md text-muted-foreground">
+      <p className="max-w-md text-muted-foreground">
         {entry.glosses.slice(0, 2).join('; ')}
       </p>
       {chars.length > 1 && (

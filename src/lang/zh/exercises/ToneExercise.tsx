@@ -147,7 +147,7 @@ export function ToneExercise({ entry, onAnswer }: ExerciseProps<ZhEntry>) {
               <span className="font-medium">{said}</span> por un cambio de tono.
             </p>
           )}
-          <p lang="en" className="text-sm text-muted-foreground">
+          <p className="text-sm text-muted-foreground">
             {entry.glosses[0]}
           </p>
         </div>

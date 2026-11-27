@@ -19,7 +19,7 @@ function Hanzi({ entry }: { entry: ZhEntry }) {
 
 function Glosses({ entry }: { entry: ZhEntry }) {
   return (
-    <ul lang="en" className="flex max-w-md flex-col gap-1 text-lg">
+    <ul className="flex max-w-md flex-col gap-1 text-lg">
       {entry.glosses.map((gloss) => (
         <li key={gloss}>{gloss}</li>
       ))}
