@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import type { ZhEntry } from '@/lib/entry'
 import { numberedToMarked, pinyinMatches } from '@/lib/pinyin'
-import { speak } from '@/lib/speech'
+import { say } from '@/lib/speech'
 import { Rating } from '@/lib/srs'
 import { cn } from '@/lib/utils'
 import type { ExerciseProps } from '@/study/types'
@@ -31,7 +31,7 @@ export function ToneExercise({ entry, onAnswer }: ExerciseProps<ZhEntry>) {
   const [result, setResult] = useState<boolean | null>(null)
 
   useEffect(() => {
-    void speak(entry.simplified, 'zh')
+    void say(entry.simplified, 'zh', entry.audio[0])
   }, [entry])
 
   const usingTyped = typed.trim() !== ''
@@ -63,7 +63,7 @@ export function ToneExercise({ entry, onAnswer }: ExerciseProps<ZhEntry>) {
       }
     >
       <p className="text-sm text-muted-foreground">Escucha y elige el tono de cada sílaba</p>
-      <SpeakButton text={entry.simplified} lang="zh" label="Volver a escuchar" className="size-16" />
+      <SpeakButton text={entry.simplified} lang="zh" audio={entry.audio[0]} label="Volver a escuchar" className="size-16" />
 
       <div className="flex w-full max-w-md flex-col gap-3">
         {syllables.map((syllable, i) =>

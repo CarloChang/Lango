@@ -7,6 +7,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { audioFileName, audioUrl } from './lib/audio-path.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const SOURCE_URL =
@@ -111,7 +112,8 @@ for (const word of words) {
     topic: null,
     pos,
     glosses: (meanings.length > 0 ? meanings : form.meanings).slice(0, MAX_GLOSSES),
-    audio: [],
+    // Filled when scripts/build-audio.mjs has generated the file.
+    audio: existsSync(`${root}/public/audio/zh/${audioFileName(word.simplified)}`) ? [audioUrl('zh', word.simplified)] : [],
     simplified: word.simplified,
     traditional: form.traditional,
     pinyin: form.transcriptions.pinyin,

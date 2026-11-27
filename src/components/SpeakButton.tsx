@@ -3,22 +3,24 @@ import { Volume2, VolumeX } from 'lucide-react'
 import { toast } from 'sonner'
 import { Button } from '@/components/ui/button'
 import { getLanguage } from '@/lib/languages'
-import { speak, type SpeechLang } from '@/lib/speech'
+import { say, type SpeechLang } from '@/lib/speech'
 import { cn } from '@/lib/utils'
 
 type Props = {
   text: string
   lang: SpeechLang
+  /** Pre-generated recording; falls back to the device voice. */
+  audio?: string
   label?: string
   className?: string
   size?: 'icon' | 'icon-lg'
 }
 
-export function SpeakButton({ text, lang, label = 'Escuchar', className, size = 'icon-lg' }: Props) {
+export function SpeakButton({ text, lang, audio, label = 'Escuchar', className, size = 'icon-lg' }: Props) {
   const [noVoice, setNoVoice] = useState(false)
 
   async function play() {
-    const played = await speak(text, lang)
+    const played = await say(text, lang, audio)
     setNoVoice(!played)
     if (!played) {
       // Fixed id: tapping again replaces the toast instead of stacking copies.

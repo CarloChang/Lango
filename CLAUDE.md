@@ -24,7 +24,7 @@ Web interactiva para aprender y repasar idiomas con audio, imágenes y repetici�
   - `speechSynthesis` para TTS (voces `zh-CN`, `ru-RU`, `de-DE`).
   - `SpeechRecognition` para comprobar la pronunciación de forma aproximada ("¿el reconocedor entendió lo que tocaba?"). No es una evaluación fonética real; no venderlo como tal.
 - **hanzi-writer**: animación del orden de trazos y modo quiz para practicar la escritura de caracteres.
-- Sin VPS. Si hace falta audio de más calidad, se pregenera en el build con un TTS en la nube y se sirve como ficheros estáticos.
+- Sin VPS. El audio de las palabras se pregenera con `scripts/build-audio.mjs [lang]` (voces neuronales de Edge vía `msedge-tts`, sin cuenta; para chino `zh-CN-XiaoxiaoNeural`) en `public/audio/<lang>/` y se guarda la ruta en `Entry.audio`. Los nombres de archivo son los code points en hex (`的` → `7684.mp3`, ver `scripts/lib/audio-path.mjs`). El script salta los archivos que ya existen. La app reproduce el MP3 y, si no hay o falla, usa `speechSynthesis` del dispositivo (`say()` en `src/lib/speech.ts`). Brave en escritorio no trae voces chinas propias, por eso hace falta el MP3.
 ## Fuentes de datos
  
 | Idioma | Fuente | Uso |

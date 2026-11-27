@@ -34,6 +34,34 @@ function voicesReady(): Promise<void> {
   })
 }
 
+// One shared element: on iOS, once it has played inside a tap it may play again
+// without one (e.g. auto-playing the next card).
+let player: HTMLAudioElement | null = null
+
+async function playFile(url: string): Promise<boolean> {
+  if (supported) window.speechSynthesis.cancel()
+  player ??= new Audio()
+  player.pause()
+  player.src = url
+  try {
+    await player.play()
+    return true
+  } catch (error) {
+    // NotAllowedError (autoplay) or a missing/failed file.
+    console.warn('Audio file failed', url, error)
+    return false
+  }
+}
+
+/**
+ * Plays the pre-generated recording when there is one, otherwise the device voice.
+ * Returns false when neither could play.
+ */
+export async function say(text: string, lang: SpeechLang, audioUrl?: string): Promise<boolean> {
+  if (audioUrl && (await playFile(audioUrl))) return true
+  return speak(text, lang)
+}
+
 // Keeps the current utterance referenced: Chrome may garbage-collect it mid-speech.
 let current: SpeechSynthesisUtterance | null = null
 
@@ -43,6 +71,7 @@ let current: SpeechSynthesisUtterance | null = null
  */
 export async function speak(text: string, lang: SpeechLang, rate = 0.85): Promise<boolean> {
   if (!supported) return false
+  player?.pause()
   const synth = window.speechSynthesis
   await voicesReady()
 

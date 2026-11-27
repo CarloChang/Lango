@@ -4,7 +4,7 @@ import { GradeButtons } from '@/components/GradeButtons'
 import { SpeakButton } from '@/components/SpeakButton'
 import { Button } from '@/components/ui/button'
 import type { ZhEntry } from '@/lib/entry'
-import { speak } from '@/lib/speech'
+import { say } from '@/lib/speech'
 import type { ExerciseProps } from '@/study/types'
 
 type Direction = 'char-meaning' | 'meaning-char'
@@ -32,7 +32,7 @@ function Flashcard({ entry, card, onAnswer, direction }: ExerciseProps<ZhEntry> 
 
   function reveal() {
     setRevealed(true)
-    void speak(entry.simplified, 'zh')
+    void say(entry.simplified, 'zh', entry.audio[0])
   }
 
   return (
@@ -54,7 +54,7 @@ function Flashcard({ entry, card, onAnswer, direction }: ExerciseProps<ZhEntry> 
             <>
               <div className="flex items-center gap-3">
                 <p className="text-2xl">{entry.pinyin}</p>
-                <SpeakButton text={entry.simplified} lang="zh" />
+                <SpeakButton text={entry.simplified} lang="zh" audio={entry.audio[0]} />
               </div>
               <Glosses entry={entry} />
             </>
@@ -69,7 +69,7 @@ function Flashcard({ entry, card, onAnswer, direction }: ExerciseProps<ZhEntry> 
               <Hanzi entry={entry} />
               <div className="flex items-center gap-3">
                 <p className="text-2xl">{entry.pinyin}</p>
-                <SpeakButton text={entry.simplified} lang="zh" />
+                <SpeakButton text={entry.simplified} lang="zh" audio={entry.audio[0]} />
               </div>
             </>
           )}

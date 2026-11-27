@@ -106,7 +106,7 @@ export function WritingExercise({ entry, onAnswer, onSkip }: ExerciseProps<ZhEnt
     >
       <div className="flex items-center gap-3">
         <p className="text-2xl">{entry.pinyin}</p>
-        <SpeakButton text={entry.simplified} lang="zh" />
+        <SpeakButton text={entry.simplified} lang="zh" audio={entry.audio[0]} />
       </div>
       <p lang="en" className="max-w-md text-muted-foreground">
         {entry.glosses.slice(0, 2).join('; ')}

@@ -74,7 +74,8 @@ export function LanguageHomePage() {
       <h1 className="text-xl font-semibold sm:text-2xl">
         {info.name} <span className="text-muted-foreground">{info.native}</span>
       </h1>
-      <VoiceWarning lang={lang} />
+      {/* Only matters when some words fall back to the device voice. */}
+      {(!adapter || adapter.entries.some((e) => e.audio.length === 0)) && <VoiceWarning lang={lang} />}
       {adapter && session ? (
         <ModeList adapter={adapter} userId={session.user.id} />
       ) : (
