@@ -7,6 +7,7 @@ export type Database = {
     Tables: {
       cards: {
         Row: {
+          created_at: string
           difficulty: number
           due: string
           entry_id: string
@@ -23,6 +24,7 @@ export type Database = {
           user_id: string
         }
         Insert: {
+          created_at?: string
           difficulty?: number
           due?: string
           entry_id: string
@@ -39,6 +41,7 @@ export type Database = {
           user_id: string
         }
         Update: {
+          created_at?: string
           difficulty?: number
           due?: string
           entry_id?: string

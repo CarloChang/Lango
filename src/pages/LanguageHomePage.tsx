@@ -1,18 +1,86 @@
-import { Navigate, useParams } from 'react-router'
+import { ChevronRight } from 'lucide-react'
+import { Link, Navigate, useParams } from 'react-router'
+import { useAuth } from '@/auth/auth-context'
+import { getAdapter } from '@/lang/registry'
 import { getLanguage, isLang } from '@/lib/languages'
+import { useHasVoice } from '@/lib/speech'
+import { cn } from '@/lib/utils'
+import type { LanguageAdapter } from '@/study/types'
+import { useModeCounts } from '@/study/useModeCounts'
+
+function ModeList({ adapter, userId }: { adapter: LanguageAdapter; userId: string }) {
+  const counts = useModeCounts(adapter, userId)
+
+  return (
+    <ul className="flex flex-col gap-3">
+      {adapter.modes.map((mode) => {
+        const c = counts?.[mode.id]
+        const pending = c ? c.due + c.new : 0
+        return (
+          <li key={mode.id}>
+            <Link
+              to={mode.id}
+              className={cn(
+                'flex min-h-20 items-center gap-4 rounded-xl border p-4 transition-colors',
+                'hover:bg-accent active:bg-accent focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none',
+              )}
+            >
+              <div className="flex min-w-0 flex-1 flex-col gap-1">
+                <span className="font-medium">{mode.title}</span>
+                <span className="text-sm text-muted-foreground">{mode.description}</span>
+                {c && (
+                  <span className="text-sm">
+                    {pending === 0 ? (
+                      <span className="text-muted-foreground">Al día</span>
+                    ) : (
+                      <>
+                        <span className="font-medium text-sky-700">{c.due} para repasar</span>
+                        <span className="text-muted-foreground"> · </span>
+                        <span className="font-medium text-emerald-700">{c.new} nuevas</span>
+                      </>
+                    )}
+                  </span>
+                )}
+              </div>
+              <ChevronRight className="size-5 shrink-0 text-muted-foreground" aria-hidden />
+            </Link>
+          </li>
+        )
+      })}
+    </ul>
+  )
+}
+
+function VoiceWarning({ lang }: { lang: 'zh' | 'ru' | 'de' }) {
+  const hasVoice = useHasVoice(lang)
+  if (hasVoice !== false) return null
+  return (
+    <p className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
+      Este dispositivo no tiene una voz para {getLanguage(lang).name.toLowerCase()}, así que el audio puede no sonar o
+      sonar con acento. En Android: Ajustes → Texto a voz; en iPhone: Ajustes → Accesibilidad → Contenido leído → Voces.
+    </p>
+  )
+}
 
 export function LanguageHomePage() {
   const { lang } = useParams()
+  const { session } = useAuth()
   if (!isLang(lang) || !getLanguage(lang).available) return <Navigate to="/" replace />
   const info = getLanguage(lang)
+  const adapter = getAdapter(lang)
 
   return (
-    <section className="flex flex-col gap-2">
+    <section className="flex flex-col gap-4">
       <h1 className="text-xl font-semibold sm:text-2xl">
         {info.name} <span className="text-muted-foreground">{info.native}</span>
       </h1>
-      {/* MVP step 2: flashcards go here. */}
-      <p className="text-muted-foreground">Todavía no hay ejercicios. Las tarjetas llegan en el siguiente paso.</p>
+      <VoiceWarning lang={lang} />
+      {adapter && session ? (
+        <ModeList adapter={adapter} userId={session.user.id} />
+      ) : (
+        <p className="text-muted-foreground">Todavía no hay ejercicios para este idioma.</p>
+      )}
+      {adapter?.credits && <p className="pt-4 text-xs text-muted-foreground">{adapter.credits}</p>}
     </section>
   )
 }

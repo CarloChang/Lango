@@ -38,7 +38,7 @@ Web interactiva para aprender y repasar idiomas con audio, imágenes y repetici�
  
 - Los volcados grandes van en `data/raw/` (**en `.gitignore`**). Los scripts generan semillas JSON pequeñas en `data/seed/`, que sí van al repo.
 - Ya existe `scripts/build-seed.mjs`: Node sin dependencias, lee el JSONL de kaikki (también `.gz`) y la lista `scripts/words-ru-a1.tsv` (438 palabras A1, curadas a mano) y genera `seed-ru-a1.json`. Se ha probado solo con datos de ejemplo: en la primera ejecución con el volcado real hay que revisar el aviso de palabras no encontradas y comprobar que `gender`/`aspect` se extraen bien de `head_templates`.
-- Pendiente: un script equivalente para chino (CC-CEDICT + lista HSK 1 → `seed-zh-hsk1.json`).
+- `scripts/build-seed-zh.mjs` (Node sin dependencias) genera `data/seed/seed-zh-hsk1.json` a partir de la banda 1 de HSK 3.0 de `complete-hsk-vocabulary` (506 palabras, ordenadas por frecuencia; pinyin y significados ya vienen de CC-CEDICT, así que no hace falta el volcado de CEDICT). Si falta el JSON de origen, lo descarga en `data/raw/`. Las palabras con varias lecturas se resuelven con una heurística y una lista `OVERRIDES` a mano: si una palabra sale con la lectura equivocada, añadirla ahí.
 ## Modelo de datos (agnóstico del idioma)
  
 - `Entry`: `id` (`lang:lemma:pos`), `lang`, `lemma`, `level`, `topic`, `pos`, `glosses[]`, `audio[]`, `image?` y un bloque específico por idioma:

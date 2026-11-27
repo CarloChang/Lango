@@ -2,10 +2,12 @@ import { LogOut } from 'lucide-react'
 import { Link, Outlet } from 'react-router'
 import { useAuth } from '@/auth/auth-context'
 import { Button } from '@/components/ui/button'
+import { useCardSync } from '@/study/useCardSync'
 
 export function AppLayout() {
   const { session, profile, signOut } = useAuth()
   const name = profile?.display_name || session?.user.email
+  useCardSync(session?.user.id)
 
   return (
     <div className="flex min-h-dvh flex-col">

@@ -1,0 +1,10760 @@
+[
+ {
+  "id": "zh:的:u",
+  "lang": "zh",
+  "lemma": "的",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "u",
+  "glosses": [
+   "of; ~'s (possessive particle)",
+   "(used after an attribute)",
+   "(used to form a nominal expression)",
+   "(used at the end of a declarative sentence for emphasis)"
+  ],
+  "audio": [],
+  "simplified": "的",
+  "traditional": "的",
+  "pinyin": "de",
+  "pinyinNumbered": "de5",
+  "tones": [
+   5
+  ]
+ },
+ {
+  "id": "zh:了:y",
+  "lang": "zh",
+  "lemma": "了",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "y",
+  "glosses": [
+   "(completed action marker)",
+   "(modal particle indicating change of state, situation now)",
+   "(modal particle intensifying preceding clause)"
+  ],
+  "audio": [],
+  "simplified": "了",
+  "traditional": "了",
+  "pinyin": "le",
+  "pinyinNumbered": "le5",
+  "tones": [
+   5
+  ]
+ },
+ {
+  "id": "zh:我:r",
+  "lang": "zh",
+  "lemma": "我",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "I; me; my"
+  ],
+  "audio": [],
+  "simplified": "我",
+  "traditional": "我",
+  "pinyin": "wǒ",
+  "pinyinNumbered": "wo3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:是:v",
+  "lang": "zh",
+  "lemma": "是",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to be (followed by substantives only)",
+   "correct; right; true",
+   "(respectful acknowledgement of a command) very well",
+   "(adverb for emphatic assertion)"
+  ],
+  "audio": [],
+  "simplified": "是",
+  "traditional": "是",
+  "pinyin": "shì",
+  "pinyinNumbered": "shi4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:你:r",
+  "lang": "zh",
+  "lemma": "你",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "you (informal, as opposed to courteous 您)"
+  ],
+  "audio": [],
+  "simplified": "你",
+  "traditional": "你",
+  "pinyin": "nǐ",
+  "pinyinNumbered": "ni3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:在:p",
+  "lang": "zh",
+  "lemma": "在",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "p",
+  "glosses": [
+   "to exist; to be alive",
+   "(of sb or sth) to be (located) at",
+   "(used before a verb to indicate an action in progress)"
+  ],
+  "audio": [],
+  "simplified": "在",
+  "traditional": "在",
+  "pinyin": "zài",
+  "pinyinNumbered": "zai4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:不:d",
+  "lang": "zh",
+  "lemma": "不",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "no; not so",
+   "(bound form) not; un-"
+  ],
+  "audio": [],
+  "simplified": "不",
+  "traditional": "不",
+  "pinyin": "bù",
+  "pinyinNumbered": "bu4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:有:v",
+  "lang": "zh",
+  "lemma": "有",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to have; there is",
+   "(bound form) having; with; -ful; -ed; -al (as in 意 intentional)"
+  ],
+  "audio": [],
+  "simplified": "有",
+  "traditional": "有",
+  "pinyin": "yǒu",
+  "pinyinNumbered": "you3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:他:r",
+  "lang": "zh",
+  "lemma": "他",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "he; him (used for either sex when the sex is unknown or unimportant)",
+   "(used before sb's name for emphasis)",
+   "(used as a meaningless mock object)",
+   "(literary) other"
+  ],
+  "audio": [],
+  "simplified": "他",
+  "traditional": "他",
+  "pinyin": "tā",
+  "pinyinNumbered": "ta1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:这:r",
+  "lang": "zh",
+  "lemma": "这",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "(pronoun) this; these",
+   "(bound form) this; the (followed by a noun)",
+   "(bound form) this; these (followed by a classifier) (in this sense, commonly pr. [zhèi], esp. in Beijing)"
+  ],
+  "audio": [],
+  "simplified": "这",
+  "traditional": "這",
+  "pinyin": "zhè",
+  "pinyinNumbered": "zhe4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:就:d",
+  "lang": "zh",
+  "lemma": "就",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "(after a suppositional clause) in that case; then",
+   "(after a clause of action) as soon as; immediately after",
+   "(same as 是) merely; nothing else but; simply; just; precisely; exactly",
+   "only; as little as"
+  ],
+  "audio": [],
+  "simplified": "就",
+  "traditional": "就",
+  "pinyin": "jiù",
+  "pinyinNumbered": "jiu4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:个:q",
+  "lang": "zh",
+  "lemma": "个",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "q",
+  "glosses": [
+   "(classifier used before a noun that has no specific classifier)",
+   "(bound form) individual"
+  ],
+  "audio": [],
+  "simplified": "个",
+  "traditional": "個",
+  "pinyin": "gè",
+  "pinyinNumbered": "ge4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:和:cc",
+  "lang": "zh",
+  "lemma": "和",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "cc",
+  "glosses": [
+   "(joining two nouns) and; together with; with (Taiwan pr. [hàn])",
+   "(math.) sum",
+   "to make peace",
+   "(sports) to draw; to tie"
+  ],
+  "audio": [],
+  "simplified": "和",
+  "traditional": "和",
+  "pinyin": "hé",
+  "pinyinNumbered": "he2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:人:n",
+  "lang": "zh",
+  "lemma": "人",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "person; people"
+  ],
+  "audio": [],
+  "simplified": "人",
+  "traditional": "人",
+  "pinyin": "rén",
+  "pinyinNumbered": "ren2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:说:v",
+  "lang": "zh",
+  "lemma": "说",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to speak; to talk; to say",
+   "to explain; to comment",
+   "to scold; to tell off",
+   "(bound form) theory; doctrine"
+  ],
+  "audio": [],
+  "simplified": "说",
+  "traditional": "說",
+  "pinyin": "shuō",
+  "pinyinNumbered": "shuo1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:我们:r",
+  "lang": "zh",
+  "lemma": "我们",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "we",
+   "us",
+   "ourselves",
+   "our"
+  ],
+  "audio": [],
+  "simplified": "我们",
+  "traditional": "我們",
+  "pinyin": "wǒ men",
+  "pinyinNumbered": "wo3 men5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:要:v",
+  "lang": "zh",
+  "lemma": "要",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to want; to need; to ask for",
+   "will; shall; about to",
+   "need to; should",
+   "if (same as 是)"
+  ],
+  "audio": [],
+  "simplified": "要",
+  "traditional": "要",
+  "pinyin": "yào",
+  "pinyinNumbered": "yao4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:好:a",
+  "lang": "zh",
+  "lemma": "好",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "good",
+   "appropriate; proper",
+   "all right!",
+   "(before a verb) easy to"
+  ],
+  "audio": [],
+  "simplified": "好",
+  "traditional": "好",
+  "pinyin": "hǎo",
+  "pinyinNumbered": "hao3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:一:m",
+  "lang": "zh",
+  "lemma": "一",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "one",
+   "single",
+   "a (article)",
+   "as soon as"
+  ],
+  "audio": [],
+  "simplified": "一",
+  "traditional": "一",
+  "pinyin": "yī",
+  "pinyinNumbered": "yi1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:会:v",
+  "lang": "zh",
+  "lemma": "会",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "can; to have the skill; to know how to",
+   "to be likely to; to be sure to",
+   "to meet; to get together",
+   "meeting; gathering"
+  ],
+  "audio": [],
+  "simplified": "会",
+  "traditional": "會",
+  "pinyin": "huì",
+  "pinyinNumbered": "hui4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:也:d",
+  "lang": "zh",
+  "lemma": "也",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "(adverb) also; both ... and ... (before predicates only)",
+   "(literary) particle having functions similar to 啊"
+  ],
+  "audio": [],
+  "simplified": "也",
+  "traditional": "也",
+  "pinyin": "yě",
+  "pinyinNumbered": "ye3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:都:d",
+  "lang": "zh",
+  "lemma": "都",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "all; both; entirely",
+   "(used for emphasis) even",
+   "already",
+   "(not) at all"
+  ],
+  "audio": [],
+  "simplified": "都",
+  "traditional": "都",
+  "pinyin": "dōu",
+  "pinyinNumbered": "dou1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:对:p",
+  "lang": "zh",
+  "lemma": "对",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "p",
+  "glosses": [
+   "right; correct",
+   "towards; at; for",
+   "concerning; regarding",
+   "to treat (sb a certain way)"
+  ],
+  "audio": [],
+  "simplified": "对",
+  "traditional": "對",
+  "pinyin": "duì",
+  "pinyinNumbered": "dui4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:到:v",
+  "lang": "zh",
+  "lemma": "到",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to reach; to arrive",
+   "to leave for; to go to",
+   "to (a place); until (a time); up to (a point)",
+   "(verb complement indicating arriving at a place or reaching a point)"
+  ],
+  "audio": [],
+  "simplified": "到",
+  "traditional": "到",
+  "pinyin": "dào",
+  "pinyinNumbered": "dao4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:上:f",
+  "lang": "zh",
+  "lemma": "上",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "(bound form) up; upper; above; previous",
+   "first (of multiple parts)",
+   "to climb; to get onto; to go up",
+   "to attend (class or university)"
+  ],
+  "audio": [],
+  "simplified": "上",
+  "traditional": "上",
+  "pinyin": "shàng",
+  "pinyinNumbered": "shang4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:来:v",
+  "lang": "zh",
+  "lemma": "来",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to come",
+   "(used as a substitute for a more specific verb)",
+   "hither (directional complement for motion toward the speaker, as in 回来)",
+   "ever since (as in 自古以来)"
+  ],
+  "audio": [],
+  "simplified": "来",
+  "traditional": "來",
+  "pinyin": "lái",
+  "pinyinNumbered": "lai2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:很:d",
+  "lang": "zh",
+  "lemma": "很",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "(adverb of degree)",
+   "quite",
+   "very",
+   "awfully"
+  ],
+  "audio": [],
+  "simplified": "很",
+  "traditional": "很",
+  "pinyin": "hěn",
+  "pinyinNumbered": "hen3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:还:d",
+  "lang": "zh",
+  "lemma": "还",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "still",
+   "still in progress",
+   "still more",
+   "yet"
+  ],
+  "audio": [],
+  "simplified": "还",
+  "traditional": "還",
+  "pinyin": "hái",
+  "pinyinNumbered": "hai2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:去:v",
+  "lang": "zh",
+  "lemma": "去",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to go",
+   "to go to (a place)",
+   "(of a time etc) last",
+   "just passed"
+  ],
+  "audio": [],
+  "simplified": "去",
+  "traditional": "去",
+  "pinyin": "qù",
+  "pinyinNumbered": "qu4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:她:r",
+  "lang": "zh",
+  "lemma": "她",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "she"
+  ],
+  "audio": [],
+  "simplified": "她",
+  "traditional": "她",
+  "pinyin": "tā",
+  "pinyinNumbered": "ta1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:着:u",
+  "lang": "zh",
+  "lemma": "着",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "u",
+  "glosses": [
+   "aspect particle indicating action in progress or ongoing state"
+  ],
+  "audio": [],
+  "simplified": "着",
+  "traditional": "著",
+  "pinyin": "zhe",
+  "pinyinNumbered": "zhe5",
+  "tones": [
+   5
+  ]
+ },
+ {
+  "id": "zh:想:v",
+  "lang": "zh",
+  "lemma": "想",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to think (about)",
+   "to think of; to devise",
+   "to think (that); to believe (that)",
+   "to desire; to want (to)"
+  ],
+  "audio": [],
+  "simplified": "想",
+  "traditional": "想",
+  "pinyin": "xiǎng",
+  "pinyinNumbered": "xiang3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:给:p",
+  "lang": "zh",
+  "lemma": "给",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "p",
+  "glosses": [
+   "to",
+   "for",
+   "for the benefit of",
+   "to give"
+  ],
+  "audio": [],
+  "simplified": "给",
+  "traditional": "給",
+  "pinyin": "gěi",
+  "pinyinNumbered": "gei3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:没有:v",
+  "lang": "zh",
+  "lemma": "没有",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "haven't",
+   "hasn't",
+   "doesn't exist",
+   "to not have"
+  ],
+  "audio": [],
+  "simplified": "没有",
+  "traditional": "沒有",
+  "pinyin": "méi yǒu",
+  "pinyinNumbered": "mei2 you3",
+  "tones": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "zh:能:v",
+  "lang": "zh",
+  "lemma": "能",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "can",
+   "to be able to",
+   "might possibly",
+   "ability"
+  ],
+  "audio": [],
+  "simplified": "能",
+  "traditional": "能",
+  "pinyin": "néng",
+  "pinyinNumbered": "neng2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:那:r",
+  "lang": "zh",
+  "lemma": "那",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "(specifier) that; the; those (colloquial pr. [nèi])",
+   "(pronoun) that (referring to persons, things or situations)",
+   "then (in that case)"
+  ],
+  "audio": [],
+  "simplified": "那",
+  "traditional": "那",
+  "pinyin": "nà",
+  "pinyinNumbered": "na4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:他们:r",
+  "lang": "zh",
+  "lemma": "他们",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "they"
+  ],
+  "audio": [],
+  "simplified": "他们",
+  "traditional": "他們",
+  "pinyin": "tā men",
+  "pinyinNumbered": "ta1 men5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:看:v",
+  "lang": "zh",
+  "lemma": "看",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to see; to look at",
+   "to read",
+   "to watch",
+   "to visit; to call on"
+  ],
+  "audio": [],
+  "simplified": "看",
+  "traditional": "看",
+  "pinyin": "kàn",
+  "pinyinNumbered": "kan4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:做:v",
+  "lang": "zh",
+  "lemma": "做",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to make; to produce",
+   "to write; to compose",
+   "to do; to engage in; to hold (a party etc)",
+   "(of a person) to be (an intermediary, a good student etc); to become (husband and wife, friends etc)"
+  ],
+  "audio": [],
+  "simplified": "做",
+  "traditional": "做",
+  "pinyin": "zuò",
+  "pinyinNumbered": "zuo4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:什么:r",
+  "lang": "zh",
+  "lemma": "什么",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "what?",
+   "something",
+   "anything"
+  ],
+  "audio": [],
+  "simplified": "什么",
+  "traditional": "什麼",
+  "pinyin": "shén me",
+  "pinyinNumbered": "shen2 me5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:吧:y",
+  "lang": "zh",
+  "lemma": "吧",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "y",
+  "glosses": [
+   "(modal particle indicating suggestion or surmise)",
+   "...right?",
+   "...OK?",
+   "...I presume."
+  ],
+  "audio": [],
+  "simplified": "吧",
+  "traditional": "吧",
+  "pinyin": "ba",
+  "pinyinNumbered": "ba5",
+  "tones": [
+   5
+  ]
+ },
+ {
+  "id": "zh:点:qt",
+  "lang": "zh",
+  "lemma": "点",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "qt",
+  "glosses": [
+   "point",
+   "dot",
+   "drop",
+   "speck"
+  ],
+  "audio": [],
+  "simplified": "点",
+  "traditional": "點",
+  "pinyin": "diǎn",
+  "pinyinNumbered": "dian3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:过:u",
+  "lang": "zh",
+  "lemma": "过",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "u",
+  "glosses": [
+   "to cross",
+   "to go over",
+   "to pass (time)",
+   "to celebrate (a holiday)"
+  ],
+  "audio": [],
+  "simplified": "过",
+  "traditional": "過",
+  "pinyin": "guò",
+  "pinyinNumbered": "guo4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:没:d",
+  "lang": "zh",
+  "lemma": "没",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "(negative prefix for verbs) have not; not"
+  ],
+  "audio": [],
+  "simplified": "没",
+  "traditional": "沒",
+  "pinyin": "méi",
+  "pinyinNumbered": "mei2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:大:a",
+  "lang": "zh",
+  "lemma": "大",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "big; large; great",
+   "older (than another person)",
+   "eldest (as in 姐)",
+   "greatly; freely; fully"
+  ],
+  "audio": [],
+  "simplified": "大",
+  "traditional": "大",
+  "pinyin": "dà",
+  "pinyinNumbered": "da4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:从:p",
+  "lang": "zh",
+  "lemma": "从",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "p",
+  "glosses": [
+   "from",
+   "through",
+   "via",
+   "to follow"
+  ],
+  "audio": [],
+  "simplified": "从",
+  "traditional": "從",
+  "pinyin": "cóng",
+  "pinyinNumbered": "cong2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:下:v",
+  "lang": "zh",
+  "lemma": "下",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "down",
+   "downwards",
+   "below",
+   "lower"
+  ],
+  "audio": [],
+  "simplified": "下",
+  "traditional": "下",
+  "pinyin": "xià",
+  "pinyinNumbered": "xia4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:中:f",
+  "lang": "zh",
+  "lemma": "中",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "within; among; in",
+   "middle; center",
+   "while (doing sth); during",
+   "(dialect) OK; all right"
+  ],
+  "audio": [],
+  "simplified": "中",
+  "traditional": "中",
+  "pinyin": "zhōng",
+  "pinyinNumbered": "zhong1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:里:f",
+  "lang": "zh",
+  "lemma": "里",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "lining",
+   "interior",
+   "inside",
+   "internal"
+  ],
+  "audio": [],
+  "simplified": "里",
+  "traditional": "裡",
+  "pinyin": "lǐ",
+  "pinyinNumbered": "li3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:真:d",
+  "lang": "zh",
+  "lemma": "真",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "really",
+   "truly",
+   "indeed",
+   "real"
+  ],
+  "audio": [],
+  "simplified": "真",
+  "traditional": "真",
+  "pinyin": "zhēn",
+  "pinyinNumbered": "zhen1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:现在:t",
+  "lang": "zh",
+  "lemma": "现在",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "now",
+   "at present",
+   "at the moment",
+   "modern"
+  ],
+  "audio": [],
+  "simplified": "现在",
+  "traditional": "現在",
+  "pinyin": "xiàn zài",
+  "pinyinNumbered": "xian4 zai4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:年:qt",
+  "lang": "zh",
+  "lemma": "年",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "qt",
+  "glosses": [
+   "year"
+  ],
+  "audio": [],
+  "simplified": "年",
+  "traditional": "年",
+  "pinyin": "nián",
+  "pinyinNumbered": "nian2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:用:v",
+  "lang": "zh",
+  "lemma": "用",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to use",
+   "to employ",
+   "to have to",
+   "to eat or drink"
+  ],
+  "audio": [],
+  "simplified": "用",
+  "traditional": "用",
+  "pinyin": "yòng",
+  "pinyinNumbered": "yong4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:多:a",
+  "lang": "zh",
+  "lemma": "多",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "many; much",
+   "too many; in excess",
+   "(after a numeral) ... odd",
+   "how (to what extent) (Taiwan pr. [duó])"
+  ],
+  "audio": [],
+  "simplified": "多",
+  "traditional": "多",
+  "pinyin": "duō",
+  "pinyinNumbered": "duo1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:两:m",
+  "lang": "zh",
+  "lemma": "两",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "two",
+   "both",
+   "some",
+   "a few"
+  ],
+  "audio": [],
+  "simplified": "两",
+  "traditional": "兩",
+  "pinyin": "liǎng",
+  "pinyinNumbered": "liang3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:等:v",
+  "lang": "zh",
+  "lemma": "等",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "class",
+   "rank",
+   "grade",
+   "equal to"
+  ],
+  "audio": [],
+  "simplified": "等",
+  "traditional": "等",
+  "pinyin": "děng",
+  "pinyinNumbered": "deng3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:吗:y",
+  "lang": "zh",
+  "lemma": "吗",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "y",
+  "glosses": [
+   "(question particle for \"yes-no\" questions)"
+  ],
+  "audio": [],
+  "simplified": "吗",
+  "traditional": "嗎",
+  "pinyin": "ma",
+  "pinyinNumbered": "ma5",
+  "tones": [
+   5
+  ]
+ },
+ {
+  "id": "zh:天:qt",
+  "lang": "zh",
+  "lemma": "天",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "qt",
+  "glosses": [
+   "day",
+   "sky",
+   "heaven"
+  ],
+  "audio": [],
+  "simplified": "天",
+  "traditional": "天",
+  "pinyin": "tiān",
+  "pinyinNumbered": "tian1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:出:v",
+  "lang": "zh",
+  "lemma": "出",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to go out",
+   "to come out",
+   "to occur",
+   "to produce"
+  ],
+  "audio": [],
+  "simplified": "出",
+  "traditional": "出",
+  "pinyin": "chū",
+  "pinyinNumbered": "chu1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:太:d",
+  "lang": "zh",
+  "lemma": "太",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "highest",
+   "greatest",
+   "too (much)",
+   "very"
+  ],
+  "audio": [],
+  "simplified": "太",
+  "traditional": "太",
+  "pinyin": "tài",
+  "pinyinNumbered": "tai4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:最:d",
+  "lang": "zh",
+  "lemma": "最",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "most",
+   "the most",
+   "-est (superlative suffix)"
+  ],
+  "audio": [],
+  "simplified": "最",
+  "traditional": "最",
+  "pinyin": "zuì",
+  "pinyinNumbered": "zui4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:再:d",
+  "lang": "zh",
+  "lemma": "再",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "again; once more; re-",
+   "second; another",
+   "then (after sth, and not until then)",
+   "no matter how ... (followed by an adjective or verb, and then (usually) 也 or 都 for emphasis)"
+  ],
+  "audio": [],
+  "simplified": "再",
+  "traditional": "再",
+  "pinyin": "zài",
+  "pinyinNumbered": "zai4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:呢:y",
+  "lang": "zh",
+  "lemma": "呢",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "y",
+  "glosses": [
+   "particle indicating that a previously asked question is to be applied to the preceding word (\"What about ...?\", \"And ...?\")",
+   "particle for inquiring about location (\"Where is ...?\")",
+   "particle signaling a pause, to emphasize the preceding words and allow the listener time to take them on board (\"ok?\", \"are you with me?\")",
+   "(at the end of a declarative sentence) particle indicating continuation of a state or action"
+  ],
+  "audio": [],
+  "simplified": "呢",
+  "traditional": "呢",
+  "pinyin": "ne",
+  "pinyinNumbered": "ne5",
+  "tones": [
+   5
+  ]
+ },
+ {
+  "id": "zh:次:qv",
+  "lang": "zh",
+  "lemma": "次",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "qv",
+  "glosses": [
+   "next in sequence",
+   "second",
+   "the second (day, time etc)",
+   "secondary"
+  ],
+  "audio": [],
+  "simplified": "次",
+  "traditional": "次",
+  "pinyin": "cì",
+  "pinyinNumbered": "ci4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:小:a",
+  "lang": "zh",
+  "lemma": "小",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "small",
+   "tiny",
+   "few",
+   "young"
+  ],
+  "audio": [],
+  "simplified": "小",
+  "traditional": "小",
+  "pinyin": "xiǎo",
+  "pinyinNumbered": "xiao3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:知道:v",
+  "lang": "zh",
+  "lemma": "知道",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to know; to become aware of",
+   "also pr. [zhī dao]"
+  ],
+  "audio": [],
+  "simplified": "知道",
+  "traditional": "知道",
+  "pinyin": "zhī dào",
+  "pinyinNumbered": "zhi1 dao4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:时候:n",
+  "lang": "zh",
+  "lemma": "时候",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "time",
+   "length of time",
+   "moment",
+   "period"
+  ],
+  "audio": [],
+  "simplified": "时候",
+  "traditional": "時候",
+  "pinyin": "shí hou",
+  "pinyinNumbered": "shi2 hou5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:走:v",
+  "lang": "zh",
+  "lemma": "走",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to walk",
+   "to go",
+   "to run",
+   "to move (of vehicle)"
+  ],
+  "audio": [],
+  "simplified": "走",
+  "traditional": "走",
+  "pinyin": "zǒu",
+  "pinyinNumbered": "zou3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:工作:vn",
+  "lang": "zh",
+  "lemma": "工作",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "vn",
+  "glosses": [
+   "to work",
+   "(of a machine) to operate",
+   "job",
+   "work"
+  ],
+  "audio": [],
+  "simplified": "工作",
+  "traditional": "工作",
+  "pinyin": "gōng zuò",
+  "pinyinNumbered": "gong1 zuo4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:事:n",
+  "lang": "zh",
+  "lemma": "事",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "matter",
+   "thing",
+   "item",
+   "work"
+  ],
+  "audio": [],
+  "simplified": "事",
+  "traditional": "事",
+  "pinyin": "shì",
+  "pinyinNumbered": "shi4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:后:f",
+  "lang": "zh",
+  "lemma": "后",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "back",
+   "behind",
+   "rear",
+   "afterwards"
+  ],
+  "audio": [],
+  "simplified": "后",
+  "traditional": "後",
+  "pinyin": "hòu",
+  "pinyinNumbered": "hou4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:家:n",
+  "lang": "zh",
+  "lemma": "家",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "home",
+   "family",
+   "(polite) my (sister, uncle etc)",
+   "classifier for families or businesses"
+  ],
+  "audio": [],
+  "simplified": "家",
+  "traditional": "家",
+  "pinyin": "jiā",
+  "pinyinNumbered": "jia1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:你们:r",
+  "lang": "zh",
+  "lemma": "你们",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "you (plural)"
+  ],
+  "audio": [],
+  "simplified": "你们",
+  "traditional": "你們",
+  "pinyin": "nǐ men",
+  "pinyinNumbered": "ni3 men5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:前:f",
+  "lang": "zh",
+  "lemma": "前",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "front",
+   "forward",
+   "ahead",
+   "first"
+  ],
+  "audio": [],
+  "simplified": "前",
+  "traditional": "前",
+  "pinyin": "qián",
+  "pinyinNumbered": "qian2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:时间:n",
+  "lang": "zh",
+  "lemma": "时间",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "time",
+   "period"
+  ],
+  "audio": [],
+  "simplified": "时间",
+  "traditional": "時間",
+  "pinyin": "shí jiān",
+  "pinyinNumbered": "shi2 jian1",
+  "tones": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:怎么:r",
+  "lang": "zh",
+  "lemma": "怎么",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "how?",
+   "what?",
+   "why?"
+  ],
+  "audio": [],
+  "simplified": "怎么",
+  "traditional": "怎麼",
+  "pinyin": "zěn me",
+  "pinyinNumbered": "zen3 me5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:爱:v",
+  "lang": "zh",
+  "lemma": "爱",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to love; to be fond of; to like",
+   "affection",
+   "to be inclined (to do sth); to tend to (happen)"
+  ],
+  "audio": [],
+  "simplified": "爱",
+  "traditional": "愛",
+  "pinyin": "ài",
+  "pinyinNumbered": "ai4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:地:u",
+  "lang": "zh",
+  "lemma": "地",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "u",
+  "glosses": [
+   "earth",
+   "ground",
+   "field",
+   "place"
+  ],
+  "audio": [],
+  "simplified": "地",
+  "traditional": "地",
+  "pinyin": "dì",
+  "pinyinNumbered": "di4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:这些:r",
+  "lang": "zh",
+  "lemma": "这些",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "these"
+  ],
+  "audio": [],
+  "simplified": "这些",
+  "traditional": "這些",
+  "pinyin": "zhè xiē",
+  "pinyinNumbered": "zhe4 xie1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:跟:p",
+  "lang": "zh",
+  "lemma": "跟",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "p",
+  "glosses": [
+   "heel",
+   "to follow closely",
+   "to go with",
+   "(of a woman) to marry sb"
+  ],
+  "audio": [],
+  "simplified": "跟",
+  "traditional": "跟",
+  "pinyin": "gēn",
+  "pinyinNumbered": "gen1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:喜欢:v",
+  "lang": "zh",
+  "lemma": "喜欢",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to like; to be fond of"
+  ],
+  "audio": [],
+  "simplified": "喜欢",
+  "traditional": "喜歡",
+  "pinyin": "xǐ huan",
+  "pinyinNumbered": "xi3 huan5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:吃:v",
+  "lang": "zh",
+  "lemma": "吃",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to eat; to consume",
+   "to eat at (a cafeteria etc)",
+   "to eradicate; to destroy",
+   "to absorb"
+  ],
+  "audio": [],
+  "simplified": "吃",
+  "traditional": "吃",
+  "pinyin": "chī",
+  "pinyinNumbered": "chi1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:谁:r",
+  "lang": "zh",
+  "lemma": "谁",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "who",
+   "also pr. [shuí]"
+  ],
+  "audio": [],
+  "simplified": "谁",
+  "traditional": "誰",
+  "pinyin": "shéi",
+  "pinyinNumbered": "shei2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:新:a",
+  "lang": "zh",
+  "lemma": "新",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "new",
+   "newly",
+   "meso- (chemistry)"
+  ],
+  "audio": [],
+  "simplified": "新",
+  "traditional": "新",
+  "pinyin": "xīn",
+  "pinyinNumbered": "xin1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:找:v",
+  "lang": "zh",
+  "lemma": "找",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to try to find",
+   "to look for",
+   "to call on sb",
+   "to find"
+  ],
+  "audio": [],
+  "simplified": "找",
+  "traditional": "找",
+  "pinyin": "zhǎo",
+  "pinyinNumbered": "zhao3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:打:v",
+  "lang": "zh",
+  "lemma": "打",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to beat",
+   "to strike",
+   "to hit",
+   "to break"
+  ],
+  "audio": [],
+  "simplified": "打",
+  "traditional": "打",
+  "pinyin": "dǎ",
+  "pinyinNumbered": "da3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:还有:v",
+  "lang": "zh",
+  "lemma": "还有",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "furthermore",
+   "in addition",
+   "still",
+   "also"
+  ],
+  "audio": [],
+  "simplified": "还有",
+  "traditional": "還有",
+  "pinyin": "hái yǒu",
+  "pinyinNumbered": "hai2 you3",
+  "tones": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "zh:快:a",
+  "lang": "zh",
+  "lemma": "快",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "rapid",
+   "quick",
+   "speed",
+   "rate"
+  ],
+  "audio": [],
+  "simplified": "快",
+  "traditional": "快",
+  "pinyin": "kuài",
+  "pinyinNumbered": "kuai4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:比:p",
+  "lang": "zh",
+  "lemma": "比",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "p",
+  "glosses": [
+   "to compare",
+   "(followed by a noun and adjective) more {adj.} than {noun}",
+   "ratio",
+   "to gesture"
+  ],
+  "audio": [],
+  "simplified": "比",
+  "traditional": "比",
+  "pinyin": "bǐ",
+  "pinyinNumbered": "bi3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:今天:t",
+  "lang": "zh",
+  "lemma": "今天",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "today",
+   "at the present",
+   "now"
+  ],
+  "audio": [],
+  "simplified": "今天",
+  "traditional": "今天",
+  "pinyin": "jīn tiān",
+  "pinyinNumbered": "jin1 tian1",
+  "tones": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "zh:话:n",
+  "lang": "zh",
+  "lemma": "话",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "dialect",
+   "language",
+   "spoken words",
+   "speech"
+  ],
+  "audio": [],
+  "simplified": "话",
+  "traditional": "話",
+  "pinyin": "huà",
+  "pinyinNumbered": "hua4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:还是:c",
+  "lang": "zh",
+  "lemma": "还是",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "c",
+  "glosses": [
+   "still (as before)",
+   "had better",
+   "unexpectedly",
+   "or"
+  ],
+  "audio": [],
+  "simplified": "还是",
+  "traditional": "還是",
+  "pinyin": "hái shi",
+  "pinyinNumbered": "hai2 shi5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:觉得:v",
+  "lang": "zh",
+  "lemma": "觉得",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to think that ...; to feel that ...",
+   "to feel (uncomfortable etc)"
+  ],
+  "audio": [],
+  "simplified": "觉得",
+  "traditional": "覺得",
+  "pinyin": "jué de",
+  "pinyinNumbered": "jue2 de5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:月:n",
+  "lang": "zh",
+  "lemma": "月",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "moon",
+   "month",
+   "monthly"
+  ],
+  "audio": [],
+  "simplified": "月",
+  "traditional": "月",
+  "pinyin": "yuè",
+  "pinyinNumbered": "yue4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:看到:v",
+  "lang": "zh",
+  "lemma": "看到",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to see"
+  ],
+  "audio": [],
+  "simplified": "看到",
+  "traditional": "看到",
+  "pinyin": "kàn dào",
+  "pinyinNumbered": "kan4 dao4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:起来:v",
+  "lang": "zh",
+  "lemma": "起来",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to stand up",
+   "to get up",
+   "also pr. [qǐ lái]"
+  ],
+  "audio": [],
+  "simplified": "起来",
+  "traditional": "起來",
+  "pinyin": "qǐ lai",
+  "pinyinNumbered": "qi3 lai5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:一起:s",
+  "lang": "zh",
+  "lemma": "一起",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "s",
+  "glosses": [
+   "in the same place",
+   "together",
+   "with",
+   "altogether (in total)"
+  ],
+  "audio": [],
+  "simplified": "一起",
+  "traditional": "一起",
+  "pinyin": "yī qǐ",
+  "pinyinNumbered": "yi1 qi3",
+  "tones": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "zh:起:v",
+  "lang": "zh",
+  "lemma": "起",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to rise",
+   "to raise",
+   "to get up",
+   "to set out"
+  ],
+  "audio": [],
+  "simplified": "起",
+  "traditional": "起",
+  "pinyin": "qǐ",
+  "pinyinNumbered": "qi3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:几:m",
+  "lang": "zh",
+  "lemma": "几",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "how much",
+   "how many",
+   "several",
+   "a few"
+  ],
+  "audio": [],
+  "simplified": "几",
+  "traditional": "幾",
+  "pinyin": "jǐ",
+  "pinyinNumbered": "ji3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:见:v",
+  "lang": "zh",
+  "lemma": "见",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to see",
+   "to meet",
+   "to appear (to be sth)",
+   "to interview"
+  ],
+  "audio": [],
+  "simplified": "见",
+  "traditional": "見",
+  "pinyin": "jiàn",
+  "pinyinNumbered": "jian4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:车:n",
+  "lang": "zh",
+  "lemma": "车",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "car",
+   "vehicle",
+   "machine",
+   "to shape with a lathe"
+  ],
+  "audio": [],
+  "simplified": "车",
+  "traditional": "車",
+  "pinyin": "chē",
+  "pinyinNumbered": "che1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:一些:mq",
+  "lang": "zh",
+  "lemma": "一些",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "mq",
+  "glosses": [
+   "some",
+   "a few",
+   "a little",
+   "(following an adjective) slightly ...er"
+  ],
+  "audio": [],
+  "simplified": "一些",
+  "traditional": "一些",
+  "pinyin": "yī xiē",
+  "pinyinNumbered": "yi1 xie1",
+  "tones": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "zh:找到:v",
+  "lang": "zh",
+  "lemma": "找到",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to find"
+  ],
+  "audio": [],
+  "simplified": "找到",
+  "traditional": "找到",
+  "pinyin": "zhǎo dào",
+  "pinyinNumbered": "zhao3 dao4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:手:n",
+  "lang": "zh",
+  "lemma": "手",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "hand",
+   "(formal) to hold",
+   "person engaged in certain types of work",
+   "person skilled in certain types of work"
+  ],
+  "audio": [],
+  "simplified": "手",
+  "traditional": "手",
+  "pinyin": "shǒu",
+  "pinyinNumbered": "shou3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:听:v",
+  "lang": "zh",
+  "lemma": "听",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to listen to; to hear",
+   "to heed; to obey",
+   "a can (loanword from English \"tin\")",
+   "classifier for canned beverages"
+  ],
+  "audio": [],
+  "simplified": "听",
+  "traditional": "聽",
+  "pinyin": "tīng",
+  "pinyinNumbered": "ting1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:非常:d",
+  "lang": "zh",
+  "lemma": "非常",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "very; really",
+   "unusual; extraordinary"
+  ],
+  "audio": [],
+  "simplified": "非常",
+  "traditional": "非常",
+  "pinyin": "fēi cháng",
+  "pinyinNumbered": "fei1 chang2",
+  "tones": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "zh:开:v",
+  "lang": "zh",
+  "lemma": "开",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to open (transitive or intransitive)",
+   "(of ships, vehicles, troops etc) to start",
+   "to turn on; to put in operation; to operate; to run",
+   "to boil"
+  ],
+  "audio": [],
+  "simplified": "开",
+  "traditional": "開",
+  "pinyin": "kāi",
+  "pinyinNumbered": "kai1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:叫:v",
+  "lang": "zh",
+  "lemma": "叫",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to shout",
+   "to call",
+   "to order",
+   "to ask"
+  ],
+  "audio": [],
+  "simplified": "叫",
+  "traditional": "叫",
+  "pinyin": "jiào",
+  "pinyinNumbered": "jiao4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:孩子:n",
+  "lang": "zh",
+  "lemma": "孩子",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "child"
+  ],
+  "audio": [],
+  "simplified": "孩子",
+  "traditional": "孩子",
+  "pinyin": "hái zi",
+  "pinyinNumbered": "hai2 zi5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:这里:r",
+  "lang": "zh",
+  "lemma": "这里",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "here"
+  ],
+  "audio": [],
+  "simplified": "这里",
+  "traditional": "這裡",
+  "pinyin": "zhè lǐ",
+  "pinyinNumbered": "zhe4 li3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:别:d",
+  "lang": "zh",
+  "lemma": "别",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "to leave; to part (from)",
+   "(literary) to differentiate; to distinguish",
+   "(bound form) other; another; different",
+   "don't ...!"
+  ],
+  "audio": [],
+  "simplified": "别",
+  "traditional": "別",
+  "pinyin": "bié",
+  "pinyinNumbered": "bie2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:请:v",
+  "lang": "zh",
+  "lemma": "请",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to ask",
+   "to invite",
+   "please (do sth)",
+   "to treat (to a meal etc)"
+  ],
+  "audio": [],
+  "simplified": "请",
+  "traditional": "請",
+  "pinyin": "qǐng",
+  "pinyinNumbered": "qing3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:钱:n",
+  "lang": "zh",
+  "lemma": "钱",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "coin",
+   "money",
+   "unit of weight, one tenth of a tael 两"
+  ],
+  "audio": [],
+  "simplified": "钱",
+  "traditional": "錢",
+  "pinyin": "qián",
+  "pinyinNumbered": "qian2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:本:r",
+  "lang": "zh",
+  "lemma": "本",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "root",
+   "stem",
+   "origin",
+   "source"
+  ],
+  "audio": [],
+  "simplified": "本",
+  "traditional": "本",
+  "pinyin": "běn",
+  "pinyinNumbered": "ben3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:回:v",
+  "lang": "zh",
+  "lemma": "回",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to circle",
+   "to go back",
+   "to turn around",
+   "to answer"
+  ],
+  "audio": [],
+  "simplified": "回",
+  "traditional": "回",
+  "pinyin": "huí",
+  "pinyinNumbered": "hui2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:东西:n",
+  "lang": "zh",
+  "lemma": "东西",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "thing",
+   "stuff",
+   "person"
+  ],
+  "audio": [],
+  "simplified": "东西",
+  "traditional": "東西",
+  "pinyin": "dōng xi",
+  "pinyinNumbered": "dong1 xi5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:三:m",
+  "lang": "zh",
+  "lemma": "三",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "three",
+   "3"
+  ],
+  "audio": [],
+  "simplified": "三",
+  "traditional": "三",
+  "pinyin": "sān",
+  "pinyinNumbered": "san1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:一样:u",
+  "lang": "zh",
+  "lemma": "一样",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "u",
+  "glosses": [
+   "same",
+   "like",
+   "equal to",
+   "the same as"
+  ],
+  "audio": [],
+  "simplified": "一样",
+  "traditional": "一樣",
+  "pinyin": "yī yàng",
+  "pinyinNumbered": "yi1 yang4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:买:v",
+  "lang": "zh",
+  "lemma": "买",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to buy",
+   "to purchase"
+  ],
+  "audio": [],
+  "simplified": "买",
+  "traditional": "買",
+  "pinyin": "mǎi",
+  "pinyinNumbered": "mai3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:重要:a",
+  "lang": "zh",
+  "lemma": "重要",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "important",
+   "significant",
+   "major"
+  ],
+  "audio": [],
+  "simplified": "重要",
+  "traditional": "重要",
+  "pinyin": "zhòng yào",
+  "pinyinNumbered": "zhong4 yao4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:问:v",
+  "lang": "zh",
+  "lemma": "问",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to ask; to inquire"
+  ],
+  "audio": [],
+  "simplified": "问",
+  "traditional": "問",
+  "pinyin": "wèn",
+  "pinyinNumbered": "wen4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:告诉:v",
+  "lang": "zh",
+  "lemma": "告诉",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to tell; to inform; to let know"
+  ],
+  "audio": [],
+  "simplified": "告诉",
+  "traditional": "告訴",
+  "pinyin": "gào su",
+  "pinyinNumbered": "gao4 su5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:出来:v",
+  "lang": "zh",
+  "lemma": "出来",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to come out",
+   "to appear",
+   "to arise"
+  ],
+  "audio": [],
+  "simplified": "出来",
+  "traditional": "出來",
+  "pinyin": "chū lái",
+  "pinyinNumbered": "chu1 lai2",
+  "tones": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "zh:地方:n",
+  "lang": "zh",
+  "lemma": "地方",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "area",
+   "place",
+   "space",
+   "room"
+  ],
+  "audio": [],
+  "simplified": "地方",
+  "traditional": "地方",
+  "pinyin": "dì fang",
+  "pinyinNumbered": "di4 fang5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:最后:f",
+  "lang": "zh",
+  "lemma": "最后",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "final",
+   "last",
+   "finally",
+   "ultimate"
+  ],
+  "audio": [],
+  "simplified": "最后",
+  "traditional": "最後",
+  "pinyin": "zuì hòu",
+  "pinyinNumbered": "zui4 hou4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:老:a",
+  "lang": "zh",
+  "lemma": "老",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "prefix used before the surname of a person or a numeral indicating the order of birth of the children in a family or to indicate affection or familiarity",
+   "old (of people)",
+   "venerable (person)",
+   "experienced"
+  ],
+  "audio": [],
+  "simplified": "老",
+  "traditional": "老",
+  "pinyin": "lǎo",
+  "pinyinNumbered": "lao3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:岁:qt",
+  "lang": "zh",
+  "lemma": "岁",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "qt",
+  "glosses": [
+   "classifier for years (of age)",
+   "year",
+   "year (of crop harvests)"
+  ],
+  "audio": [],
+  "simplified": "岁",
+  "traditional": "歲",
+  "pinyin": "suì",
+  "pinyinNumbered": "sui4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:行:v",
+  "lang": "zh",
+  "lemma": "行",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to walk",
+   "to go",
+   "to travel",
+   "a visit"
+  ],
+  "audio": [],
+  "simplified": "行",
+  "traditional": "行",
+  "pinyin": "xíng",
+  "pinyinNumbered": "xing2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:号:q",
+  "lang": "zh",
+  "lemma": "号",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "q",
+  "glosses": [
+   "ordinal number",
+   "day of a month",
+   "mark",
+   "sign"
+  ],
+  "audio": [],
+  "simplified": "号",
+  "traditional": "號",
+  "pinyin": "hào",
+  "pinyinNumbered": "hao4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:放:v",
+  "lang": "zh",
+  "lemma": "放",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to put",
+   "to place",
+   "to release",
+   "to free"
+  ],
+  "audio": [],
+  "simplified": "放",
+  "traditional": "放",
+  "pinyin": "fàng",
+  "pinyinNumbered": "fang4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:朋友:n",
+  "lang": "zh",
+  "lemma": "朋友",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "friend"
+  ],
+  "audio": [],
+  "simplified": "朋友",
+  "traditional": "朋友",
+  "pinyin": "péng you",
+  "pinyinNumbered": "peng2 you5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:住:v",
+  "lang": "zh",
+  "lemma": "住",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to live",
+   "to dwell",
+   "to stay",
+   "to reside"
+  ],
+  "audio": [],
+  "simplified": "住",
+  "traditional": "住",
+  "pinyin": "zhù",
+  "pinyinNumbered": "zhu4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:拿:v",
+  "lang": "zh",
+  "lemma": "拿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to hold",
+   "to seize",
+   "to catch",
+   "to apprehend"
+  ],
+  "audio": [],
+  "simplified": "拿",
+  "traditional": "拿",
+  "pinyin": "ná",
+  "pinyinNumbered": "na2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:高:a",
+  "lang": "zh",
+  "lemma": "高",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "high",
+   "tall",
+   "above average",
+   "loud"
+  ],
+  "audio": [],
+  "simplified": "高",
+  "traditional": "高",
+  "pinyin": "gāo",
+  "pinyinNumbered": "gao1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:正:d",
+  "lang": "zh",
+  "lemma": "正",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "straight",
+   "upright",
+   "proper",
+   "main"
+  ],
+  "audio": [],
+  "simplified": "正",
+  "traditional": "正",
+  "pinyin": "zhèng",
+  "pinyinNumbered": "zheng4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:先:d",
+  "lang": "zh",
+  "lemma": "先",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "early",
+   "prior",
+   "former",
+   "in advance"
+  ],
+  "audio": [],
+  "simplified": "先",
+  "traditional": "先",
+  "pinyin": "xiān",
+  "pinyinNumbered": "xian1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:得到:v",
+  "lang": "zh",
+  "lemma": "得到",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to get",
+   "to obtain",
+   "to receive"
+  ],
+  "audio": [],
+  "simplified": "得到",
+  "traditional": "得到",
+  "pinyin": "dé dào",
+  "pinyinNumbered": "de2 dao4",
+  "tones": [
+   2,
+   4
+  ]
+ },
+ {
+  "id": "zh:那些:r",
+  "lang": "zh",
+  "lemma": "那些",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "those"
+  ],
+  "audio": [],
+  "simplified": "那些",
+  "traditional": "那些",
+  "pinyin": "nà xiē",
+  "pinyinNumbered": "na4 xie1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:准备:v",
+  "lang": "zh",
+  "lemma": "准备",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "preparation",
+   "to prepare",
+   "to intend",
+   "to be about to"
+  ],
+  "audio": [],
+  "simplified": "准备",
+  "traditional": "準備",
+  "pinyin": "zhǔn bèi",
+  "pinyinNumbered": "zhun3 bei4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:水:n",
+  "lang": "zh",
+  "lemma": "水",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "water",
+   "river",
+   "liquid",
+   "beverage"
+  ],
+  "audio": [],
+  "simplified": "水",
+  "traditional": "水",
+  "pinyin": "shuǐ",
+  "pinyinNumbered": "shui3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:进:v",
+  "lang": "zh",
+  "lemma": "进",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to go forward",
+   "to advance",
+   "to go in",
+   "to enter"
+  ],
+  "audio": [],
+  "simplified": "进",
+  "traditional": "進",
+  "pinyin": "jìn",
+  "pinyinNumbered": "jin4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:写:v",
+  "lang": "zh",
+  "lemma": "写",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to write"
+  ],
+  "audio": [],
+  "simplified": "写",
+  "traditional": "寫",
+  "pinyin": "xiě",
+  "pinyinNumbered": "xie3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:国家:n",
+  "lang": "zh",
+  "lemma": "国家",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "country; nation; state"
+  ],
+  "audio": [],
+  "simplified": "国家",
+  "traditional": "國家",
+  "pinyin": "guó jiā",
+  "pinyinNumbered": "guo2 jia1",
+  "tones": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:您:r",
+  "lang": "zh",
+  "lemma": "您",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "you (courteous, as opposed to informal 你)"
+  ],
+  "audio": [],
+  "simplified": "您",
+  "traditional": "您",
+  "pinyin": "nín",
+  "pinyinNumbered": "nin2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:电话:n",
+  "lang": "zh",
+  "lemma": "电话",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "telephone",
+   "phone call",
+   "phone number"
+  ],
+  "audio": [],
+  "simplified": "电话",
+  "traditional": "電話",
+  "pinyin": "diàn huà",
+  "pinyinNumbered": "dian4 hua4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:女:b",
+  "lang": "zh",
+  "lemma": "女",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "b",
+  "glosses": [
+   "female",
+   "woman",
+   "daughter"
+  ],
+  "audio": [],
+  "simplified": "女",
+  "traditional": "女",
+  "pinyin": "nǚ",
+  "pinyinNumbered": "nü3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:送:v",
+  "lang": "zh",
+  "lemma": "送",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to send; to deliver; to transmit",
+   "to give (as a present)",
+   "to see (sb) off",
+   "to accompany; to go along with"
+  ],
+  "audio": [],
+  "simplified": "送",
+  "traditional": "送",
+  "pinyin": "sòng",
+  "pinyinNumbered": "song4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:分:t",
+  "lang": "zh",
+  "lemma": "分",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "to divide; to separate",
+   "to distribute; to allocate",
+   "to distinguish (good and bad)",
+   "(bound form) branch of (an organization); sub- (as in 局)"
+  ],
+  "audio": [],
+  "simplified": "分",
+  "traditional": "分",
+  "pinyin": "fēn",
+  "pinyinNumbered": "fen1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:笑:v",
+  "lang": "zh",
+  "lemma": "笑",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to laugh; to smile",
+   "to laugh at"
+  ],
+  "audio": [],
+  "simplified": "笑",
+  "traditional": "笑",
+  "pinyin": "xiào",
+  "pinyinNumbered": "xiao4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:女人:n",
+  "lang": "zh",
+  "lemma": "女人",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "woman"
+  ],
+  "audio": [],
+  "simplified": "女人",
+  "traditional": "女人",
+  "pinyin": "nǚ rén",
+  "pinyinNumbered": "nü3 ren2",
+  "tones": [
+   3,
+   2
+  ]
+ },
+ {
+  "id": "zh:小时:n",
+  "lang": "zh",
+  "lemma": "小时",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "hour"
+  ],
+  "audio": [],
+  "simplified": "小时",
+  "traditional": "小時",
+  "pinyin": "xiǎo shí",
+  "pinyinNumbered": "xiao3 shi2",
+  "tones": [
+   3,
+   2
+  ]
+ },
+ {
+  "id": "zh:有些:r",
+  "lang": "zh",
+  "lemma": "有些",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "some",
+   "somewhat"
+  ],
+  "audio": [],
+  "simplified": "有些",
+  "traditional": "有些",
+  "pinyin": "yǒu xiē",
+  "pinyinNumbered": "you3 xie1",
+  "tones": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:帮:v",
+  "lang": "zh",
+  "lemma": "帮",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to help",
+   "to assist",
+   "to support",
+   "for sb (i.e. as a help)"
+  ],
+  "audio": [],
+  "simplified": "帮",
+  "traditional": "幫",
+  "pinyin": "bāng",
+  "pinyinNumbered": "bang1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:日:t",
+  "lang": "zh",
+  "lemma": "日",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "sun",
+   "day",
+   "date, day of the month"
+  ],
+  "audio": [],
+  "simplified": "日",
+  "traditional": "日",
+  "pinyin": "rì",
+  "pinyinNumbered": "ri4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:别人:r",
+  "lang": "zh",
+  "lemma": "别人",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "other people; others; other person"
+  ],
+  "audio": [],
+  "simplified": "别人",
+  "traditional": "別人",
+  "pinyin": "bié ren",
+  "pinyinNumbered": "bie2 ren5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:站:v",
+  "lang": "zh",
+  "lemma": "站",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "station",
+   "to stand",
+   "to halt",
+   "to stop"
+  ],
+  "audio": [],
+  "simplified": "站",
+  "traditional": "站",
+  "pinyin": "zhàn",
+  "pinyinNumbered": "zhan4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:路:n",
+  "lang": "zh",
+  "lemma": "路",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "road",
+   "journey",
+   "route",
+   "line (bus etc)"
+  ],
+  "audio": [],
+  "simplified": "路",
+  "traditional": "路",
+  "pinyin": "lù",
+  "pinyinNumbered": "lu4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:男人:n",
+  "lang": "zh",
+  "lemma": "男人",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "a man",
+   "a male",
+   "men"
+  ],
+  "audio": [],
+  "simplified": "男人",
+  "traditional": "男人",
+  "pinyin": "nán rén",
+  "pinyinNumbered": "nan2 ren2",
+  "tones": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "zh:正在:d",
+  "lang": "zh",
+  "lemma": "正在",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "just at (that time)",
+   "right in (that place)",
+   "right in the middle of (doing sth)"
+  ],
+  "audio": [],
+  "simplified": "正在",
+  "traditional": "正在",
+  "pinyin": "zhèng zài",
+  "pinyinNumbered": "zheng4 zai4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:门:n",
+  "lang": "zh",
+  "lemma": "门",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "gate",
+   "door",
+   "gateway",
+   "doorway"
+  ],
+  "audio": [],
+  "simplified": "门",
+  "traditional": "門",
+  "pinyin": "mén",
+  "pinyinNumbered": "men2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:喝:g",
+  "lang": "zh",
+  "lemma": "喝",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "g",
+  "glosses": [
+   "to drink"
+  ],
+  "audio": [],
+  "simplified": "喝",
+  "traditional": "喝",
+  "pinyin": "hē",
+  "pinyinNumbered": "he1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:穿:v",
+  "lang": "zh",
+  "lemma": "穿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to wear",
+   "to put on",
+   "to dress",
+   "to bore through"
+  ],
+  "audio": [],
+  "simplified": "穿",
+  "traditional": "穿",
+  "pinyin": "chuān",
+  "pinyinNumbered": "chuan1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:学校:n",
+  "lang": "zh",
+  "lemma": "学校",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "school"
+  ],
+  "audio": [],
+  "simplified": "学校",
+  "traditional": "學校",
+  "pinyin": "xué xiào",
+  "pinyinNumbered": "xue2 xiao4",
+  "tones": [
+   2,
+   4
+  ]
+ },
+ {
+  "id": "zh:花:v",
+  "lang": "zh",
+  "lemma": "花",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "flower",
+   "blossom",
+   "fancy pattern",
+   "florid"
+  ],
+  "audio": [],
+  "simplified": "花",
+  "traditional": "花",
+  "pinyin": "huā",
+  "pinyinNumbered": "hua1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:坐:v",
+  "lang": "zh",
+  "lemma": "坐",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to sit",
+   "to take a seat",
+   "to take (a bus, airplane etc)",
+   "to bear fruit"
+  ],
+  "audio": [],
+  "simplified": "坐",
+  "traditional": "坐",
+  "pinyin": "zuò",
+  "pinyinNumbered": "zuo4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:早:ad",
+  "lang": "zh",
+  "lemma": "早",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "ad",
+  "glosses": [
+   "early",
+   "morning",
+   "Good morning!",
+   "long ago"
+  ],
+  "audio": [],
+  "simplified": "早",
+  "traditional": "早",
+  "pinyin": "zǎo",
+  "pinyinNumbered": "zao3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:们:k",
+  "lang": "zh",
+  "lemma": "们",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "k",
+  "glosses": [
+   "plural marker for pronouns, and nouns referring to individuals"
+  ],
+  "audio": [],
+  "simplified": "们",
+  "traditional": "們",
+  "pinyin": "men",
+  "pinyinNumbered": "men5",
+  "tones": [
+   5
+  ]
+ },
+ {
+  "id": "zh:身上:s",
+  "lang": "zh",
+  "lemma": "身上",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "s",
+  "glosses": [
+   "on the body",
+   "at hand",
+   "among"
+  ],
+  "audio": [],
+  "simplified": "身上",
+  "traditional": "身上",
+  "pinyin": "shēn shang",
+  "pinyinNumbered": "shen1 shang5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:干:v",
+  "lang": "zh",
+  "lemma": "干",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "tree trunk",
+   "main part of sth",
+   "to manage",
+   "to work"
+  ],
+  "audio": [],
+  "simplified": "干",
+  "traditional": "幹",
+  "pinyin": "gàn",
+  "pinyinNumbered": "gan4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:认识:v",
+  "lang": "zh",
+  "lemma": "认识",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to know",
+   "to recognize",
+   "to be familiar with",
+   "to get acquainted with sb"
+  ],
+  "audio": [],
+  "simplified": "认识",
+  "traditional": "認識",
+  "pinyin": "rèn shi",
+  "pinyinNumbered": "ren4 shi5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:睡:v",
+  "lang": "zh",
+  "lemma": "睡",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to sleep",
+   "to lie down"
+  ],
+  "audio": [],
+  "simplified": "睡",
+  "traditional": "睡",
+  "pinyin": "shuì",
+  "pinyinNumbered": "shui4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:明天:t",
+  "lang": "zh",
+  "lemma": "明天",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "tomorrow"
+  ],
+  "audio": [],
+  "simplified": "明天",
+  "traditional": "明天",
+  "pinyin": "míng tiān",
+  "pinyinNumbered": "ming2 tian1",
+  "tones": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:回来:v",
+  "lang": "zh",
+  "lemma": "回来",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to return; to come back"
+  ],
+  "audio": [],
+  "simplified": "回来",
+  "traditional": "回來",
+  "pinyin": "huí lai",
+  "pinyinNumbered": "hui2 lai5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:四:m",
+  "lang": "zh",
+  "lemma": "四",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "four",
+   "4"
+  ],
+  "audio": [],
+  "simplified": "四",
+  "traditional": "四",
+  "pinyin": "sì",
+  "pinyinNumbered": "si4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:块:q",
+  "lang": "zh",
+  "lemma": "块",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "q",
+  "glosses": [
+   "lump; chunk; piece",
+   "classifier for pieces of cloth, cake, soap etc",
+   "(coll.) classifier for money and currency units"
+  ],
+  "audio": [],
+  "simplified": "块",
+  "traditional": "塊",
+  "pinyin": "kuài",
+  "pinyinNumbered": "kuai4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:外:f",
+  "lang": "zh",
+  "lemma": "外",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "outside",
+   "in addition",
+   "foreign",
+   "external"
+  ],
+  "audio": [],
+  "simplified": "外",
+  "traditional": "外",
+  "pinyin": "wài",
+  "pinyinNumbered": "wai4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:晚上:t",
+  "lang": "zh",
+  "lemma": "晚上",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "evening",
+   "night",
+   "in the evening"
+  ],
+  "audio": [],
+  "simplified": "晚上",
+  "traditional": "晚上",
+  "pinyin": "wǎn shang",
+  "pinyinNumbered": "wan3 shang5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:妈:n",
+  "lang": "zh",
+  "lemma": "妈",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "ma",
+   "mom",
+   "mother"
+  ],
+  "audio": [],
+  "simplified": "妈",
+  "traditional": "媽",
+  "pinyin": "mā",
+  "pinyinNumbered": "ma1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:球:n",
+  "lang": "zh",
+  "lemma": "球",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "ball",
+   "sphere",
+   "globe",
+   "ball game"
+  ],
+  "audio": [],
+  "simplified": "球",
+  "traditional": "球",
+  "pinyin": "qiú",
+  "pinyinNumbered": "qiu2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:谢谢:v",
+  "lang": "zh",
+  "lemma": "谢谢",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to thank",
+   "thanks",
+   "thank you"
+  ],
+  "audio": [],
+  "simplified": "谢谢",
+  "traditional": "謝謝",
+  "pinyin": "xiè xie",
+  "pinyinNumbered": "xie4 xie5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:学:v",
+  "lang": "zh",
+  "lemma": "学",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to learn",
+   "to study",
+   "to imitate",
+   "science"
+  ],
+  "audio": [],
+  "simplified": "学",
+  "traditional": "學",
+  "pinyin": "xué",
+  "pinyinNumbered": "xue2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:多少:r",
+  "lang": "zh",
+  "lemma": "多少",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "how much?",
+   "how many?",
+   "(phone number, student ID etc) what number?"
+  ],
+  "audio": [],
+  "simplified": "多少",
+  "traditional": "多少",
+  "pinyin": "duō shao",
+  "pinyinNumbered": "duo1 shao5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:第二:m",
+  "lang": "zh",
+  "lemma": "第二",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "second",
+   "number two",
+   "next",
+   "secondary"
+  ],
+  "audio": [],
+  "simplified": "第二",
+  "traditional": "第二",
+  "pinyin": "dì èr",
+  "pinyinNumbered": "di4 er4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:妈妈:n",
+  "lang": "zh",
+  "lemma": "妈妈",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "mama",
+   "mommy",
+   "mother"
+  ],
+  "audio": [],
+  "simplified": "妈妈",
+  "traditional": "媽媽",
+  "pinyin": "mā ma",
+  "pinyinNumbered": "ma1 ma5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:错:v",
+  "lang": "zh",
+  "lemma": "错",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "mistake",
+   "wrong",
+   "bad",
+   "interlocking"
+  ],
+  "audio": [],
+  "simplified": "错",
+  "traditional": "錯",
+  "pinyin": "cuò",
+  "pinyinNumbered": "cuo4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:少:a",
+  "lang": "zh",
+  "lemma": "少",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "few",
+   "less",
+   "to lack",
+   "to be missing"
+  ],
+  "audio": [],
+  "simplified": "少",
+  "traditional": "少",
+  "pinyin": "shǎo",
+  "pinyinNumbered": "shao3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:别的:r",
+  "lang": "zh",
+  "lemma": "别的",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "else",
+   "other"
+  ],
+  "audio": [],
+  "simplified": "别的",
+  "traditional": "別的",
+  "pinyin": "bié de",
+  "pinyinNumbered": "bie2 de5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:难:ad",
+  "lang": "zh",
+  "lemma": "难",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "ad",
+  "glosses": [
+   "difficult (to...)",
+   "problem",
+   "difficulty",
+   "difficult"
+  ],
+  "audio": [],
+  "simplified": "难",
+  "traditional": "難",
+  "pinyin": "nán",
+  "pinyinNumbered": "nan2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:电影:n",
+  "lang": "zh",
+  "lemma": "电影",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "movie; film"
+  ],
+  "audio": [],
+  "simplified": "电影",
+  "traditional": "電影",
+  "pinyin": "diàn yǐng",
+  "pinyinNumbered": "dian4 ying3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:间:q",
+  "lang": "zh",
+  "lemma": "间",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "q",
+  "glosses": [
+   "between",
+   "among",
+   "within a definite time or space",
+   "room"
+  ],
+  "audio": [],
+  "simplified": "间",
+  "traditional": "間",
+  "pinyin": "jiān",
+  "pinyinNumbered": "jian1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:哪:r",
+  "lang": "zh",
+  "lemma": "哪",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "how",
+   "which"
+  ],
+  "audio": [],
+  "simplified": "哪",
+  "traditional": "哪",
+  "pinyin": "nǎ",
+  "pinyinNumbered": "na3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:跑:v",
+  "lang": "zh",
+  "lemma": "跑",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to run",
+   "to run away",
+   "to escape",
+   "to run around (on errands etc)"
+  ],
+  "audio": [],
+  "simplified": "跑",
+  "traditional": "跑",
+  "pinyin": "pǎo",
+  "pinyinNumbered": "pao3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:回家:v",
+  "lang": "zh",
+  "lemma": "回家",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to return home"
+  ],
+  "audio": [],
+  "simplified": "回家",
+  "traditional": "回家",
+  "pinyin": "huí jiā",
+  "pinyinNumbered": "hui2 jia1",
+  "tones": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:昨天:t",
+  "lang": "zh",
+  "lemma": "昨天",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "yesterday"
+  ],
+  "audio": [],
+  "simplified": "昨天",
+  "traditional": "昨天",
+  "pinyin": "zuó tiān",
+  "pinyinNumbered": "zuo2 tian1",
+  "tones": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:晚:tg",
+  "lang": "zh",
+  "lemma": "晚",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "tg",
+  "glosses": [
+   "evening",
+   "night",
+   "late"
+  ],
+  "audio": [],
+  "simplified": "晚",
+  "traditional": "晚",
+  "pinyin": "wǎn",
+  "pinyinNumbered": "wan3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:书:n",
+  "lang": "zh",
+  "lemma": "书",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "book",
+   "letter",
+   "document",
+   "to write"
+  ],
+  "audio": [],
+  "simplified": "书",
+  "traditional": "書",
+  "pinyin": "shū",
+  "pinyinNumbered": "shu1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:五:m",
+  "lang": "zh",
+  "lemma": "五",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "five",
+   "5"
+  ],
+  "audio": [],
+  "simplified": "五",
+  "traditional": "五",
+  "pinyin": "wǔ",
+  "pinyinNumbered": "wu3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:先生:n",
+  "lang": "zh",
+  "lemma": "先生",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "teacher",
+   "gentleman; sir; mister (Mr.)",
+   "husband",
+   "(dialect) doctor"
+  ],
+  "audio": [],
+  "simplified": "先生",
+  "traditional": "先生",
+  "pinyin": "xiān sheng",
+  "pinyinNumbered": "xian1 sheng5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:男:b",
+  "lang": "zh",
+  "lemma": "男",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "b",
+  "glosses": [
+   "male",
+   "Baron, lowest of five orders of nobility 位"
+  ],
+  "audio": [],
+  "simplified": "男",
+  "traditional": "男",
+  "pinyin": "nán",
+  "pinyinNumbered": "nan2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:动:v",
+  "lang": "zh",
+  "lemma": "动",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "(of sth) to move",
+   "to set in movement",
+   "to displace",
+   "to touch"
+  ],
+  "audio": [],
+  "simplified": "动",
+  "traditional": "動",
+  "pinyin": "dòng",
+  "pinyinNumbered": "dong4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:医院:n",
+  "lang": "zh",
+  "lemma": "医院",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "hospital"
+  ],
+  "audio": [],
+  "simplified": "医院",
+  "traditional": "醫院",
+  "pinyin": "yī yuàn",
+  "pinyinNumbered": "yi1 yuan4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:重:a",
+  "lang": "zh",
+  "lemma": "重",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "heavy",
+   "serious",
+   "to attach importance to"
+  ],
+  "audio": [],
+  "simplified": "重",
+  "traditional": "重",
+  "pinyin": "zhòng",
+  "pinyinNumbered": "zhong4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:真的:d",
+  "lang": "zh",
+  "lemma": "真的",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "really, truly, indeed"
+  ],
+  "audio": [],
+  "simplified": "真的",
+  "traditional": "真的",
+  "pinyin": "zhēn de",
+  "pinyinNumbered": "zhen1 de5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:子:g",
+  "lang": "zh",
+  "lemma": "子",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "g",
+  "glosses": [
+   "son",
+   "child",
+   "seed",
+   "egg"
+  ],
+  "audio": [],
+  "simplified": "子",
+  "traditional": "子",
+  "pinyin": "zǐ",
+  "pinyinNumbered": "zi3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:远:a",
+  "lang": "zh",
+  "lemma": "远",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "far",
+   "distant",
+   "remote",
+   "(intensifier in a comparison) by far"
+  ],
+  "audio": [],
+  "simplified": "远",
+  "traditional": "遠",
+  "pinyin": "yuǎn",
+  "pinyinNumbered": "yuan3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:口:q",
+  "lang": "zh",
+  "lemma": "口",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "q",
+  "glosses": [
+   "mouth",
+   "classifier for things with mouths (people, domestic animals, cannons, wells etc)",
+   "classifier for bites or mouthfuls"
+  ],
+  "audio": [],
+  "simplified": "口",
+  "traditional": "口",
+  "pinyin": "kǒu",
+  "pinyinNumbered": "kou3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:学生:n",
+  "lang": "zh",
+  "lemma": "学生",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "student",
+   "schoolchild"
+  ],
+  "audio": [],
+  "simplified": "学生",
+  "traditional": "學生",
+  "pinyin": "xué sheng",
+  "pinyinNumbered": "xue2 sheng5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:二:m",
+  "lang": "zh",
+  "lemma": "二",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "two",
+   "2",
+   "(Beijing dialect) stupid"
+  ],
+  "audio": [],
+  "simplified": "二",
+  "traditional": "二",
+  "pinyin": "èr",
+  "pinyinNumbered": "er4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:儿子:n",
+  "lang": "zh",
+  "lemma": "儿子",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "son"
+  ],
+  "audio": [],
+  "simplified": "儿子",
+  "traditional": "兒子",
+  "pinyin": "ér zi",
+  "pinyinNumbered": "er2 zi5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:明白:v",
+  "lang": "zh",
+  "lemma": "明白",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "clear",
+   "obvious",
+   "unequivocal",
+   "to understand"
+  ],
+  "audio": [],
+  "simplified": "明白",
+  "traditional": "明白",
+  "pinyin": "míng bai",
+  "pinyinNumbered": "ming2 bai5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:杯:q",
+  "lang": "zh",
+  "lemma": "杯",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "q",
+  "glosses": [
+   "cup",
+   "trophy cup",
+   "classifier for certain containers of liquids: glass, cup"
+  ],
+  "audio": [],
+  "simplified": "杯",
+  "traditional": "杯",
+  "pinyin": "bēi",
+  "pinyinNumbered": "bei1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:记得:v",
+  "lang": "zh",
+  "lemma": "记得",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to remember"
+  ],
+  "audio": [],
+  "simplified": "记得",
+  "traditional": "記得",
+  "pinyin": "jì de",
+  "pinyinNumbered": "ji4 de5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:歌:n",
+  "lang": "zh",
+  "lemma": "歌",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "song",
+   "to sing"
+  ],
+  "audio": [],
+  "simplified": "歌",
+  "traditional": "歌",
+  "pinyin": "gē",
+  "pinyinNumbered": "ge1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:半:m",
+  "lang": "zh",
+  "lemma": "半",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "half",
+   "semi-",
+   "incomplete",
+   "(after a number) and a half"
+  ],
+  "audio": [],
+  "simplified": "半",
+  "traditional": "半",
+  "pinyin": "bàn",
+  "pinyinNumbered": "ban4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:中国:ns",
+  "lang": "zh",
+  "lemma": "中国",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "ns",
+  "glosses": [
+   "China"
+  ],
+  "audio": [],
+  "simplified": "中国",
+  "traditional": "中國",
+  "pinyin": "Zhōng guó",
+  "pinyinNumbered": "Zhong1 guo2",
+  "tones": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "zh:身体:n",
+  "lang": "zh",
+  "lemma": "身体",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "the body",
+   "one's health",
+   "in person"
+  ],
+  "audio": [],
+  "simplified": "身体",
+  "traditional": "身體",
+  "pinyin": "shēn tǐ",
+  "pinyinNumbered": "shen1 ti3",
+  "tones": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "zh:元:q",
+  "lang": "zh",
+  "lemma": "元",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "q",
+  "glosses": [
+   "currency unit (esp. Chinese yuan)",
+   "first",
+   "original",
+   "primary"
+  ],
+  "audio": [],
+  "simplified": "元",
+  "traditional": "元",
+  "pinyin": "yuán",
+  "pinyinNumbered": "yuan2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:哪里:r",
+  "lang": "zh",
+  "lemma": "哪里",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "where?",
+   "somewhere",
+   "anywhere",
+   "wherever"
+  ],
+  "audio": [],
+  "simplified": "哪里",
+  "traditional": "哪裏",
+  "pinyin": "nǎ lǐ",
+  "pinyinNumbered": "na3 li3",
+  "tones": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "zh:包:v",
+  "lang": "zh",
+  "lemma": "包",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to cover",
+   "to wrap",
+   "to hold",
+   "to include"
+  ],
+  "audio": [],
+  "simplified": "包",
+  "traditional": "包",
+  "pinyin": "bāo",
+  "pinyinNumbered": "bao1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:楼:n",
+  "lang": "zh",
+  "lemma": "楼",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "house with more than 1 story",
+   "storied building",
+   "floor"
+  ],
+  "audio": [],
+  "simplified": "楼",
+  "traditional": "樓",
+  "pinyin": "lóu",
+  "pinyinNumbered": "lou2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:那里:r",
+  "lang": "zh",
+  "lemma": "那里",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "there; that place"
+  ],
+  "audio": [],
+  "simplified": "那里",
+  "traditional": "那裏",
+  "pinyin": "nà li",
+  "pinyinNumbered": "na4 li5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:电视:n",
+  "lang": "zh",
+  "lemma": "电视",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "television; TV"
+  ],
+  "audio": [],
+  "simplified": "电视",
+  "traditional": "電視",
+  "pinyin": "diàn shì",
+  "pinyinNumbered": "dian4 shi4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:飞:v",
+  "lang": "zh",
+  "lemma": "飞",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to fly"
+  ],
+  "audio": [],
+  "simplified": "飞",
+  "traditional": "飛",
+  "pinyin": "fēi",
+  "pinyinNumbered": "fei1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:介绍:v",
+  "lang": "zh",
+  "lemma": "介绍",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to introduce (sb to sb)",
+   "to give a presentation",
+   "to present (sb for a job etc)",
+   "introduction"
+  ],
+  "audio": [],
+  "simplified": "介绍",
+  "traditional": "介紹",
+  "pinyin": "jiè shào",
+  "pinyinNumbered": "jie4 shao4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:下午:t",
+  "lang": "zh",
+  "lemma": "下午",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "afternoon",
+   "p.m."
+  ],
+  "audio": [],
+  "simplified": "下午",
+  "traditional": "下午",
+  "pinyin": "xià wǔ",
+  "pinyinNumbered": "xia4 wu3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:出去:v",
+  "lang": "zh",
+  "lemma": "出去",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to go out"
+  ],
+  "audio": [],
+  "simplified": "出去",
+  "traditional": "出去",
+  "pinyin": "chū qù",
+  "pinyinNumbered": "chu1 qu4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:学习:v",
+  "lang": "zh",
+  "lemma": "学习",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to learn",
+   "to study"
+  ],
+  "audio": [],
+  "simplified": "学习",
+  "traditional": "學習",
+  "pinyin": "xué xí",
+  "pinyinNumbered": "xue2 xi2",
+  "tones": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "zh:老师:n",
+  "lang": "zh",
+  "lemma": "老师",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "teacher"
+  ],
+  "audio": [],
+  "simplified": "老师",
+  "traditional": "老師",
+  "pinyin": "lǎo shī",
+  "pinyinNumbered": "lao3 shi1",
+  "tones": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:六:m",
+  "lang": "zh",
+  "lemma": "六",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "six",
+   "6"
+  ],
+  "audio": [],
+  "simplified": "六",
+  "traditional": "六",
+  "pinyin": "liù",
+  "pinyinNumbered": "liu4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:唱:v",
+  "lang": "zh",
+  "lemma": "唱",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to sing",
+   "to call loudly",
+   "to chant"
+  ],
+  "audio": [],
+  "simplified": "唱",
+  "traditional": "唱",
+  "pinyin": "chàng",
+  "pinyinNumbered": "chang4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:大学:n",
+  "lang": "zh",
+  "lemma": "大学",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "university",
+   "college"
+  ],
+  "audio": [],
+  "simplified": "大学",
+  "traditional": "大學",
+  "pinyin": "dà xué",
+  "pinyinNumbered": "da4 xue2",
+  "tones": [
+   4,
+   2
+  ]
+ },
+ {
+  "id": "zh:病:n",
+  "lang": "zh",
+  "lemma": "病",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "illness",
+   "disease",
+   "to fall ill",
+   "defect"
+  ],
+  "audio": [],
+  "simplified": "病",
+  "traditional": "病",
+  "pinyin": "bìng",
+  "pinyinNumbered": "bing4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:医生:n",
+  "lang": "zh",
+  "lemma": "医生",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "doctor"
+  ],
+  "audio": [],
+  "simplified": "医生",
+  "traditional": "醫生",
+  "pinyin": "yī shēng",
+  "pinyinNumbered": "yi1 sheng1",
+  "tones": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "zh:名字:n",
+  "lang": "zh",
+  "lemma": "名字",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "name (of a person or thing)"
+  ],
+  "audio": [],
+  "simplified": "名字",
+  "traditional": "名字",
+  "pinyin": "míng zi",
+  "pinyinNumbered": "ming2 zi5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:她们:r",
+  "lang": "zh",
+  "lemma": "她们",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "they",
+   "them (for females)"
+  ],
+  "audio": [],
+  "simplified": "她们",
+  "traditional": "她們",
+  "pinyin": "tā men",
+  "pinyinNumbered": "ta1 men5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:马上:d",
+  "lang": "zh",
+  "lemma": "马上",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "at once",
+   "right away",
+   "immediately",
+   "on horseback (i.e. by military force)"
+  ],
+  "audio": [],
+  "simplified": "马上",
+  "traditional": "馬上",
+  "pinyin": "mǎ shàng",
+  "pinyinNumbered": "ma3 shang4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:今年:t",
+  "lang": "zh",
+  "lemma": "今年",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "this year"
+  ],
+  "audio": [],
+  "simplified": "今年",
+  "traditional": "今年",
+  "pinyin": "jīn nián",
+  "pinyinNumbered": "jin1 nian2",
+  "tones": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "zh:手机:n",
+  "lang": "zh",
+  "lemma": "手机",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "cell phone",
+   "mobile phone"
+  ],
+  "audio": [],
+  "simplified": "手机",
+  "traditional": "手機",
+  "pinyin": "shǒu jī",
+  "pinyinNumbered": "shou3 ji1",
+  "tones": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:忙:v",
+  "lang": "zh",
+  "lemma": "忙",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "busy",
+   "hurriedly",
+   "to hurry",
+   "to rush"
+  ],
+  "audio": [],
+  "simplified": "忙",
+  "traditional": "忙",
+  "pinyin": "máng",
+  "pinyinNumbered": "mang2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:十:m",
+  "lang": "zh",
+  "lemma": "十",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "ten",
+   "10"
+  ],
+  "audio": [],
+  "simplified": "十",
+  "traditional": "十",
+  "pinyin": "shí",
+  "pinyinNumbered": "shi2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:看见:v",
+  "lang": "zh",
+  "lemma": "看见",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to see",
+   "to catch sight of"
+  ],
+  "audio": [],
+  "simplified": "看见",
+  "traditional": "看見",
+  "pinyin": "kàn jiàn",
+  "pinyinNumbered": "kan4 jian4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:听到:v",
+  "lang": "zh",
+  "lemma": "听到",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to hear"
+  ],
+  "audio": [],
+  "simplified": "听到",
+  "traditional": "聽到",
+  "pinyin": "tīng dào",
+  "pinyinNumbered": "ting1 dao4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:女儿:n",
+  "lang": "zh",
+  "lemma": "女儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "daughter"
+  ],
+  "audio": [],
+  "simplified": "女儿",
+  "traditional": "女兒",
+  "pinyin": "nǚ ér",
+  "pinyinNumbered": "nü3 er2",
+  "tones": [
+   3,
+   2
+  ]
+ },
+ {
+  "id": "zh:说话:v",
+  "lang": "zh",
+  "lemma": "说话",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to speak",
+   "to say",
+   "to talk",
+   "to gossip"
+  ],
+  "audio": [],
+  "simplified": "说话",
+  "traditional": "說話",
+  "pinyin": "shuō huà",
+  "pinyinNumbered": "shuo1 hua4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:汽车:n",
+  "lang": "zh",
+  "lemma": "汽车",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "car",
+   "automobile",
+   "bus"
+  ],
+  "audio": [],
+  "simplified": "汽车",
+  "traditional": "汽車",
+  "pinyin": "qì chē",
+  "pinyinNumbered": "qi4 che1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:爸爸:n",
+  "lang": "zh",
+  "lemma": "爸爸",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "(coll.) father; dad"
+  ],
+  "audio": [],
+  "simplified": "爸爸",
+  "traditional": "爸爸",
+  "pinyin": "bà ba",
+  "pinyinNumbered": "ba4 ba5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:字:n",
+  "lang": "zh",
+  "lemma": "字",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "letter",
+   "symbol",
+   "character",
+   "word"
+  ],
+  "audio": [],
+  "simplified": "字",
+  "traditional": "字",
+  "pinyin": "zì",
+  "pinyinNumbered": "zi4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:高兴:a",
+  "lang": "zh",
+  "lemma": "高兴",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "happy",
+   "glad",
+   "willing (to do sth)",
+   "in a cheerful mood"
+  ],
+  "audio": [],
+  "simplified": "高兴",
+  "traditional": "高興",
+  "pinyin": "gāo xìng",
+  "pinyinNumbered": "gao1 xing4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:白:a",
+  "lang": "zh",
+  "lemma": "白",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "white",
+   "snowy",
+   "pure",
+   "bright"
+  ],
+  "audio": [],
+  "simplified": "白",
+  "traditional": "白",
+  "pinyin": "bái",
+  "pinyinNumbered": "bai2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:去年:t",
+  "lang": "zh",
+  "lemma": "去年",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "last year"
+  ],
+  "audio": [],
+  "simplified": "去年",
+  "traditional": "去年",
+  "pinyin": "qù nián",
+  "pinyinNumbered": "qu4 nian2",
+  "tones": [
+   4,
+   2
+  ]
+ },
+ {
+  "id": "zh:热:a",
+  "lang": "zh",
+  "lemma": "热",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "to warm up",
+   "to heat up",
+   "hot (of weather)",
+   "heat"
+  ],
+  "audio": [],
+  "simplified": "热",
+  "traditional": "熱",
+  "pinyin": "rè",
+  "pinyinNumbered": "re4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:试:v",
+  "lang": "zh",
+  "lemma": "试",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to test",
+   "to try",
+   "experiment",
+   "examination"
+  ],
+  "audio": [],
+  "simplified": "试",
+  "traditional": "試",
+  "pinyin": "shì",
+  "pinyinNumbered": "shi4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:来到:v",
+  "lang": "zh",
+  "lemma": "来到",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to arrive; to come"
+  ],
+  "audio": [],
+  "simplified": "来到",
+  "traditional": "來到",
+  "pinyin": "lái dào",
+  "pinyinNumbered": "lai2 dao4",
+  "tones": [
+   2,
+   4
+  ]
+ },
+ {
+  "id": "zh:睡觉:v",
+  "lang": "zh",
+  "lemma": "睡觉",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to go to bed",
+   "to sleep"
+  ],
+  "audio": [],
+  "simplified": "睡觉",
+  "traditional": "睡覺",
+  "pinyin": "shuì jiào",
+  "pinyinNumbered": "shui4 jiao4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:电脑:n",
+  "lang": "zh",
+  "lemma": "电脑",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "computer"
+  ],
+  "audio": [],
+  "simplified": "电脑",
+  "traditional": "電腦",
+  "pinyin": "diàn nǎo",
+  "pinyinNumbered": "dian4 nao3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:票:n",
+  "lang": "zh",
+  "lemma": "票",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "ticket",
+   "ballot",
+   "banknote",
+   "person held for ransom"
+  ],
+  "audio": [],
+  "simplified": "票",
+  "traditional": "票",
+  "pinyin": "piào",
+  "pinyinNumbered": "piao4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:西:f",
+  "lang": "zh",
+  "lemma": "西",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "west"
+  ],
+  "audio": [],
+  "simplified": "西",
+  "traditional": "西",
+  "pinyin": "xī",
+  "pinyinNumbered": "xi1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:床:n",
+  "lang": "zh",
+  "lemma": "床",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "bed",
+   "couch",
+   "classifier for beds"
+  ],
+  "audio": [],
+  "simplified": "床",
+  "traditional": "床",
+  "pinyin": "chuáng",
+  "pinyinNumbered": "chuang2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:第:m",
+  "lang": "zh",
+  "lemma": "第",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "(prefix indicating ordinal number, as in 六 \"sixth\")",
+   "(literary) grades in which successful candidates in the imperial examinations were placed",
+   "(old) residence of a high official",
+   "(literary) but; however"
+  ],
+  "audio": [],
+  "simplified": "第",
+  "traditional": "第",
+  "pinyin": "dì",
+  "pinyinNumbered": "di4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:回到:v",
+  "lang": "zh",
+  "lemma": "回到",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to return to"
+  ],
+  "audio": [],
+  "simplified": "回到",
+  "traditional": "回到",
+  "pinyin": "huí dào",
+  "pinyinNumbered": "hui2 dao4",
+  "tones": [
+   2,
+   4
+  ]
+ },
+ {
+  "id": "zh:差:a",
+  "lang": "zh",
+  "lemma": "差",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "different",
+   "wrong; mistaken",
+   "to fall short; to lack",
+   "not up to standard; inferior"
+  ],
+  "audio": [],
+  "simplified": "差",
+  "traditional": "差",
+  "pinyin": "chà",
+  "pinyinNumbered": "cha4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:家里:s",
+  "lang": "zh",
+  "lemma": "家里",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "s",
+  "glosses": [
+   "home"
+  ],
+  "audio": [],
+  "simplified": "家里",
+  "traditional": "家裡",
+  "pinyin": "jiā lǐ",
+  "pinyinNumbered": "jia1 li3",
+  "tones": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "zh:教:v",
+  "lang": "zh",
+  "lemma": "教",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to teach"
+  ],
+  "audio": [],
+  "simplified": "教",
+  "traditional": "教",
+  "pinyin": "jiāo",
+  "pinyinNumbered": "jiao1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:不用:d",
+  "lang": "zh",
+  "lemma": "不用",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "need not"
+  ],
+  "audio": [],
+  "simplified": "不用",
+  "traditional": "不用",
+  "pinyin": "bù yòng",
+  "pinyinNumbered": "bu4 yong4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:读:v",
+  "lang": "zh",
+  "lemma": "读",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to read out; to read aloud",
+   "to read",
+   "to attend (school); to study (a subject in school)",
+   "to pronounce"
+  ],
+  "audio": [],
+  "simplified": "读",
+  "traditional": "讀",
+  "pinyin": "dú",
+  "pinyinNumbered": "du2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:忘:v",
+  "lang": "zh",
+  "lemma": "忘",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to forget",
+   "to overlook",
+   "to neglect"
+  ],
+  "audio": [],
+  "simplified": "忘",
+  "traditional": "忘",
+  "pinyin": "wàng",
+  "pinyinNumbered": "wang4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:认真:a",
+  "lang": "zh",
+  "lemma": "认真",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "conscientious",
+   "earnest",
+   "serious",
+   "to take seriously"
+  ],
+  "audio": [],
+  "simplified": "认真",
+  "traditional": "認真",
+  "pinyin": "rèn zhēn",
+  "pinyinNumbered": "ren4 zhen1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:电:n",
+  "lang": "zh",
+  "lemma": "电",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "lightning",
+   "electricity",
+   "electric (bound form)",
+   "to get (or give) an electric shock"
+  ],
+  "audio": [],
+  "simplified": "电",
+  "traditional": "電",
+  "pinyin": "diàn",
+  "pinyinNumbered": "dian4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:房子:n",
+  "lang": "zh",
+  "lemma": "房子",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "house",
+   "building (single- or two-story)",
+   "apartment",
+   "room"
+  ],
+  "audio": [],
+  "simplified": "房子",
+  "traditional": "房子",
+  "pinyin": "fáng zi",
+  "pinyinNumbered": "fang2 zi5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:冷:a",
+  "lang": "zh",
+  "lemma": "冷",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "cold"
+  ],
+  "audio": [],
+  "simplified": "冷",
+  "traditional": "冷",
+  "pinyin": "lěng",
+  "pinyinNumbered": "leng3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:山:n",
+  "lang": "zh",
+  "lemma": "山",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "mountain; hill",
+   "(coll.) small bundle of straw for silkworms to spin cocoons on"
+  ],
+  "audio": [],
+  "simplified": "山",
+  "traditional": "山",
+  "pinyin": "shān",
+  "pinyinNumbered": "shan1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:常:d",
+  "lang": "zh",
+  "lemma": "常",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "always",
+   "ever",
+   "often",
+   "frequently"
+  ],
+  "audio": [],
+  "simplified": "常",
+  "traditional": "常",
+  "pinyin": "cháng",
+  "pinyinNumbered": "chang2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:飞机:n",
+  "lang": "zh",
+  "lemma": "飞机",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "airplane"
+  ],
+  "audio": [],
+  "simplified": "飞机",
+  "traditional": "飛機",
+  "pinyin": "fēi jī",
+  "pinyinNumbered": "fei1 ji1",
+  "tones": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "zh:早上:t",
+  "lang": "zh",
+  "lemma": "早上",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "early morning"
+  ],
+  "audio": [],
+  "simplified": "早上",
+  "traditional": "早上",
+  "pinyin": "zǎo shang",
+  "pinyinNumbered": "zao3 shang5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:回答:v",
+  "lang": "zh",
+  "lemma": "回答",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to reply; to answer",
+   "reply; answer"
+  ],
+  "audio": [],
+  "simplified": "回答",
+  "traditional": "回答",
+  "pinyin": "huí dá",
+  "pinyinNumbered": "hui2 da2",
+  "tones": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "zh:记:v",
+  "lang": "zh",
+  "lemma": "记",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to record",
+   "to note",
+   "to memorize",
+   "to remember"
+  ],
+  "audio": [],
+  "simplified": "记",
+  "traditional": "記",
+  "pinyin": "jì",
+  "pinyinNumbered": "ji4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:关:v",
+  "lang": "zh",
+  "lemma": "关",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "mountain pass",
+   "to close; to shut; to turn off",
+   "to confine; to lock (sb) up; to shut (sb in a room, a bird in a cage etc)",
+   "to concern; to involve"
+  ],
+  "audio": [],
+  "simplified": "关",
+  "traditional": "關",
+  "pinyin": "guān",
+  "pinyinNumbered": "guan1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:哥:n",
+  "lang": "zh",
+  "lemma": "哥",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "elder brother"
+  ],
+  "audio": [],
+  "simplified": "哥",
+  "traditional": "哥",
+  "pinyin": "gē",
+  "pinyinNumbered": "ge1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:爸:n",
+  "lang": "zh",
+  "lemma": "爸",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "father",
+   "dad",
+   "pa",
+   "papa"
+  ],
+  "audio": [],
+  "simplified": "爸",
+  "traditional": "爸",
+  "pinyin": "bà",
+  "pinyinNumbered": "ba4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:风:n",
+  "lang": "zh",
+  "lemma": "风",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "wind",
+   "news",
+   "style",
+   "custom"
+  ],
+  "audio": [],
+  "simplified": "风",
+  "traditional": "風",
+  "pinyin": "fēng",
+  "pinyinNumbered": "feng1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:回去:v",
+  "lang": "zh",
+  "lemma": "回去",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to return",
+   "to go back"
+  ],
+  "audio": [],
+  "simplified": "回去",
+  "traditional": "回去",
+  "pinyin": "huí qu",
+  "pinyinNumbered": "hui2 qu5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:累:a",
+  "lang": "zh",
+  "lemma": "累",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "tired",
+   "weary",
+   "to strain",
+   "to wear out"
+  ],
+  "audio": [],
+  "simplified": "累",
+  "traditional": "累",
+  "pinyin": "lèi",
+  "pinyinNumbered": "lei4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:打开:v",
+  "lang": "zh",
+  "lemma": "打开",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to open",
+   "to show (a ticket)",
+   "to turn on",
+   "to switch on"
+  ],
+  "audio": [],
+  "simplified": "打开",
+  "traditional": "打開",
+  "pinyin": "dǎ kāi",
+  "pinyinNumbered": "da3 kai1",
+  "tones": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:病人:n",
+  "lang": "zh",
+  "lemma": "病人",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "sick person",
+   "patient",
+   "invalid"
+  ],
+  "audio": [],
+  "simplified": "病人",
+  "traditional": "病人",
+  "pinyin": "bìng rén",
+  "pinyinNumbered": "bing4 ren2",
+  "tones": [
+   4,
+   2
+  ]
+ },
+ {
+  "id": "zh:肉:n",
+  "lang": "zh",
+  "lemma": "肉",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "meat",
+   "flesh",
+   "pulp (of a fruit)",
+   "(coll.) (of a fruit) squashy"
+  ],
+  "audio": [],
+  "simplified": "肉",
+  "traditional": "肉",
+  "pinyin": "ròu",
+  "pinyinNumbered": "rou4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:打电话:v",
+  "lang": "zh",
+  "lemma": "打电话",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to make a telephone call"
+  ],
+  "audio": [],
+  "simplified": "打电话",
+  "traditional": "打電話",
+  "pinyin": "dǎ diàn huà",
+  "pinyinNumbered": "da3 dian4 hua4",
+  "tones": [
+   3,
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:休息:v",
+  "lang": "zh",
+  "lemma": "休息",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "rest",
+   "to rest"
+  ],
+  "audio": [],
+  "simplified": "休息",
+  "traditional": "休息",
+  "pinyin": "xiū xi",
+  "pinyinNumbered": "xiu1 xi5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:班:n",
+  "lang": "zh",
+  "lemma": "班",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "team; class; grade",
+   "(military) squad",
+   "work shift",
+   "classifier for groups of people and scheduled transport vehicles"
+  ],
+  "audio": [],
+  "simplified": "班",
+  "traditional": "班",
+  "pinyin": "bān",
+  "pinyinNumbered": "ban1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:坏:a",
+  "lang": "zh",
+  "lemma": "坏",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "bad",
+   "spoiled",
+   "broken",
+   "to break down"
+  ],
+  "audio": [],
+  "simplified": "坏",
+  "traditional": "壞",
+  "pinyin": "huài",
+  "pinyinNumbered": "huai4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:一边:d",
+  "lang": "zh",
+  "lemma": "一边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "one side",
+   "either side",
+   "on the one hand",
+   "on the other hand"
+  ],
+  "audio": [],
+  "simplified": "一边",
+  "traditional": "一邊",
+  "pinyin": "yī biān",
+  "pinyinNumbered": "yi1 bian1",
+  "tones": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "zh:洗:v",
+  "lang": "zh",
+  "lemma": "洗",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to wash; to bathe",
+   "to develop (photographs)",
+   "to shuffle (cards etc)",
+   "to erase (a recording)"
+  ],
+  "audio": [],
+  "simplified": "洗",
+  "traditional": "洗",
+  "pinyin": "xǐ",
+  "pinyinNumbered": "xi3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:有的:r",
+  "lang": "zh",
+  "lemma": "有的",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "(there are) some (who are...)",
+   "some (exist)"
+  ],
+  "audio": [],
+  "simplified": "有的",
+  "traditional": "有的",
+  "pinyin": "yǒu de",
+  "pinyinNumbered": "you3 de5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:毛:nr",
+  "lang": "zh",
+  "lemma": "毛",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "nr",
+  "glosses": [
+   "hair",
+   "feather",
+   "down",
+   "wool"
+  ],
+  "audio": [],
+  "simplified": "毛",
+  "traditional": "毛",
+  "pinyin": "máo",
+  "pinyinNumbered": "mao2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:忘记:v",
+  "lang": "zh",
+  "lemma": "忘记",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to forget"
+  ],
+  "audio": [],
+  "simplified": "忘记",
+  "traditional": "忘記",
+  "pinyin": "wàng jì",
+  "pinyinNumbered": "wang4 ji4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:房间:n",
+  "lang": "zh",
+  "lemma": "房间",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "room"
+  ],
+  "audio": [],
+  "simplified": "房间",
+  "traditional": "房間",
+  "pinyin": "fáng jiān",
+  "pinyinNumbered": "fang2 jian1",
+  "tones": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:八:m",
+  "lang": "zh",
+  "lemma": "八",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "eight; 8"
+  ],
+  "audio": [],
+  "simplified": "八",
+  "traditional": "八",
+  "pinyin": "bā",
+  "pinyinNumbered": "ba1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:左:f",
+  "lang": "zh",
+  "lemma": "左",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "left",
+   "the Left (politics)",
+   "east",
+   "unorthodox"
+  ],
+  "audio": [],
+  "simplified": "左",
+  "traditional": "左",
+  "pinyin": "zuǒ",
+  "pinyinNumbered": "zuo3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:吃饭:v",
+  "lang": "zh",
+  "lemma": "吃饭",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to have a meal",
+   "to eat",
+   "to make a living"
+  ],
+  "audio": [],
+  "simplified": "吃饭",
+  "traditional": "吃飯",
+  "pinyin": "chī fàn",
+  "pinyinNumbered": "chi1 fan4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:动作:n",
+  "lang": "zh",
+  "lemma": "动作",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "movement; motion; action",
+   "to act; to move"
+  ],
+  "audio": [],
+  "simplified": "动作",
+  "traditional": "動作",
+  "pinyin": "dòng zuò",
+  "pinyinNumbered": "dong4 zuo4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:七:m",
+  "lang": "zh",
+  "lemma": "七",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "seven",
+   "7"
+  ],
+  "audio": [],
+  "simplified": "七",
+  "traditional": "七",
+  "pinyin": "qī",
+  "pinyinNumbered": "qi1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:菜:n",
+  "lang": "zh",
+  "lemma": "菜",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "dish (type of food)",
+   "vegetable",
+   "cuisine",
+   "(coll.) (one's) type"
+  ],
+  "audio": [],
+  "simplified": "菜",
+  "traditional": "菜",
+  "pinyin": "cài",
+  "pinyinNumbered": "cai4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:衣服:n",
+  "lang": "zh",
+  "lemma": "衣服",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "clothes"
+  ],
+  "audio": [],
+  "simplified": "衣服",
+  "traditional": "衣服",
+  "pinyin": "yī fu",
+  "pinyinNumbered": "yi1 fu5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:饿:v",
+  "lang": "zh",
+  "lemma": "饿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to be hungry",
+   "hungry",
+   "to starve (sb)"
+  ],
+  "audio": [],
+  "simplified": "饿",
+  "traditional": "餓",
+  "pinyin": "è",
+  "pinyinNumbered": "e4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:树:n",
+  "lang": "zh",
+  "lemma": "树",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "tree",
+   "to cultivate",
+   "to set up"
+  ],
+  "audio": [],
+  "simplified": "树",
+  "traditional": "樹",
+  "pinyin": "shù",
+  "pinyinNumbered": "shu4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:右:f",
+  "lang": "zh",
+  "lemma": "右",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "(bound form) right; right-hand side",
+   "(bound form) (politics) right of center",
+   "(bound form) (old) west",
+   "(literary) the right side as the side of precedence"
+  ],
+  "audio": [],
+  "simplified": "右",
+  "traditional": "右",
+  "pinyin": "yòu",
+  "pinyinNumbered": "you4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:上班:v",
+  "lang": "zh",
+  "lemma": "上班",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to go to work",
+   "to be on duty",
+   "to start work",
+   "to go to the office"
+  ],
+  "audio": [],
+  "simplified": "上班",
+  "traditional": "上班",
+  "pinyin": "shàng bān",
+  "pinyinNumbered": "shang4 ban1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:生日:n",
+  "lang": "zh",
+  "lemma": "生日",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "birthday"
+  ],
+  "audio": [],
+  "simplified": "生日",
+  "traditional": "生日",
+  "pinyin": "shēng rì",
+  "pinyinNumbered": "sheng1 ri4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:东:f",
+  "lang": "zh",
+  "lemma": "东",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "east",
+   "host (i.e. sitting on east side of guest)",
+   "landlord"
+  ],
+  "audio": [],
+  "simplified": "东",
+  "traditional": "東",
+  "pinyin": "dōng",
+  "pinyinNumbered": "dong1",
+  "tones": [
+   1
+  ]
+ },
+ {
+  "id": "zh:姐姐:n",
+  "lang": "zh",
+  "lemma": "姐姐",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "older sister"
+  ],
+  "audio": [],
+  "simplified": "姐姐",
+  "traditional": "姐姐",
+  "pinyin": "jiě jie",
+  "pinyinNumbered": "jie3 jie5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:课:n",
+  "lang": "zh",
+  "lemma": "课",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "subject",
+   "course",
+   "class",
+   "lesson"
+  ],
+  "audio": [],
+  "simplified": "课",
+  "traditional": "課",
+  "pinyin": "kè",
+  "pinyinNumbered": "ke4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:国:n",
+  "lang": "zh",
+  "lemma": "国",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "country; nation; state",
+   "(bound form) national"
+  ],
+  "audio": [],
+  "simplified": "国",
+  "traditional": "國",
+  "pinyin": "guó",
+  "pinyinNumbered": "guo2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:饭:n",
+  "lang": "zh",
+  "lemma": "饭",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "cooked rice",
+   "meal",
+   "(loanword) fan",
+   "devotee"
+  ],
+  "audio": [],
+  "simplified": "饭",
+  "traditional": "飯",
+  "pinyin": "fàn",
+  "pinyinNumbered": "fan4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:一半:m",
+  "lang": "zh",
+  "lemma": "一半",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "half"
+  ],
+  "audio": [],
+  "simplified": "一半",
+  "traditional": "一半",
+  "pinyin": "yī bàn",
+  "pinyinNumbered": "yi1 ban4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:家人:n",
+  "lang": "zh",
+  "lemma": "家人",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "family member",
+   "(old) servant"
+  ],
+  "audio": [],
+  "simplified": "家人",
+  "traditional": "家人",
+  "pinyin": "jiā rén",
+  "pinyinNumbered": "jia1 ren2",
+  "tones": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "zh:有时:d",
+  "lang": "zh",
+  "lemma": "有时",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "sometimes",
+   "now and then"
+  ],
+  "audio": [],
+  "simplified": "有时",
+  "traditional": "有時",
+  "pinyin": "yǒu shí",
+  "pinyinNumbered": "you3 shi2",
+  "tones": [
+   3,
+   2
+  ]
+ },
+ {
+  "id": "zh:小姐:n",
+  "lang": "zh",
+  "lemma": "小姐",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "young lady",
+   "miss",
+   "(slang) prostitute"
+  ],
+  "audio": [],
+  "simplified": "小姐",
+  "traditional": "小姐",
+  "pinyin": "xiǎo jie",
+  "pinyinNumbered": "xiao3 jie5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:对不起:v",
+  "lang": "zh",
+  "lemma": "对不起",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "I'm sorry; excuse me; I beg your pardon",
+   "to let (sb) down; to disappoint"
+  ],
+  "audio": [],
+  "simplified": "对不起",
+  "traditional": "對不起",
+  "pinyin": "duì bu qǐ",
+  "pinyinNumbered": "dui4 bu5 qi3",
+  "tones": [
+   4,
+   5,
+   3
+  ]
+ },
+ {
+  "id": "zh:进去:v",
+  "lang": "zh",
+  "lemma": "进去",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to go in"
+  ],
+  "audio": [],
+  "simplified": "进去",
+  "traditional": "進去",
+  "pinyin": "jìn qù",
+  "pinyinNumbered": "jin4 qu4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:哥哥:n",
+  "lang": "zh",
+  "lemma": "哥哥",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "older brother"
+  ],
+  "audio": [],
+  "simplified": "哥哥",
+  "traditional": "哥哥",
+  "pinyin": "gē ge",
+  "pinyinNumbered": "ge1 ge5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:没什么:v",
+  "lang": "zh",
+  "lemma": "没什么",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "nothing",
+   "it doesn't matter",
+   "it's nothing",
+   "never mind"
+  ],
+  "audio": [],
+  "simplified": "没什么",
+  "traditional": "沒什麼",
+  "pinyin": "méi shén me",
+  "pinyinNumbered": "mei2 shen2 me5",
+  "tones": [
+   2,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:路上:s",
+  "lang": "zh",
+  "lemma": "路上",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "s",
+  "glosses": [
+   "on the road",
+   "on a journey",
+   "road surface"
+  ],
+  "audio": [],
+  "simplified": "路上",
+  "traditional": "路上",
+  "pinyin": "lù shang",
+  "pinyinNumbered": "lu4 shang5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:天气:n",
+  "lang": "zh",
+  "lemma": "天气",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "weather"
+  ],
+  "audio": [],
+  "simplified": "天气",
+  "traditional": "天氣",
+  "pinyin": "tiān qì",
+  "pinyinNumbered": "tian1 qi4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:最好:d",
+  "lang": "zh",
+  "lemma": "最好",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "best",
+   "(you) had better (do what we suggest)"
+  ],
+  "audio": [],
+  "simplified": "最好",
+  "traditional": "最好",
+  "pinyin": "zuì hǎo",
+  "pinyinNumbered": "zui4 hao3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:南:b",
+  "lang": "zh",
+  "lemma": "南",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "b",
+  "glosses": [
+   "south"
+  ],
+  "audio": [],
+  "simplified": "南",
+  "traditional": "南",
+  "pinyin": "nán",
+  "pinyinNumbered": "nan2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:考试:vn",
+  "lang": "zh",
+  "lemma": "考试",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "vn",
+  "glosses": [
+   "to take an exam",
+   "exam"
+  ],
+  "audio": [],
+  "simplified": "考试",
+  "traditional": "考試",
+  "pinyin": "kǎo shì",
+  "pinyinNumbered": "kao3 shi4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:有时候:d",
+  "lang": "zh",
+  "lemma": "有时候",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "sometimes"
+  ],
+  "audio": [],
+  "simplified": "有时候",
+  "traditional": "有時候",
+  "pinyin": "yǒu shí hou",
+  "pinyinNumbered": "you3 shi2 hou5",
+  "tones": [
+   3,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:慢:a",
+  "lang": "zh",
+  "lemma": "慢",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "slow"
+  ],
+  "audio": [],
+  "simplified": "慢",
+  "traditional": "慢",
+  "pinyin": "màn",
+  "pinyinNumbered": "man4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:旁边:f",
+  "lang": "zh",
+  "lemma": "旁边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "side; adjacent place"
+  ],
+  "audio": [],
+  "simplified": "旁边",
+  "traditional": "旁邊",
+  "pinyin": "páng biān",
+  "pinyinNumbered": "pang2 bian1",
+  "tones": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:同学:n",
+  "lang": "zh",
+  "lemma": "同学",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "to study at the same school",
+   "fellow student",
+   "classmate"
+  ],
+  "audio": [],
+  "simplified": "同学",
+  "traditional": "同學",
+  "pinyin": "tóng xué",
+  "pinyinNumbered": "tong2 xue2",
+  "tones": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "zh:北:f",
+  "lang": "zh",
+  "lemma": "北",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "north",
+   "(classical) to be defeated"
+  ],
+  "audio": [],
+  "simplified": "北",
+  "traditional": "北",
+  "pinyin": "běi",
+  "pinyinNumbered": "bei3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:帮忙:v",
+  "lang": "zh",
+  "lemma": "帮忙",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to help",
+   "to lend a hand",
+   "to do a favor",
+   "to do a good turn"
+  ],
+  "audio": [],
+  "simplified": "帮忙",
+  "traditional": "幫忙",
+  "pinyin": "bāng máng",
+  "pinyinNumbered": "bang1 mang2",
+  "tones": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "zh:进来:v",
+  "lang": "zh",
+  "lemma": "进来",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to come in"
+  ],
+  "audio": [],
+  "simplified": "进来",
+  "traditional": "進來",
+  "pinyin": "jìn lái",
+  "pinyinNumbered": "jin4 lai2",
+  "tones": [
+   4,
+   2
+  ]
+ },
+ {
+  "id": "zh:见面:v",
+  "lang": "zh",
+  "lemma": "见面",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to meet; to see each other"
+  ],
+  "audio": [],
+  "simplified": "见面",
+  "traditional": "見面",
+  "pinyin": "jiàn miàn",
+  "pinyinNumbered": "jian4 mian4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:好看:a",
+  "lang": "zh",
+  "lemma": "好看",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "good-looking",
+   "nice-looking",
+   "good (of a movie, book, TV show etc)",
+   "embarrassed"
+  ],
+  "audio": [],
+  "simplified": "好看",
+  "traditional": "好看",
+  "pinyin": "hǎo kàn",
+  "pinyinNumbered": "hao3 kan4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:中间:f",
+  "lang": "zh",
+  "lemma": "中间",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "the middle; the inside",
+   "in the middle; within; between; among",
+   "during; in the meantime"
+  ],
+  "audio": [],
+  "simplified": "中间",
+  "traditional": "中間",
+  "pinyin": "zhōng jiān",
+  "pinyinNumbered": "zhong1 jian1",
+  "tones": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "zh:女生:n",
+  "lang": "zh",
+  "lemma": "女生",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "schoolgirl",
+   "female student",
+   "girl"
+  ],
+  "audio": [],
+  "simplified": "女生",
+  "traditional": "女生",
+  "pinyin": "nǚ shēng",
+  "pinyinNumbered": "nü3 sheng1",
+  "tones": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:茶:n",
+  "lang": "zh",
+  "lemma": "茶",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "tea",
+   "tea plant"
+  ],
+  "audio": [],
+  "simplified": "茶",
+  "traditional": "茶",
+  "pinyin": "chá",
+  "pinyinNumbered": "cha2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:地点:n",
+  "lang": "zh",
+  "lemma": "地点",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "place",
+   "site",
+   "location",
+   "venue"
+  ],
+  "audio": [],
+  "simplified": "地点",
+  "traditional": "地點",
+  "pinyin": "dì diǎn",
+  "pinyinNumbered": "di4 dian3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:雨:n",
+  "lang": "zh",
+  "lemma": "雨",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "rain"
+  ],
+  "audio": [],
+  "simplified": "雨",
+  "traditional": "雨",
+  "pinyin": "yǔ",
+  "pinyinNumbered": "yu3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:星期:n",
+  "lang": "zh",
+  "lemma": "星期",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "week",
+   "day of the week",
+   "Sunday"
+  ],
+  "audio": [],
+  "simplified": "星期",
+  "traditional": "星期",
+  "pinyin": "xīng qī",
+  "pinyinNumbered": "xing1 qi1",
+  "tones": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "zh:车上:s",
+  "lang": "zh",
+  "lemma": "车上",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "s",
+  "glosses": [
+   "Car"
+  ],
+  "audio": [],
+  "simplified": "车上",
+  "traditional": "車上",
+  "pinyin": "chē shàng",
+  "pinyinNumbered": "che1 shang4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:考:v",
+  "lang": "zh",
+  "lemma": "考",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to check",
+   "to verify",
+   "to test",
+   "to examine"
+  ],
+  "audio": [],
+  "simplified": "考",
+  "traditional": "考",
+  "pinyin": "kǎo",
+  "pinyinNumbered": "kao3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:九:m",
+  "lang": "zh",
+  "lemma": "九",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "nine",
+   "9"
+  ],
+  "audio": [],
+  "simplified": "九",
+  "traditional": "九",
+  "pinyin": "jiǔ",
+  "pinyinNumbered": "jiu3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:妹妹:n",
+  "lang": "zh",
+  "lemma": "妹妹",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "younger sister",
+   "young woman"
+  ],
+  "audio": [],
+  "simplified": "妹妹",
+  "traditional": "妹妹",
+  "pinyin": "mèi mei",
+  "pinyinNumbered": "mei4 mei5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:生气:a",
+  "lang": "zh",
+  "lemma": "生气",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "to get angry",
+   "to take offense",
+   "angry",
+   "vitality"
+  ],
+  "audio": [],
+  "simplified": "生气",
+  "traditional": "生氣",
+  "pinyin": "shēng qì",
+  "pinyinNumbered": "sheng1 qi4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:地上:s",
+  "lang": "zh",
+  "lemma": "地上",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "s",
+  "glosses": [
+   "on the ground",
+   "on the floor"
+  ],
+  "audio": [],
+  "simplified": "地上",
+  "traditional": "地上",
+  "pinyin": "dì shang",
+  "pinyinNumbered": "di4 shang5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:上午:t",
+  "lang": "zh",
+  "lemma": "上午",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "morning"
+  ],
+  "audio": [],
+  "simplified": "上午",
+  "traditional": "上午",
+  "pinyin": "shàng wǔ",
+  "pinyinNumbered": "shang4 wu3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:一会儿:mq",
+  "lang": "zh",
+  "lemma": "一会儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "mq",
+  "glosses": [
+   "a moment",
+   "a while",
+   "in a moment",
+   "now...now..."
+  ],
+  "audio": [],
+  "simplified": "一会儿",
+  "traditional": "一會兒",
+  "pinyin": "yī huì r",
+  "pinyinNumbered": "yi1 hui4 r5",
+  "tones": [
+   1,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:贵:a",
+  "lang": "zh",
+  "lemma": "贵",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "expensive",
+   "noble",
+   "precious",
+   "(honorific) your"
+  ],
+  "audio": [],
+  "simplified": "贵",
+  "traditional": "貴",
+  "pinyin": "guì",
+  "pinyinNumbered": "gui4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:记住:v",
+  "lang": "zh",
+  "lemma": "记住",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to remember",
+   "to bear in mind",
+   "to learn by heart"
+  ],
+  "audio": [],
+  "simplified": "记住",
+  "traditional": "記住",
+  "pinyin": "jì zhu",
+  "pinyinNumbered": "ji4 zhu5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:下次:t",
+  "lang": "zh",
+  "lemma": "下次",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "next time"
+  ],
+  "audio": [],
+  "simplified": "下次",
+  "traditional": "下次",
+  "pinyin": "xià cì",
+  "pinyinNumbered": "xia4 ci4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:知识:n",
+  "lang": "zh",
+  "lemma": "知识",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "knowledge",
+   "intellectual"
+  ],
+  "audio": [],
+  "simplified": "知识",
+  "traditional": "知識",
+  "pinyin": "zhī shi",
+  "pinyinNumbered": "zhi1 shi5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:机场:n",
+  "lang": "zh",
+  "lemma": "机场",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "airport; airfield",
+   "(slang) service provider for Shadowsocks or similar software for circumventing Internet censorship"
+  ],
+  "audio": [],
+  "simplified": "机场",
+  "traditional": "機場",
+  "pinyin": "jī chǎng",
+  "pinyinNumbered": "ji1 chang3",
+  "tones": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "zh:学院:n",
+  "lang": "zh",
+  "lemma": "学院",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "college",
+   "educational institute",
+   "school",
+   "faculty"
+  ],
+  "audio": [],
+  "simplified": "学院",
+  "traditional": "學院",
+  "pinyin": "xué yuàn",
+  "pinyinNumbered": "xue2 yuan4",
+  "tones": [
+   2,
+   4
+  ]
+ },
+ {
+  "id": "zh:老人:n",
+  "lang": "zh",
+  "lemma": "老人",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "old man or woman",
+   "the elderly",
+   "one's aged parents or grandparents"
+  ],
+  "audio": [],
+  "simplified": "老人",
+  "traditional": "老人",
+  "pinyin": "lǎo rén",
+  "pinyinNumbered": "lao3 ren2",
+  "tones": [
+   3,
+   2
+  ]
+ },
+ {
+  "id": "zh:页:q",
+  "lang": "zh",
+  "lemma": "页",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "q",
+  "glosses": [
+   "page",
+   "leaf"
+  ],
+  "audio": [],
+  "simplified": "页",
+  "traditional": "頁",
+  "pinyin": "yè",
+  "pinyinNumbered": "ye4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:工人:n",
+  "lang": "zh",
+  "lemma": "工人",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "worker"
+  ],
+  "audio": [],
+  "simplified": "工人",
+  "traditional": "工人",
+  "pinyin": "gōng rén",
+  "pinyinNumbered": "gong1 ren2",
+  "tones": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "zh:那边:r",
+  "lang": "zh",
+  "lemma": "那边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "over there",
+   "yonder"
+  ],
+  "audio": [],
+  "simplified": "那边",
+  "traditional": "那邊",
+  "pinyin": "nà bian",
+  "pinyinNumbered": "na4 bian5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:弟弟:n",
+  "lang": "zh",
+  "lemma": "弟弟",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "younger brother"
+  ],
+  "audio": [],
+  "simplified": "弟弟",
+  "traditional": "弟弟",
+  "pinyin": "dì di",
+  "pinyinNumbered": "di4 di5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:干净:a",
+  "lang": "zh",
+  "lemma": "干净",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "clean",
+   "neat"
+  ],
+  "audio": [],
+  "simplified": "干净",
+  "traditional": "乾淨",
+  "pinyin": "gān jìng",
+  "pinyinNumbered": "gan1 jing4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:在家:v",
+  "lang": "zh",
+  "lemma": "在家",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to be at home",
+   "(at a workplace) to be in (as opposed to being away on official business 差)",
+   "(Buddhism etc) to remain a layman (as opposed to becoming a monk or a nun 家)"
+  ],
+  "audio": [],
+  "simplified": "在家",
+  "traditional": "在家",
+  "pinyin": "zài jiā",
+  "pinyinNumbered": "zai4 jia1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:百:m",
+  "lang": "zh",
+  "lemma": "百",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "hundred",
+   "numerous",
+   "all kinds of"
+  ],
+  "audio": [],
+  "simplified": "百",
+  "traditional": "百",
+  "pinyin": "bǎi",
+  "pinyinNumbered": "bai3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:网上:s",
+  "lang": "zh",
+  "lemma": "网上",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "s",
+  "glosses": [
+   "online"
+  ],
+  "audio": [],
+  "simplified": "网上",
+  "traditional": "網上",
+  "pinyin": "wǎng shàng",
+  "pinyinNumbered": "wang3 shang4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:好吃:a",
+  "lang": "zh",
+  "lemma": "好吃",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "tasty",
+   "delicious"
+  ],
+  "audio": [],
+  "simplified": "好吃",
+  "traditional": "好吃",
+  "pinyin": "hǎo chī",
+  "pinyinNumbered": "hao3 chi1",
+  "tones": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:明年:t",
+  "lang": "zh",
+  "lemma": "明年",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "next year"
+  ],
+  "audio": [],
+  "simplified": "明年",
+  "traditional": "明年",
+  "pinyin": "míng nián",
+  "pinyinNumbered": "ming2 nian2",
+  "tones": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "zh:再见:v",
+  "lang": "zh",
+  "lemma": "再见",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "goodbye"
+  ],
+  "audio": [],
+  "simplified": "再见",
+  "traditional": "再見",
+  "pinyin": "zài jiàn",
+  "pinyinNumbered": "zai4 jian4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:妹:n",
+  "lang": "zh",
+  "lemma": "妹",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "younger sister"
+  ],
+  "audio": [],
+  "simplified": "妹",
+  "traditional": "妹",
+  "pinyin": "mèi",
+  "pinyinNumbered": "mei4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:这儿:r",
+  "lang": "zh",
+  "lemma": "这儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "here"
+  ],
+  "audio": [],
+  "simplified": "这儿",
+  "traditional": "這兒",
+  "pinyin": "zhè r",
+  "pinyinNumbered": "zhe4 r5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:哪儿:r",
+  "lang": "zh",
+  "lemma": "哪儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "where?",
+   "wherever; anywhere; somewhere",
+   "(used in rhetorical questions) how can ...?; how could ...?"
+  ],
+  "audio": [],
+  "simplified": "哪儿",
+  "traditional": "哪兒",
+  "pinyin": "nǎ r",
+  "pinyinNumbered": "na3 r5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:不对:a",
+  "lang": "zh",
+  "lemma": "不对",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "incorrect",
+   "wrong",
+   "amiss",
+   "abnormal"
+  ],
+  "audio": [],
+  "simplified": "不对",
+  "traditional": "不對",
+  "pinyin": "bù duì",
+  "pinyinNumbered": "bu4 dui4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:中午:t",
+  "lang": "zh",
+  "lemma": "中午",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "noon",
+   "midday"
+  ],
+  "audio": [],
+  "simplified": "中午",
+  "traditional": "中午",
+  "pinyin": "zhōng wǔ",
+  "pinyinNumbered": "zhong1 wu3",
+  "tones": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "zh:起床:v",
+  "lang": "zh",
+  "lemma": "起床",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to get out of bed",
+   "to get up"
+  ],
+  "audio": [],
+  "simplified": "起床",
+  "traditional": "起床",
+  "pinyin": "qǐ chuáng",
+  "pinyinNumbered": "qi3 chuang2",
+  "tones": [
+   3,
+   2
+  ]
+ },
+ {
+  "id": "zh:是不是:v",
+  "lang": "zh",
+  "lemma": "是不是",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "is or isn't",
+   "yes or no",
+   "whether or not"
+  ],
+  "audio": [],
+  "simplified": "是不是",
+  "traditional": "是不是",
+  "pinyin": "shì bù shì",
+  "pinyinNumbered": "shi4 bu4 shi4",
+  "tones": [
+   4,
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:开车:v",
+  "lang": "zh",
+  "lemma": "开车",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to drive a car"
+  ],
+  "audio": [],
+  "simplified": "开车",
+  "traditional": "開車",
+  "pinyin": "kāi chē",
+  "pinyinNumbered": "kai1 che1",
+  "tones": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "zh:干什么:v",
+  "lang": "zh",
+  "lemma": "干什么",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "what are you doing?",
+   "what's he up to?"
+  ],
+  "audio": [],
+  "simplified": "干什么",
+  "traditional": "幹什麼",
+  "pinyin": "gàn shén me",
+  "pinyinNumbered": "gan4 shen2 me5",
+  "tones": [
+   4,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:奶:n",
+  "lang": "zh",
+  "lemma": "奶",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "breast",
+   "milk",
+   "to breastfeed"
+  ],
+  "audio": [],
+  "simplified": "奶",
+  "traditional": "奶",
+  "pinyin": "nǎi",
+  "pinyinNumbered": "nai3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:门口:s",
+  "lang": "zh",
+  "lemma": "门口",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "s",
+  "glosses": [
+   "doorway",
+   "gate"
+  ],
+  "audio": [],
+  "simplified": "门口",
+  "traditional": "門口",
+  "pinyin": "mén kǒu",
+  "pinyinNumbered": "men2 kou3",
+  "tones": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "zh:常常:d",
+  "lang": "zh",
+  "lemma": "常常",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "frequently",
+   "often"
+  ],
+  "audio": [],
+  "simplified": "常常",
+  "traditional": "常常",
+  "pinyin": "cháng cháng",
+  "pinyinNumbered": "chang2 chang2",
+  "tones": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "zh:这边:r",
+  "lang": "zh",
+  "lemma": "这边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "this side",
+   "here"
+  ],
+  "audio": [],
+  "simplified": "这边",
+  "traditional": "這邊",
+  "pinyin": "zhè biān",
+  "pinyinNumbered": "zhe4 bian1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:男生:n",
+  "lang": "zh",
+  "lemma": "男生",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "schoolboy",
+   "male student",
+   "boy",
+   "guy (young adult male)"
+  ],
+  "audio": [],
+  "simplified": "男生",
+  "traditional": "男生",
+  "pinyin": "nán shēng",
+  "pinyinNumbered": "nan2 sheng1",
+  "tones": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:火车:n",
+  "lang": "zh",
+  "lemma": "火车",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "train"
+  ],
+  "audio": [],
+  "simplified": "火车",
+  "traditional": "火車",
+  "pinyin": "huǒ chē",
+  "pinyinNumbered": "huo3 che1",
+  "tones": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:奶奶:n",
+  "lang": "zh",
+  "lemma": "奶奶",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "(informal) grandma (paternal grandmother)",
+   "(respectful) mistress of the house",
+   "(coll.) boobies",
+   "breasts"
+  ],
+  "audio": [],
+  "simplified": "奶奶",
+  "traditional": "奶奶",
+  "pinyin": "nǎi nai",
+  "pinyinNumbered": "nai3 nai5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:上次:t",
+  "lang": "zh",
+  "lemma": "上次",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "last time"
+  ],
+  "audio": [],
+  "simplified": "上次",
+  "traditional": "上次",
+  "pinyin": "shàng cì",
+  "pinyinNumbered": "shang4 ci4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:唱歌:v",
+  "lang": "zh",
+  "lemma": "唱歌",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to sing a song"
+  ],
+  "audio": [],
+  "simplified": "唱歌",
+  "traditional": "唱歌",
+  "pinyin": "chàng gē",
+  "pinyinNumbered": "chang4 ge1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:右边:f",
+  "lang": "zh",
+  "lemma": "右边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "right side",
+   "right, to the right"
+  ],
+  "audio": [],
+  "simplified": "右边",
+  "traditional": "右邊",
+  "pinyin": "yòu bian",
+  "pinyinNumbered": "you4 bian5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:上学:v",
+  "lang": "zh",
+  "lemma": "上学",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to go to school",
+   "to attend school"
+  ],
+  "audio": [],
+  "simplified": "上学",
+  "traditional": "上學",
+  "pinyin": "shàng xué",
+  "pinyinNumbered": "shang4 xue2",
+  "tones": [
+   4,
+   2
+  ]
+ },
+ {
+  "id": "zh:牛奶:n",
+  "lang": "zh",
+  "lemma": "牛奶",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "cow's milk"
+  ],
+  "audio": [],
+  "simplified": "牛奶",
+  "traditional": "牛奶",
+  "pinyin": "niú nǎi",
+  "pinyinNumbered": "niu2 nai3",
+  "tones": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "zh:女朋友:n",
+  "lang": "zh",
+  "lemma": "女朋友",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "girlfriend"
+  ],
+  "audio": [],
+  "simplified": "女朋友",
+  "traditional": "女朋友",
+  "pinyin": "nǚ péng you",
+  "pinyinNumbered": "nü3 peng2 you5",
+  "tones": [
+   3,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:上课:v",
+  "lang": "zh",
+  "lemma": "上课",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to go to class",
+   "to attend class",
+   "to go to teach a class"
+  ],
+  "audio": [],
+  "simplified": "上课",
+  "traditional": "上課",
+  "pinyin": "shàng kè",
+  "pinyinNumbered": "shang4 ke4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:爷爷:n",
+  "lang": "zh",
+  "lemma": "爷爷",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "(coll.) father's father",
+   "paternal grandfather"
+  ],
+  "audio": [],
+  "simplified": "爷爷",
+  "traditional": "爺爺",
+  "pinyin": "yé ye",
+  "pinyinNumbered": "ye2 ye5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:听见:v",
+  "lang": "zh",
+  "lemma": "听见",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to hear"
+  ],
+  "audio": [],
+  "simplified": "听见",
+  "traditional": "聽見",
+  "pinyin": "tīng jiàn",
+  "pinyinNumbered": "ting1 jian4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:新年:t",
+  "lang": "zh",
+  "lemma": "新年",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "New Year"
+  ],
+  "audio": [],
+  "simplified": "新年",
+  "traditional": "新年",
+  "pinyin": "xīn nián",
+  "pinyinNumbered": "xin1 nian2",
+  "tones": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "zh:男朋友:n",
+  "lang": "zh",
+  "lemma": "男朋友",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "boyfriend"
+  ],
+  "audio": [],
+  "simplified": "男朋友",
+  "traditional": "男朋友",
+  "pinyin": "nán péng you",
+  "pinyinNumbered": "nan2 peng2 you5",
+  "tones": [
+   2,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:下班:v",
+  "lang": "zh",
+  "lemma": "下班",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to finish work",
+   "to get off work"
+  ],
+  "audio": [],
+  "simplified": "下班",
+  "traditional": "下班",
+  "pinyin": "xià bān",
+  "pinyinNumbered": "xia4 ban1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:水果:n",
+  "lang": "zh",
+  "lemma": "水果",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "fruit"
+  ],
+  "audio": [],
+  "simplified": "水果",
+  "traditional": "水果",
+  "pinyin": "shuǐ guǒ",
+  "pinyinNumbered": "shui3 guo3",
+  "tones": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "zh:读书:v",
+  "lang": "zh",
+  "lemma": "读书",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to read a book",
+   "to study",
+   "to attend school"
+  ],
+  "audio": [],
+  "simplified": "读书",
+  "traditional": "讀書",
+  "pinyin": "dú shū",
+  "pinyinNumbered": "du2 shu1",
+  "tones": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:那儿:r",
+  "lang": "zh",
+  "lemma": "那儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "there"
+  ],
+  "audio": [],
+  "simplified": "那儿",
+  "traditional": "那兒",
+  "pinyin": "nà r",
+  "pinyinNumbered": "na4 r5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:商店:n",
+  "lang": "zh",
+  "lemma": "商店",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "store; shop"
+  ],
+  "audio": [],
+  "simplified": "商店",
+  "traditional": "商店",
+  "pinyin": "shāng diàn",
+  "pinyinNumbered": "shang1 dian4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:鸡蛋:n",
+  "lang": "zh",
+  "lemma": "鸡蛋",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "(chicken) egg",
+   "hen's egg"
+  ],
+  "audio": [],
+  "simplified": "鸡蛋",
+  "traditional": "雞蛋",
+  "pinyin": "jī dàn",
+  "pinyinNumbered": "ji1 dan4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:没关系:v",
+  "lang": "zh",
+  "lemma": "没关系",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "it doesn't matter"
+  ],
+  "audio": [],
+  "simplified": "没关系",
+  "traditional": "沒關係",
+  "pinyin": "méi guān xi",
+  "pinyinNumbered": "mei2 guan1 xi5",
+  "tones": [
+   2,
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:地图:n",
+  "lang": "zh",
+  "lemma": "地图",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "map"
+  ],
+  "audio": [],
+  "simplified": "地图",
+  "traditional": "地圖",
+  "pinyin": "dì tú",
+  "pinyinNumbered": "di4 tu2",
+  "tones": [
+   4,
+   2
+  ]
+ },
+ {
+  "id": "zh:姐:n",
+  "lang": "zh",
+  "lemma": "姐",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "older sister"
+  ],
+  "audio": [],
+  "simplified": "姐",
+  "traditional": "姐",
+  "pinyin": "jiě",
+  "pinyinNumbered": "jie3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:坐下:v",
+  "lang": "zh",
+  "lemma": "坐下",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to sit down"
+  ],
+  "audio": [],
+  "simplified": "坐下",
+  "traditional": "坐下",
+  "pinyin": "zuò xia",
+  "pinyinNumbered": "zuo4 xia5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:零:m",
+  "lang": "zh",
+  "lemma": "零",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "m",
+  "glosses": [
+   "zero",
+   "nought",
+   "zero sign",
+   "fractional"
+  ],
+  "audio": [],
+  "simplified": "零",
+  "traditional": "零",
+  "pinyin": "líng",
+  "pinyinNumbered": "ling2",
+  "tones": [
+   2
+  ]
+ },
+ {
+  "id": "zh:桌子:n",
+  "lang": "zh",
+  "lemma": "桌子",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "table",
+   "desk"
+  ],
+  "audio": [],
+  "simplified": "桌子",
+  "traditional": "桌子",
+  "pinyin": "zhuō zi",
+  "pinyinNumbered": "zhuo1 zi5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:白天:t",
+  "lang": "zh",
+  "lemma": "白天",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "daytime",
+   "during the day",
+   "day"
+  ],
+  "audio": [],
+  "simplified": "白天",
+  "traditional": "白天",
+  "pinyin": "bái tiān",
+  "pinyinNumbered": "bai2 tian1",
+  "tones": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:请问:v",
+  "lang": "zh",
+  "lemma": "请问",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "Excuse me, may I ask...?"
+  ],
+  "audio": [],
+  "simplified": "请问",
+  "traditional": "請問",
+  "pinyin": "qǐng wèn",
+  "pinyinNumbered": "qing3 wen4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:哪些:r",
+  "lang": "zh",
+  "lemma": "哪些",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "r",
+  "glosses": [
+   "which ones?",
+   "who?",
+   "what?"
+  ],
+  "audio": [],
+  "simplified": "哪些",
+  "traditional": "哪些",
+  "pinyin": "nǎ xiē",
+  "pinyinNumbered": "na3 xie1",
+  "tones": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:晚饭:n",
+  "lang": "zh",
+  "lemma": "晚饭",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "evening meal",
+   "dinner",
+   "supper"
+  ],
+  "audio": [],
+  "simplified": "晚饭",
+  "traditional": "晚飯",
+  "pinyin": "wǎn fàn",
+  "pinyinNumbered": "wan3 fan4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:小学:n",
+  "lang": "zh",
+  "lemma": "小学",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "elementary school; primary school"
+  ],
+  "audio": [],
+  "simplified": "小学",
+  "traditional": "小學",
+  "pinyin": "xiǎo xué",
+  "pinyinNumbered": "xiao3 xue2",
+  "tones": [
+   3,
+   2
+  ]
+ },
+ {
+  "id": "zh:图书馆:n",
+  "lang": "zh",
+  "lemma": "图书馆",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "library"
+  ],
+  "audio": [],
+  "simplified": "图书馆",
+  "traditional": "圖書館",
+  "pinyin": "tú shū guǎn",
+  "pinyinNumbered": "tu2 shu1 guan3",
+  "tones": [
+   2,
+   1,
+   3
+  ]
+ },
+ {
+  "id": "zh:开玩笑:v",
+  "lang": "zh",
+  "lemma": "开玩笑",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to play a joke",
+   "to make fun of",
+   "to joke"
+  ],
+  "audio": [],
+  "simplified": "开玩笑",
+  "traditional": "開玩笑",
+  "pinyin": "kāi wán xiào",
+  "pinyinNumbered": "kai1 wan2 xiao4",
+  "tones": [
+   1,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "zh:国外:s",
+  "lang": "zh",
+  "lemma": "国外",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "s",
+  "glosses": [
+   "abroad",
+   "external (affairs)",
+   "overseas",
+   "foreign"
+  ],
+  "audio": [],
+  "simplified": "国外",
+  "traditional": "國外",
+  "pinyin": "guó wài",
+  "pinyinNumbered": "guo2 wai4",
+  "tones": [
+   2,
+   4
+  ]
+ },
+ {
+  "id": "zh:日期:n",
+  "lang": "zh",
+  "lemma": "日期",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "date"
+  ],
+  "audio": [],
+  "simplified": "日期",
+  "traditional": "日期",
+  "pinyin": "rì qī",
+  "pinyinNumbered": "ri4 qi1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:饭店:n",
+  "lang": "zh",
+  "lemma": "饭店",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "restaurant",
+   "hotel"
+  ],
+  "audio": [],
+  "simplified": "饭店",
+  "traditional": "飯店",
+  "pinyin": "fàn diàn",
+  "pinyinNumbered": "fan4 dian4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:中学:n",
+  "lang": "zh",
+  "lemma": "中学",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "middle school"
+  ],
+  "audio": [],
+  "simplified": "中学",
+  "traditional": "中學",
+  "pinyin": "zhōng xué",
+  "pinyinNumbered": "zhong1 xue2",
+  "tones": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "zh:上网:v",
+  "lang": "zh",
+  "lemma": "上网",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to go online",
+   "to connect to the Internet",
+   "(of a document etc) to be uploaded to the Internet",
+   "(tennis, volleyball etc) to move in close to the net"
+  ],
+  "audio": [],
+  "simplified": "上网",
+  "traditional": "上網",
+  "pinyin": "shàng wǎng",
+  "pinyinNumbered": "shang4 wang3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:商场:n",
+  "lang": "zh",
+  "lemma": "商场",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "shopping mall",
+   "shopping center",
+   "department store",
+   "emporium"
+  ],
+  "audio": [],
+  "simplified": "商场",
+  "traditional": "商場",
+  "pinyin": "shāng chǎng",
+  "pinyinNumbered": "shang1 chang3",
+  "tones": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "zh:楼下:s",
+  "lang": "zh",
+  "lemma": "楼下",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "s",
+  "glosses": [
+   "downstairs"
+  ],
+  "audio": [],
+  "simplified": "楼下",
+  "traditional": "樓下",
+  "pinyin": "lóu xià",
+  "pinyinNumbered": "lou2 xia4",
+  "tones": [
+   2,
+   4
+  ]
+ },
+ {
+  "id": "zh:面包:n",
+  "lang": "zh",
+  "lemma": "面包",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "bread"
+  ],
+  "audio": [],
+  "simplified": "面包",
+  "traditional": "麵包",
+  "pinyin": "miàn bāo",
+  "pinyinNumbered": "mian4 bao1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:外国:n",
+  "lang": "zh",
+  "lemma": "外国",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "foreign (country)"
+  ],
+  "audio": [],
+  "simplified": "外国",
+  "traditional": "外國",
+  "pinyin": "wài guó",
+  "pinyinNumbered": "wai4 guo2",
+  "tones": [
+   4,
+   2
+  ]
+ },
+ {
+  "id": "zh:生病:v",
+  "lang": "zh",
+  "lemma": "生病",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to fall ill"
+  ],
+  "audio": [],
+  "simplified": "生病",
+  "traditional": "生病",
+  "pinyin": "shēng bìng",
+  "pinyinNumbered": "sheng1 bing4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:好听:a",
+  "lang": "zh",
+  "lemma": "好听",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "pleasant to hear"
+  ],
+  "audio": [],
+  "simplified": "好听",
+  "traditional": "好聽",
+  "pinyin": "hǎo tīng",
+  "pinyinNumbered": "hao3 ting1",
+  "tones": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:开会:v",
+  "lang": "zh",
+  "lemma": "开会",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to hold a meeting",
+   "to attend a meeting"
+  ],
+  "audio": [],
+  "simplified": "开会",
+  "traditional": "開會",
+  "pinyin": "kāi huì",
+  "pinyinNumbered": "kai1 hui4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:钱包:n",
+  "lang": "zh",
+  "lemma": "钱包",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "purse",
+   "wallet"
+  ],
+  "audio": [],
+  "simplified": "钱包",
+  "traditional": "錢包",
+  "pinyin": "qián bāo",
+  "pinyinNumbered": "qian2 bao1",
+  "tones": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:大学生:n",
+  "lang": "zh",
+  "lemma": "大学生",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "university student",
+   "college student"
+  ],
+  "audio": [],
+  "simplified": "大学生",
+  "traditional": "大學生",
+  "pinyin": "dà xué shēng",
+  "pinyinNumbered": "da4 xue2 sheng1",
+  "tones": [
+   4,
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:车站:n",
+  "lang": "zh",
+  "lemma": "车站",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "rail station",
+   "bus stop"
+  ],
+  "audio": [],
+  "simplified": "车站",
+  "traditional": "車站",
+  "pinyin": "chē zhàn",
+  "pinyinNumbered": "che1 zhan4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:走路:v",
+  "lang": "zh",
+  "lemma": "走路",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to walk",
+   "to go on foot"
+  ],
+  "audio": [],
+  "simplified": "走路",
+  "traditional": "走路",
+  "pinyin": "zǒu lù",
+  "pinyinNumbered": "zou3 lu4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:小朋友:n",
+  "lang": "zh",
+  "lemma": "小朋友",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "child"
+  ],
+  "audio": [],
+  "simplified": "小朋友",
+  "traditional": "小朋友",
+  "pinyin": "xiǎo péng yǒu",
+  "pinyinNumbered": "xiao3 peng2 you3",
+  "tones": [
+   3,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "zh:左边:f",
+  "lang": "zh",
+  "lemma": "左边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "left",
+   "the left side",
+   "to the left of"
+  ],
+  "audio": [],
+  "simplified": "左边",
+  "traditional": "左邊",
+  "pinyin": "zuǒ bian",
+  "pinyinNumbered": "zuo3 bian5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:北京:ns",
+  "lang": "zh",
+  "lemma": "北京",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "ns",
+  "glosses": [
+   "Beijing, capital of the People's Republic of China"
+  ],
+  "audio": [],
+  "simplified": "北京",
+  "traditional": "北京",
+  "pinyin": "Běi jīng",
+  "pinyinNumbered": "Bei3 jing1",
+  "tones": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:有用:a",
+  "lang": "zh",
+  "lemma": "有用",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "useful"
+  ],
+  "audio": [],
+  "simplified": "有用",
+  "traditional": "有用",
+  "pinyin": "yǒu yòng",
+  "pinyinNumbered": "you3 yong4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:爱好:n",
+  "lang": "zh",
+  "lemma": "爱好",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "to like; to be fond of; to take pleasure in; to be keen on",
+   "interest; hobby"
+  ],
+  "audio": [],
+  "simplified": "爱好",
+  "traditional": "愛好",
+  "pinyin": "ài hào",
+  "pinyinNumbered": "ai4 hao4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:不大:d",
+  "lang": "zh",
+  "lemma": "不大",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "not very",
+   "not too",
+   "not often"
+  ],
+  "audio": [],
+  "simplified": "不大",
+  "traditional": "不大",
+  "pinyin": "bù dà",
+  "pinyinNumbered": "bu4 da4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:午饭:n",
+  "lang": "zh",
+  "lemma": "午饭",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "lunch"
+  ],
+  "audio": [],
+  "simplified": "午饭",
+  "traditional": "午飯",
+  "pinyin": "wǔ fàn",
+  "pinyinNumbered": "wu3 fan4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:上车:v",
+  "lang": "zh",
+  "lemma": "上车",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to get on or into (a bus, train, car etc)"
+  ],
+  "audio": [],
+  "simplified": "上车",
+  "traditional": "上車",
+  "pinyin": "shàng chē",
+  "pinyinNumbered": "shang4 che1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:马路:n",
+  "lang": "zh",
+  "lemma": "马路",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "street",
+   "road"
+  ],
+  "audio": [],
+  "simplified": "马路",
+  "traditional": "馬路",
+  "pinyin": "mǎ lù",
+  "pinyinNumbered": "ma3 lu4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:门票:n",
+  "lang": "zh",
+  "lemma": "门票",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "ticket (for theater, cinema etc)"
+  ],
+  "audio": [],
+  "simplified": "门票",
+  "traditional": "門票",
+  "pinyin": "mén piào",
+  "pinyinNumbered": "men2 piao4",
+  "tones": [
+   2,
+   4
+  ]
+ },
+ {
+  "id": "zh:机票:n",
+  "lang": "zh",
+  "lemma": "机票",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "air ticket",
+   "passenger ticket"
+  ],
+  "audio": [],
+  "simplified": "机票",
+  "traditional": "機票",
+  "pinyin": "jī piào",
+  "pinyinNumbered": "ji1 piao4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:楼上:s",
+  "lang": "zh",
+  "lemma": "楼上",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "s",
+  "glosses": [
+   "upstairs",
+   "(Internet slang) previous poster in a forum thread"
+  ],
+  "audio": [],
+  "simplified": "楼上",
+  "traditional": "樓上",
+  "pinyin": "lóu shàng",
+  "pinyinNumbered": "lou2 shang4",
+  "tones": [
+   2,
+   4
+  ]
+ },
+ {
+  "id": "zh:打球:v",
+  "lang": "zh",
+  "lemma": "打球",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to play ball",
+   "to play with a ball"
+  ],
+  "audio": [],
+  "simplified": "打球",
+  "traditional": "打球",
+  "pinyin": "dǎ qiú",
+  "pinyinNumbered": "da3 qiu2",
+  "tones": [
+   3,
+   2
+  ]
+ },
+ {
+  "id": "zh:下雨:v",
+  "lang": "zh",
+  "lemma": "下雨",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to rain"
+  ],
+  "audio": [],
+  "simplified": "下雨",
+  "traditional": "下雨",
+  "pinyin": "xià yǔ",
+  "pinyinNumbered": "xia4 yu3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:下车:v",
+  "lang": "zh",
+  "lemma": "下车",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to get off or out of (a bus, train, car etc)"
+  ],
+  "audio": [],
+  "simplified": "下车",
+  "traditional": "下車",
+  "pinyin": "xià chē",
+  "pinyinNumbered": "xia4 che1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:杯子:n",
+  "lang": "zh",
+  "lemma": "杯子",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "cup",
+   "glass"
+  ],
+  "audio": [],
+  "simplified": "杯子",
+  "traditional": "杯子",
+  "pinyin": "bēi zi",
+  "pinyinNumbered": "bei1 zi5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:放假:v",
+  "lang": "zh",
+  "lemma": "放假",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to have a holiday or vacation"
+  ],
+  "audio": [],
+  "simplified": "放假",
+  "traditional": "放假",
+  "pinyin": "fàng jià",
+  "pinyinNumbered": "fang4 jia4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:路口:n",
+  "lang": "zh",
+  "lemma": "路口",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "crossing",
+   "intersection (of roads)"
+  ],
+  "audio": [],
+  "simplified": "路口",
+  "traditional": "路口",
+  "pinyin": "lù kǒu",
+  "pinyinNumbered": "lu4 kou3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:有名:a",
+  "lang": "zh",
+  "lemma": "有名",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "famous",
+   "well-known"
+  ],
+  "audio": [],
+  "simplified": "有名",
+  "traditional": "有名",
+  "pinyin": "yǒu míng",
+  "pinyinNumbered": "you3 ming2",
+  "tones": [
+   3,
+   2
+  ]
+ },
+ {
+  "id": "zh:中文:nz",
+  "lang": "zh",
+  "lemma": "中文",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "nz",
+  "glosses": [
+   "Chinese language"
+  ],
+  "audio": [],
+  "simplified": "中文",
+  "traditional": "中文",
+  "pinyin": "Zhōng wén",
+  "pinyinNumbered": "Zhong1 wen2",
+  "tones": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "zh:弟:n",
+  "lang": "zh",
+  "lemma": "弟",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "younger brother",
+   "junior male",
+   "I (modest word in letter)"
+  ],
+  "audio": [],
+  "simplified": "弟",
+  "traditional": "弟",
+  "pinyin": "dì",
+  "pinyinNumbered": "di4",
+  "tones": [
+   4
+  ]
+ },
+ {
+  "id": "zh:电视机:n",
+  "lang": "zh",
+  "lemma": "电视机",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "television set"
+  ],
+  "audio": [],
+  "simplified": "电视机",
+  "traditional": "電視機",
+  "pinyin": "diàn shì jī",
+  "pinyinNumbered": "dian4 shi4 ji1",
+  "tones": [
+   4,
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:早饭:n",
+  "lang": "zh",
+  "lemma": "早饭",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "breakfast"
+  ],
+  "audio": [],
+  "simplified": "早饭",
+  "traditional": "早飯",
+  "pinyin": "zǎo fàn",
+  "pinyinNumbered": "zao3 fan4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:一点儿:mq",
+  "lang": "zh",
+  "lemma": "一点儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "mq",
+  "glosses": [
+   "erhua variant of 一点",
+   "a bit; a little bit",
+   "(used in negative expressions) (not) the least bit",
+   "(after an adjective, used to form the comparative) a bit more"
+  ],
+  "audio": [],
+  "simplified": "一点儿",
+  "traditional": "一點兒",
+  "pinyin": "yī diǎn r",
+  "pinyinNumbered": "yi1 dian3 r5",
+  "tones": [
+   1,
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:书店:n",
+  "lang": "zh",
+  "lemma": "书店",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "bookstore"
+  ],
+  "audio": [],
+  "simplified": "书店",
+  "traditional": "書店",
+  "pinyin": "shū diàn",
+  "pinyinNumbered": "shu1 dian4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:放学:v",
+  "lang": "zh",
+  "lemma": "放学",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to dismiss students at the end of the school day"
+  ],
+  "audio": [],
+  "simplified": "放学",
+  "traditional": "放學",
+  "pinyin": "fàng xué",
+  "pinyinNumbered": "fang4 xue2",
+  "tones": [
+   4,
+   2
+  ]
+ },
+ {
+  "id": "zh:关上:v",
+  "lang": "zh",
+  "lemma": "关上",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to close (a door)",
+   "to turn off (light, electrical equipment etc)"
+  ],
+  "audio": [],
+  "simplified": "关上",
+  "traditional": "關上",
+  "pinyin": "guān shàng",
+  "pinyinNumbered": "guan1 shang4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:玩儿:v",
+  "lang": "zh",
+  "lemma": "玩儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to play",
+   "to have fun",
+   "to hang out"
+  ],
+  "audio": [],
+  "simplified": "玩儿",
+  "traditional": "玩兒",
+  "pinyin": "wán r",
+  "pinyinNumbered": "wan2 r5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:半天:mq",
+  "lang": "zh",
+  "lemma": "半天",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "mq",
+  "glosses": [
+   "half of the day",
+   "a long time",
+   "quite a while",
+   "midair"
+  ],
+  "audio": [],
+  "simplified": "半天",
+  "traditional": "半天",
+  "pinyin": "bàn tiān",
+  "pinyinNumbered": "ban4 tian1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:星期天:t",
+  "lang": "zh",
+  "lemma": "星期天",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "Sunday"
+  ],
+  "audio": [],
+  "simplified": "星期天",
+  "traditional": "星期天",
+  "pinyin": "Xīng qī tiān",
+  "pinyinNumbered": "Xing1 qi1 tian1",
+  "tones": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "zh:车票:n",
+  "lang": "zh",
+  "lemma": "车票",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "ticket (for a bus or train)"
+  ],
+  "audio": [],
+  "simplified": "车票",
+  "traditional": "車票",
+  "pinyin": "chē piào",
+  "pinyinNumbered": "che1 piao4",
+  "tones": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:看病:v",
+  "lang": "zh",
+  "lemma": "看病",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to visit a doctor",
+   "to see a patient"
+  ],
+  "audio": [],
+  "simplified": "看病",
+  "traditional": "看病",
+  "pinyin": "kàn bìng",
+  "pinyinNumbered": "kan4 bing4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:电影院:n",
+  "lang": "zh",
+  "lemma": "电影院",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "cinema; movie theater"
+  ],
+  "audio": [],
+  "simplified": "电影院",
+  "traditional": "電影院",
+  "pinyin": "diàn yǐng yuàn",
+  "pinyinNumbered": "dian4 ying3 yuan4",
+  "tones": [
+   4,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:前天:t",
+  "lang": "zh",
+  "lemma": "前天",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "the day before yesterday"
+  ],
+  "audio": [],
+  "simplified": "前天",
+  "traditional": "前天",
+  "pinyin": "qián tiān",
+  "pinyinNumbered": "qian2 tian1",
+  "tones": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:后天:n",
+  "lang": "zh",
+  "lemma": "后天",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "the day after tomorrow",
+   "life after birth (the period in which one develops through experiences, contrasted with 天)",
+   "acquired (not innate or congenital)",
+   "a posteriori"
+  ],
+  "audio": [],
+  "simplified": "后天",
+  "traditional": "後天",
+  "pinyin": "hòu tiān",
+  "pinyinNumbered": "hou4 tian1",
+  "tones": [
+   4,
+   1
+  ]
+ },
+ {
+  "id": "zh:渴:a",
+  "lang": "zh",
+  "lemma": "渴",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "thirsty"
+  ],
+  "audio": [],
+  "simplified": "渴",
+  "traditional": "渴",
+  "pinyin": "kě",
+  "pinyinNumbered": "ke3",
+  "tones": [
+   3
+  ]
+ },
+ {
+  "id": "zh:洗手间:n",
+  "lang": "zh",
+  "lemma": "洗手间",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "toilet",
+   "lavatory",
+   "washroom"
+  ],
+  "audio": [],
+  "simplified": "洗手间",
+  "traditional": "洗手間",
+  "pinyin": "xǐ shǒu jiān",
+  "pinyinNumbered": "xi3 shou3 jian1",
+  "tones": [
+   3,
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:下课:v",
+  "lang": "zh",
+  "lemma": "下课",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to finish class",
+   "to get out of class",
+   "(fig.) (esp. of a sports coach) to be dismissed",
+   "to be fired"
+  ],
+  "audio": [],
+  "simplified": "下课",
+  "traditional": "下課",
+  "pinyin": "xià kè",
+  "pinyinNumbered": "xia4 ke4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:请假:v",
+  "lang": "zh",
+  "lemma": "请假",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to request leave of absence"
+  ],
+  "audio": [],
+  "simplified": "请假",
+  "traditional": "請假",
+  "pinyin": "qǐng jià",
+  "pinyinNumbered": "qing3 jia4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:米饭:n",
+  "lang": "zh",
+  "lemma": "米饭",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "(cooked) rice"
+  ],
+  "audio": [],
+  "simplified": "米饭",
+  "traditional": "米飯",
+  "pinyin": "mǐ fàn",
+  "pinyinNumbered": "mi3 fan4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:里边:f",
+  "lang": "zh",
+  "lemma": "里边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "inside"
+  ],
+  "audio": [],
+  "simplified": "里边",
+  "traditional": "裡邊",
+  "pinyin": "lǐ bian",
+  "pinyinNumbered": "li3 bian5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:外语:n",
+  "lang": "zh",
+  "lemma": "外语",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "foreign language"
+  ],
+  "audio": [],
+  "simplified": "外语",
+  "traditional": "外語",
+  "pinyin": "wài yǔ",
+  "pinyinNumbered": "wai4 yu3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:没事儿:v",
+  "lang": "zh",
+  "lemma": "没事儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to have spare time",
+   "free from work",
+   "it's not important",
+   "it's nothing"
+  ],
+  "audio": [],
+  "simplified": "没事儿",
+  "traditional": "沒事兒",
+  "pinyin": "méi shì r",
+  "pinyinNumbered": "mei2 shi4 r5",
+  "tones": [
+   2,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:一块儿:d",
+  "lang": "zh",
+  "lemma": "一块儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "d",
+  "glosses": [
+   "erhua variant of 一块",
+   "a piece; a chunk",
+   "(coll.) one yuan; one dollar"
+  ],
+  "audio": [],
+  "simplified": "一块儿",
+  "traditional": "一塊兒",
+  "pinyin": "yī kuài r",
+  "pinyinNumbered": "yi1 kuai4 r5",
+  "tones": [
+   1,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:书包:n",
+  "lang": "zh",
+  "lemma": "书包",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "schoolbag",
+   "satchel",
+   "bookbag"
+  ],
+  "audio": [],
+  "simplified": "书包",
+  "traditional": "書包",
+  "pinyin": "shū bāo",
+  "pinyinNumbered": "shu1 bao1",
+  "tones": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "zh:小学生:n",
+  "lang": "zh",
+  "lemma": "小学生",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "primary school student",
+   "schoolchild",
+   "(fig.) beginner"
+  ],
+  "audio": [],
+  "simplified": "小学生",
+  "traditional": "小學生",
+  "pinyin": "xiǎo xué shēng",
+  "pinyinNumbered": "xiao3 xue2 sheng1",
+  "tones": [
+   3,
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:外边:f",
+  "lang": "zh",
+  "lemma": "外边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "outside",
+   "outer surface",
+   "abroad",
+   "place other than one's home"
+  ],
+  "audio": [],
+  "simplified": "外边",
+  "traditional": "外邊",
+  "pinyin": "wài bian",
+  "pinyinNumbered": "wai4 bian5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:中学生:n",
+  "lang": "zh",
+  "lemma": "中学生",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "middle-school student",
+   "high school student"
+  ],
+  "audio": [],
+  "simplified": "中学生",
+  "traditional": "中學生",
+  "pinyin": "zhōng xué shēng",
+  "pinyinNumbered": "zhong1 xue2 sheng1",
+  "tones": [
+   1,
+   2,
+   1
+  ]
+ },
+ {
+  "id": "zh:本子:n",
+  "lang": "zh",
+  "lemma": "本子",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "book",
+   "notebook",
+   "Japanese-style self-published comic (esp. an erotic one), aka \"dōjinshi\"",
+   "edition"
+  ],
+  "audio": [],
+  "simplified": "本子",
+  "traditional": "本子",
+  "pinyin": "běn zi",
+  "pinyinNumbered": "ben3 zi5",
+  "tones": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "zh:星期日:t",
+  "lang": "zh",
+  "lemma": "星期日",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "t",
+  "glosses": [
+   "Sunday"
+  ],
+  "audio": [],
+  "simplified": "星期日",
+  "traditional": "星期日",
+  "pinyin": "Xīng qī rì",
+  "pinyinNumbered": "Xing1 qi1 ri4",
+  "tones": [
+   1,
+   1,
+   4
+  ]
+ },
+ {
+  "id": "zh:课本:n",
+  "lang": "zh",
+  "lemma": "课本",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "textbook"
+  ],
+  "audio": [],
+  "simplified": "课本",
+  "traditional": "課本",
+  "pinyin": "kè běn",
+  "pinyinNumbered": "ke4 ben3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:汉语:nz",
+  "lang": "zh",
+  "lemma": "汉语",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "nz",
+  "glosses": [
+   "Chinese language"
+  ],
+  "audio": [],
+  "simplified": "汉语",
+  "traditional": "漢語",
+  "pinyin": "Hàn yǔ",
+  "pinyinNumbered": "Han4 yu3",
+  "tones": [
+   4,
+   3
+  ]
+ },
+ {
+  "id": "zh:后边:f",
+  "lang": "zh",
+  "lemma": "后边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "the back; the rear; the last bit",
+   "behind; near the end; at the back",
+   "later; afterwards"
+  ],
+  "audio": [],
+  "simplified": "后边",
+  "traditional": "後邊",
+  "pinyin": "hòu bian",
+  "pinyinNumbered": "hou4 bian5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:西边:f",
+  "lang": "zh",
+  "lemma": "西边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "west",
+   "west side",
+   "western part",
+   "to the west of"
+  ],
+  "audio": [],
+  "simplified": "西边",
+  "traditional": "西邊",
+  "pinyin": "xī biān",
+  "pinyinNumbered": "xi1 bian1",
+  "tones": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "zh:上边:f",
+  "lang": "zh",
+  "lemma": "上边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "the top",
+   "above",
+   "overhead",
+   "upwards"
+  ],
+  "audio": [],
+  "simplified": "上边",
+  "traditional": "上邊",
+  "pinyin": "shàng bian",
+  "pinyinNumbered": "shang4 bian5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:打车:v",
+  "lang": "zh",
+  "lemma": "打车",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "to take a taxi (in town)",
+   "to hitch a lift"
+  ],
+  "audio": [],
+  "simplified": "打车",
+  "traditional": "打車",
+  "pinyin": "dǎ chē",
+  "pinyinNumbered": "da3 che1",
+  "tones": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:东边:f",
+  "lang": "zh",
+  "lemma": "东边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "east",
+   "east side",
+   "eastern part",
+   "to the east of"
+  ],
+  "audio": [],
+  "simplified": "东边",
+  "traditional": "東邊",
+  "pinyin": "dōng bian",
+  "pinyinNumbered": "dong1 bian5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:包子:n",
+  "lang": "zh",
+  "lemma": "包子",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "bao (steamed stuffed bun)"
+  ],
+  "audio": [],
+  "simplified": "包子",
+  "traditional": "包子",
+  "pinyin": "bāo zi",
+  "pinyinNumbered": "bao1 zi5",
+  "tones": [
+   1,
+   5
+  ]
+ },
+ {
+  "id": "zh:不客气:x",
+  "lang": "zh",
+  "lemma": "不客气",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "x",
+  "glosses": [
+   "you're welcome",
+   "don't mention it",
+   "impolite",
+   "rude"
+  ],
+  "audio": [],
+  "simplified": "不客气",
+  "traditional": "不客氣",
+  "pinyin": "bù kè qi",
+  "pinyinNumbered": "bu4 ke4 qi5",
+  "tones": [
+   4,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:南边:f",
+  "lang": "zh",
+  "lemma": "南边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "south",
+   "south side",
+   "southern part",
+   "to the south of"
+  ],
+  "audio": [],
+  "simplified": "南边",
+  "traditional": "南邊",
+  "pinyin": "nán bian",
+  "pinyinNumbered": "nan2 bian5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:北边:f",
+  "lang": "zh",
+  "lemma": "北边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "north",
+   "north side",
+   "northern part",
+   "to the north of"
+  ],
+  "audio": [],
+  "simplified": "北边",
+  "traditional": "北邊",
+  "pinyin": "běi biān",
+  "pinyinNumbered": "bei3 bian1",
+  "tones": [
+   3,
+   1
+  ]
+ },
+ {
+  "id": "zh:女孩儿:x",
+  "lang": "zh",
+  "lemma": "女孩儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "x",
+  "glosses": [
+   "erhua variant of 女孩",
+   "girl"
+  ],
+  "audio": [],
+  "simplified": "女孩儿",
+  "traditional": "女孩兒",
+  "pinyin": "nǚ hái r",
+  "pinyinNumbered": "nü3 hai2 r5",
+  "tones": [
+   3,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:下边:f",
+  "lang": "zh",
+  "lemma": "下边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "under",
+   "the underside",
+   "below"
+  ],
+  "audio": [],
+  "simplified": "下边",
+  "traditional": "下邊",
+  "pinyin": "xià bian",
+  "pinyinNumbered": "xia4 bian5",
+  "tones": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:汉字:nz",
+  "lang": "zh",
+  "lemma": "汉字",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "nz",
+  "glosses": [
+   "Chinese character",
+   "Japanese: kanji",
+   "Korean: hanja",
+   "Vietnamese: hán tự"
+  ],
+  "audio": [],
+  "simplified": "汉字",
+  "traditional": "漢字",
+  "pinyin": "hàn zì",
+  "pinyinNumbered": "han4 zi4",
+  "tones": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "zh:请进:x",
+  "lang": "zh",
+  "lemma": "请进",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "x",
+  "glosses": [
+   "\"please come in\""
+  ],
+  "audio": [],
+  "simplified": "请进",
+  "traditional": "請進",
+  "pinyin": "qǐng jìn",
+  "pinyinNumbered": "qing3 jin4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:好玩儿:a",
+  "lang": "zh",
+  "lemma": "好玩儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "a",
+  "glosses": [
+   "erhua variant of 好玩",
+   "amusing",
+   "fun",
+   "interesting"
+  ],
+  "audio": [],
+  "simplified": "好玩儿",
+  "traditional": "好玩兒",
+  "pinyin": "hǎo wán r",
+  "pinyinNumbered": "hao3 wan2 r5",
+  "tones": [
+   3,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:前边:f",
+  "lang": "zh",
+  "lemma": "前边",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "f",
+  "glosses": [
+   "front",
+   "the front side",
+   "in front of"
+  ],
+  "audio": [],
+  "simplified": "前边",
+  "traditional": "前邊",
+  "pinyin": "qián bian",
+  "pinyinNumbered": "qian2 bian5",
+  "tones": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:小孩儿:x",
+  "lang": "zh",
+  "lemma": "小孩儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "x",
+  "glosses": [
+   "erhua variant of 小孩",
+   "child"
+  ],
+  "audio": [],
+  "simplified": "小孩儿",
+  "traditional": "小孩兒",
+  "pinyin": "xiǎo hái r",
+  "pinyinNumbered": "xiao3 hai2 r5",
+  "tones": [
+   3,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:教学楼:n",
+  "lang": "zh",
+  "lemma": "教学楼",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "teaching block",
+   "school building"
+  ],
+  "audio": [],
+  "simplified": "教学楼",
+  "traditional": "教學樓",
+  "pinyin": "jiào xué lóu",
+  "pinyinNumbered": "jiao4 xue2 lou2",
+  "tones": [
+   4,
+   2,
+   2
+  ]
+ },
+ {
+  "id": "zh:网友:n",
+  "lang": "zh",
+  "lemma": "网友",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "online friend",
+   "Internet user"
+  ],
+  "audio": [],
+  "simplified": "网友",
+  "traditional": "網友",
+  "pinyin": "wǎng yǒu",
+  "pinyinNumbered": "wang3 you3",
+  "tones": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "zh:课文:n",
+  "lang": "zh",
+  "lemma": "课文",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "n",
+  "glosses": [
+   "text"
+  ],
+  "audio": [],
+  "simplified": "课文",
+  "traditional": "課文",
+  "pinyin": "kè wén",
+  "pinyinNumbered": "ke4 wen2",
+  "tones": [
+   4,
+   2
+  ]
+ },
+ {
+  "id": "zh:请坐:x",
+  "lang": "zh",
+  "lemma": "请坐",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "x",
+  "glosses": [
+   "please, have a seat"
+  ],
+  "audio": [],
+  "simplified": "请坐",
+  "traditional": "請坐",
+  "pinyin": "qǐng zuò",
+  "pinyinNumbered": "qing3 zuo4",
+  "tones": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "zh:半年:nr",
+  "lang": "zh",
+  "lemma": "半年",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "nr",
+  "glosses": [
+   "half a year"
+  ],
+  "audio": [],
+  "simplified": "半年",
+  "traditional": "半年",
+  "pinyin": "bàn nián",
+  "pinyinNumbered": "ban4 nian2",
+  "tones": [
+   4,
+   2
+  ]
+ },
+ {
+  "id": "zh:听写:v",
+  "lang": "zh",
+  "lemma": "听写",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "v",
+  "glosses": [
+   "(of a pupil) to write down (in a dictation exercise)",
+   "dictation",
+   "(music) to transcribe by ear"
+  ],
+  "audio": [],
+  "simplified": "听写",
+  "traditional": "聽寫",
+  "pinyin": "tīng xiě",
+  "pinyinNumbered": "ting1 xie3",
+  "tones": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "zh:面条儿:x",
+  "lang": "zh",
+  "lemma": "面条儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "x",
+  "glosses": [
+   "erhua variant of 面条",
+   "noodles"
+  ],
+  "audio": [],
+  "simplified": "面条儿",
+  "traditional": "麵條兒",
+  "pinyin": "miàn tiáo r",
+  "pinyinNumbered": "mian4 tiao2 r5",
+  "tones": [
+   4,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:男孩儿:x",
+  "lang": "zh",
+  "lemma": "男孩儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "x",
+  "glosses": [
+   "erhua variant of 男孩",
+   "boy"
+  ],
+  "audio": [],
+  "simplified": "男孩儿",
+  "traditional": "男孩兒",
+  "pinyin": "nán hái r",
+  "pinyinNumbered": "nan2 hai2 r5",
+  "tones": [
+   2,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "zh:一下儿:x",
+  "lang": "zh",
+  "lemma": "一下儿",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "x",
+  "glosses": [
+   "erhua variant of 一下",
+   "one time; once",
+   "all of sudden"
+  ],
+  "audio": [],
+  "simplified": "一下儿",
+  "traditional": "一下兒",
+  "pinyin": "yī xià r",
+  "pinyinNumbered": "yi1 xia4 r5",
+  "tones": [
+   1,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "zh:有一些:x",
+  "lang": "zh",
+  "lemma": "有一些",
+  "level": "hsk1",
+  "topic": null,
+  "pos": "x",
+  "glosses": [
+   "somewhat",
+   "rather",
+   "some"
+  ],
+  "audio": [],
+  "simplified": "有一些",
+  "traditional": "有一些",
+  "pinyin": "yǒu yī xiē",
+  "pinyinNumbered": "you3 yi1 xie1",
+  "tones": [
+   3,
+   1,
+   1
+  ]
+ }
+]
