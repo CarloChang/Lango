@@ -118,7 +118,19 @@ export type Database = {
       }
     }
     Views: { [_ in never]: never }
-    Functions: { [_ in never]: never }
+    Functions: {
+      get_leaderboard: {
+        Args: { course_lang: string }
+        Returns: {
+          display_name: string
+          is_self: boolean
+          lessons_passed: number
+          place: number
+          points: number
+          tests_passed: number
+        }[]
+      }
+    }
     Enums: { [_ in never]: never }
     CompositeTypes: { [_ in never]: never }
   }

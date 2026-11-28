@@ -1,5 +1,5 @@
-import { LogOut } from 'lucide-react'
-import { Link, Outlet } from 'react-router'
+import { LogOut, Trophy } from 'lucide-react'
+import { Link, NavLink, Outlet } from 'react-router'
 import { useAuth } from '@/auth/auth-context'
 import { ThemePicker } from '@/components/ThemePicker'
 import { Button } from '@/components/ui/button'
@@ -20,6 +20,12 @@ export function AppLayout() {
           </Link>
           <div className="flex min-w-0 items-center gap-1 sm:gap-3">
             <span className="truncate text-sm text-muted-foreground">{name}</span>
+            <Button asChild variant="ghost" className="size-11 shrink-0 aria-[current=page]:bg-accent aria-[current=page]:text-primary sm:w-auto" aria-label="Clasificación">
+              <NavLink to="/clasificacion">
+                <Trophy aria-hidden />
+                <span className="hidden sm:inline">Clasificación</span>
+              </NavLink>
+            </Button>
             <ThemePicker />
             <Button variant="ghost" onClick={signOut} aria-label="Cerrar sesión">
               <LogOut />

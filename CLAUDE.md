@@ -67,7 +67,7 @@ Pasos 1–4 y 6 hechos para chino (tarjetas, tonos, escritura, FSRS, audio prege
 
 **Ampliación (decidida por Carlo):** las tarjetas solas no bastan para empezar desde cero. El plan pasa a ser un curso con unidades, lecciones con teoría, ejercicios variados, tests y una página de progreso. Ver **[docs/ROADMAP.md](docs/ROADMAP.md)**: es la fuente de verdad del alcance y de las fases. Las tarjetas actuales pasan a ser el "Repaso" del curso.
 
-Sigue fuera: gamificación (puntos, ligas), alemán, app nativa (más adelante, Capacitor o PWA).
+Sigue fuera: ligas, alemán, app nativa (más adelante, Capacitor o PWA).
  
 ## Reglas de trabajo
  
@@ -80,6 +80,7 @@ Sigue fuera: gamificación (puntos, ligas), alemán, app nativa (más adelante, 
 
 ## Estado y pendientes (actualizar al cerrar cada tarea)
 
+- **Clasificación**: tabla entre usuarios registrados, con un punto por lección o test aprobado y filtros de chino y ruso. Los nombres visibles y totales se obtienen con `get_leaderboard` en Supabase.
 - **Curso interactivo**: selector de tema, gráfico de tonos seleccionable, ejemplos con imagen y audio, y tests con nota por tema en la Unidad 1 de chino y las cuatro unidades de ruso. Próximas unidades e historial detallado en `docs/ROADMAP.md`.
 - **Hecho**: chino (Unidad 1 de pronunciación + repaso HSK 1 con tarjetas, tonos y escritura, significados en español) y ruso (4 unidades: bases, plural, tiempos verbales, casos). Contenido revisado una vez por otra IA y corregido; **nunca revisado por un nativo**.
 - **Despliegue**: Vercel desde GitHub (`main`), con `vercel.json` para las rutas del SPA. Variables en Vercel: solo `VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY`. Un commit no despliega: hace falta `git push`.

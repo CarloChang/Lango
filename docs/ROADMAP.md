@@ -184,6 +184,7 @@ Cada fase termina con: **usarla unos días** → anotar fallos → siguiente.
 - [ ] Contenido: Unidades 4–7.
 
 ### Fase 4: Progreso
+- [x] Clasificación entre usuarios registrados, general y por idioma. Cada lección o test publicado suma un punto al aprobarlo con al menos 80 %. Los empates comparten puesto. Al publicar nuevas unidades, actualizar el catálogo que usa la función de clasificación en Supabase.
 - [ ] Tabla `review_logs` (se guarda cada repaso).
 - [ ] Página de progreso: lecciones, vocabulario por estado, gramática, notas de tests, días estudiados.
 - [ ] Contenido: Unidades 8–12.

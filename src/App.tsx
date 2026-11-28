@@ -15,6 +15,10 @@ const router = createBrowserRouter([
         element: <AppLayout />,
         children: [
           { index: true, element: <LanguageSelectPage /> },
+          {
+            path: 'clasificacion',
+            lazy: async () => ({ Component: (await import('@/pages/LeaderboardPage')).LeaderboardPage }),
+          },
           // Language pages pull in the word lists and hanzi-writer, so they load on demand.
           {
             path: ':lang',
