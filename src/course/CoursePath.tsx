@@ -47,7 +47,7 @@ export function CoursePath({ course, userId }: { course: Course; userId: string 
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block font-semibold">Test de unidad</span>
-                  <span className="block text-sm text-muted-foreground">Imágenes, escucha, pinyin y parejas</span>
+                  <span className="block text-sm text-muted-foreground">{unit.test.summary}</span>
                   {bestTest !== undefined && <span className="block text-sm font-medium text-primary">Mejor nota: {Math.round(bestTest * 100)} %</span>}
                 </span>
                 <ArrowRight className="size-5 shrink-0 text-primary" aria-hidden />

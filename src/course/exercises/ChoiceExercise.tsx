@@ -102,7 +102,7 @@ export function ChoiceExercise({ exercise, lang, onDone }: Props) {
               key={option}
               type="button"
               aria-pressed={isPicked}
-              lang={visual && lang === 'zh' ? 'zh-CN' : undefined}
+              lang={visual ? (lang === 'zh' ? 'zh-CN' : lang) : undefined}
               disabled={answered || !audio.heard}
               onClick={() => setPicked(i)}
               className={cn(
@@ -110,7 +110,7 @@ export function ChoiceExercise({ exercise, lang, onDone }: Props) {
                 'hover:bg-accent active:bg-accent focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none',
                 'disabled:cursor-default disabled:hover:bg-transparent',
                 listening && 'text-xl',
-                visual && 'font-hanzi text-2xl',
+                visual && (lang === 'zh' ? 'font-hanzi text-2xl' : 'text-lg'),
                 answered && isAnswer && 'border-emerald-500 bg-emerald-50 text-emerald-900 disabled:hover:bg-emerald-50',
                 answered && isPicked && !isAnswer && 'border-red-500 bg-red-50 text-red-900 disabled:hover:bg-red-50',
               )}

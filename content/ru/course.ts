@@ -1,6 +1,7 @@
 import type { MDXContent } from 'mdx/types'
 import type { Course, Unit } from '@/course/types'
 import { ruExercises } from './exercises'
+import { ruTests } from './tests'
 
 type LessonDef = { slug: string; file: string; title: string; summary: string }
 type UnitDef = { slug: string; folder: string; title: string; description: string; lessons: LessonDef[] }
@@ -63,6 +64,7 @@ function buildUnit(def: UnitDef): Unit {
     id,
     title: def.title,
     description: def.description,
+    test: ruTests[id],
     lessons: def.lessons.map(({ slug, file, title, summary }) => {
       const lessonId = `${id}-${slug}`
       const theory = theories[`./${def.folder}/${file}.mdx`]

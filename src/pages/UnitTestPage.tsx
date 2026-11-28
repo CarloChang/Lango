@@ -69,7 +69,7 @@ function UnitTest({ unit, test, lang, userId }: { unit: Unit; test: NonNullable<
           <BookOpen className="mb-4 size-6 text-primary" aria-hidden />
           <h2 className="text-2xl font-semibold tracking-tight">Pon a prueba lo aprendido</h2>
           <p className="mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
-            Escucha los tonos, escribe pinyin, empareja conceptos y asocia imágenes con sus caracteres.
+            {test.summary}
           </p>
           <p className="my-5 text-sm font-medium">{exerciseCount} ejercicios · Aprobado desde {passPercent} %</p>
           <Button size="lg" onClick={() => setStarted(true)} className="w-full sm:w-auto">

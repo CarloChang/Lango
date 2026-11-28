@@ -41,6 +41,7 @@ export type Unit = {
   lessons: Lesson[]
   test?: {
     id: string
+    summary: string
     exercises: (LessonExercise & { topic: string })[]
   }
 }

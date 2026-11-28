@@ -48,7 +48,7 @@ export function SayWord({ w, p, t }: { w: string; p?: string; t?: string }) {
   return (
     <button
       type="button"
-      className={cn(pill, 'mx-0.5 h-auto rounded-2xl py-1.5')}
+      className={cn(pill, 'mx-0.5 h-auto max-w-full flex-wrap rounded-2xl py-1.5 text-left')}
       onClick={() => playOrWarn(() => say(w, lang, textAudioUrl(lang, w)))}
     >
       <Volume2 className="size-4 shrink-0 text-muted-foreground" aria-hidden />

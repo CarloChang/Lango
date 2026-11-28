@@ -71,7 +71,7 @@ function collect() {
     for (const [, items] of src.matchAll(/<SayRow items="([^"]+)"/g)) items.split(/\s+/).forEach((p) => syllables.add(p))
     for (const [, p] of src.matchAll(/listen\('([^']+)'/g)) syllables.add(p)
     for (const [, p] of src.matchAll(/\baudio: '([^']+)'/g)) syllables.add(p)
-    for (const [, w] of src.matchAll(/<SayWord w="([^"]+)"/g)) texts.add(w)
+    for (const [, w] of src.matchAll(/<(?:SayWord|VisualExample) w="([^"]+)"/g)) texts.add(w)
     for (const [, w] of src.matchAll(/\btext: '([^']+)'/g)) texts.add(w)
   }
   return { syllables: [...syllables].map((s) => s.toLowerCase().replace(/u:|v/g, 'ü')), texts: [...texts] }

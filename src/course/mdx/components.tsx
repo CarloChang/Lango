@@ -4,6 +4,7 @@ import { Say, SayRow, SayWord } from './Say'
 import { StrokeDemo } from './StrokeDemo'
 import { Term } from './Term'
 import { ToneChart } from './ToneChart'
+import { VisualExample, VisualExamples } from './VisualExample'
 
 /** Components available inside lesson MDX files. */
 export const mdxComponents: MDXComponents = {
@@ -14,6 +15,8 @@ export const mdxComponents: MDXComponents = {
   StrokeDemo,
   Term,
   ToneChart,
+  VisualExample,
+  VisualExamples,
   // GFM tables can be wider than a phone: let them scroll sideways inside the article.
   table: (props) => (
     <div className="not-prose -mx-4 my-4 overflow-x-auto px-4">

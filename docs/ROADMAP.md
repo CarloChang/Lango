@@ -22,7 +22,7 @@ Valen para todos los idiomas (chino ahora, ruso después, alemán algún día).
 4. **Gramática con nombres que conocemos.** Se parte de lo que se haría en español y se explica cómo lo hace el chino. Por ejemplo, "tiempos verbales": el chino no conjuga, usa marcas de aspecto y palabras de tiempo (pasado con 了 / 过 / 没, futuro con 要 / 会 / 明天, acción en curso con 在 / 正在). Lo mismo con adjetivos (很 + adjetivo, sin 是), comparativos (比), preguntas, negación, etc.
 5. **De menos a más.** Cada lección usa solo lo ya visto más lo nuevo, y repasa lo anterior en sus ejercicios.
 6. **Frases útiles desde muy pronto.** Saludar, dar las gracias, pedir perdón, decir que no entiendes… aparecen en la Unidad 2 aunque la gramática se explique más tarde.
-7. **Ayudas visuales.** Diagramas propios desde el principio (contorno de los tonos, posición de la lengua, tablas de iniciales y finales). El test piloto de chino ya usa imágenes para reconocer caracteres. Se incorporarán imágenes al vocabulario lección a lección.
+7. **Ayudas visuales.** Las lecciones usan diagramas y ejemplos con imagen y audio. Los tests de chino y ruso reutilizan las imágenes para reconocer caracteres o elegir una forma en contexto.
 
 ## Reglas del curso (decididas)
 
@@ -122,7 +122,7 @@ Sin caracteres hasta la última lección. Todo con audio y comparando con el esp
 8. **Cambios de tono**: 3.º + 3.º, 不 y 一.
 9. **Primer contacto con los caracteres**: trazos básicos, orden de trazos, qué es un radical.
 
-Test de la Unidad 1 disponible: 16 ejercicios de escucha, tonos, cambios de tono, pinyin escrito, parejas y reconocimiento de caracteres con imágenes. Cubre ejemplos ya vistos en la unidad. La nota se desglosa por tema al terminar. Las cuatro imágenes de práctica se generaron para Lango y se guardan en `public/images/zh/unit-01/`.
+Test de la Unidad 1 disponible: 24 ejercicios de escucha, tonos, cambios de tono, pinyin escrito, parejas y reconocimiento de caracteres. Incluye 10 preguntas con imagen y desglosa la nota por tema. Las 13 imágenes del curso se generaron para Lango y se guardan en `public/images/zh/unit-01/`.
 
 ### Unidades siguientes (HSK 1, se ajustan al escribirlas)
 
@@ -177,6 +177,7 @@ Cada fase termina con: **usarla unos días** → anotar fallos → siguiente.
 
 ### Fase 3: Tests
 - [x] Piloto del test de la Unidad 1 de chino con nota (80 % para superar el test). Guarda la mejor nota en el progreso existente con el identificador `zh-u1-test`.
+- [x] Tests de las cuatro unidades de ruso, de seis preguntas cada uno. Guardan la mejor nota por unidad en el progreso existente.
 - [ ] Ampliar los tests a las próximas unidades e incorporar variantes de las preguntas en cada intento.
 - [ ] Test de repaso mixto (todo lo visto, para ver si se ha olvidado).
 - [ ] Tabla `test_attempts` para el historial y el detalle de las respuestas por intento.
@@ -193,6 +194,7 @@ Cada fase termina con: **usarla unos días** → anotar fallos → siguiente.
 - [x] Unidad 3 · Tiempos verbales: presente (1.ª y 2.ª conjugación), pasado, aspecto, futuro.
 - [x] Unidad 4 · Casos: prepositivo (repaso), acusativo (cosas, personas, dirección), genitivo, cantidades.
 - [x] Ejercicio de escribir la respuesta (terminaciones), sin tener en cuenta el acento.
+- [x] Ejemplos con imágenes y audio y tests de acento, género, plural, verbos y casos. Las 18 imágenes se generaron para Lango y se guardan en `public/images/ru/examples/`.
 - [ ] Dativo e instrumental; genitivo y acusativo plural de animados; adjetivos en todos los casos.
 - [ ] Integrar el roadmap de ruso de Carlo.
 - [ ] Seed A1 de ruso para el Repaso (falta `scripts/build-seed.mjs` y la lista de palabras: ver CLAUDE.md).
