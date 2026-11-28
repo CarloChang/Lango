@@ -122,7 +122,7 @@ Sin caracteres hasta la última lección. Todo con audio y comparando con el esp
 8. **Cambios de tono**: 3.º + 3.º, 不 y 一.
 9. **Primer contacto con los caracteres**: trazos básicos, orden de trazos, qué es un radical.
 
-Test de la Unidad 1 disponible: 24 ejercicios de escucha, tonos, cambios de tono, pinyin escrito, parejas y reconocimiento de caracteres. Incluye 10 preguntas con imagen y desglosa la nota por tema. Las 13 imágenes del curso se generaron para Lango y se guardan en `public/images/zh/unit-01/`.
+Test de la Unidad 1 disponible: 24 ejercicios de escucha, tonos, cambios de tono, pinyin escrito, parejas y reconocimiento de caracteres. Incluye 10 preguntas con imagen y desglosa la nota por tema. Las 15 imágenes del curso se generaron para Lango y se guardan en `public/images/zh/unit-01/`.
 
 ### Unidades siguientes (HSK 1, se ajustan al escribirlas)
 

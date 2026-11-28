@@ -17,6 +17,8 @@ export const zhImages = makeImages('zh/unit-01', {
   flower: 'Un tallo verde coronado por un círculo de pétalos amarillos.',
   mother: 'Una mujer sonríe al niño pequeño que lleva en brazos.',
   mouth: 'Primer plano de unos labios abiertos en una sonrisa.',
+  river: 'Un río entre dos orillas verdes.',
+  person: 'Un hombre de pie frente a un fondo azul claro.',
   house: 'Un edificio de una planta con tejado y jardín delantero.',
   hen: 'Un ave doméstica marrón con cresta y pico, de pie en el césped.',
   greens: 'Una cesta de hojas comestibles verdes.',
