@@ -77,4 +77,15 @@ Sigue fuera: gamificación (puntos, ligas), alemán, app nativa (más adelante, 
 - Todo debe seguir siendo gratis: si algo necesita un servicio de pago, proponer una alternativa.
 - **Mobile first**: se usará sobre todo en el móvil. Los estilos base son los del móvil y se amplían con `sm:`/`md:`/`lg:`. Controles táctiles de 44 px como mínimo (los botones e inputs de shadcn ya están ajustados: grandes por defecto, compactos solo con `pointer-fine`). Respetar las zonas seguras (`env(safe-area-inset-*)`), usar `dvh` en lugar de `vh` y nada de interacciones que solo funcionen con hover. Al añadir componentes nuevos de shadcn, ajustar igual sus tamaños.
 - **Código siempre en inglés**: comentarios, nombres de funciones/variables/archivos, tablas, columnas, políticas RLS, migraciones, mensajes de error internos y de consola, comentarios de `.env`/`.gitignore`. Lo único en español son los textos que ve el usuario en la interfaz.
- 
+
+## Estado y pendientes (actualizar al cerrar cada tarea)
+
+- **Curso interactivo**: selector de tema, gráfico de tonos seleccionable, ejemplos con imagen y audio, y tests con nota por tema en la Unidad 1 de chino y las cuatro unidades de ruso. Próximas unidades e historial detallado en `docs/ROADMAP.md`.
+- **Hecho**: chino (Unidad 1 de pronunciación + repaso HSK 1 con tarjetas, tonos y escritura, significados en español) y ruso (4 unidades: bases, plural, tiempos verbales, casos). Contenido revisado una vez por otra IA y corregido; **nunca revisado por un nativo**.
+- **Despliegue**: Vercel desde GitHub (`main`), con `vercel.json` para las rutas del SPA. Variables en Vercel: solo `VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY`. Un commit no despliega: hace falta `git push`.
+- **Supabase**: proyecto `tvlbmtdkmmlawdmolmzw`, accesible por el MCP de `.mcp.json`. Migraciones en `supabase/migrations/` (aplicarlas con el MCP y guardar copia ahí). Las migraciones no deben borrar nada sin preguntar (Carlo rechazó una con `drop trigger`).
+- Pendiente de Carlo en el dashboard de Supabase: Site URL / Redirect URLs con la URL de Vercel; desactivar registros nuevos cuando estén las dos cuentas; activar la protección de contraseñas filtradas.
+- Pendiente de comprobar de oído: el audio de 6 sílabas hechas con caracteres polifónicos (女, 喝, 大, 踏, 好, 远; ver `POLYPHONIC_OK` en `scripts/build-lesson-audio.mjs`).
+- Pendiente de contenido: Repaso de vocabulario ruso (falta el seed A1), dativo e instrumental en ruso, Unidad 2 de chino (frases básicas) y el filtro del Repaso por lecciones hechas (ver `docs/ROADMAP.md`).
+- Audio: Brave de escritorio no trae voces chinas; por eso se usan MP3 pregenerados.
+- Entorno: Windows con Git Bash; los heredocs de bash pueden romper comillas y barras invertidas, así que para editar con scripts es mejor escribir el archivo con la herramienta de escritura.
