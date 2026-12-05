@@ -7,6 +7,15 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  build: {
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [{ name: 'supabase', test: /[\\/]node_modules[\\/]@supabase[\\/]/ }],
+        },
+      },
+    },
+  },
   plugins: [
     // MDX must run before the React plugin so the compiled JSX gets Fast Refresh.
     { enforce: 'pre', ...mdx({ remarkPlugins: [remarkGfm] }) },

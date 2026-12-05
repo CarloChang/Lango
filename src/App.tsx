@@ -1,7 +1,6 @@
 import { createBrowserRouter, RouterProvider } from 'react-router'
 import { AuthProvider } from '@/auth/AuthProvider'
 import { RequireAuth } from '@/auth/RequireAuth'
-import { AppLayout } from '@/components/AppLayout'
 import { Toaster } from '@/components/ui/sonner'
 import { LanguageSelectPage } from '@/pages/LanguageSelectPage'
 import { LoginPage } from '@/pages/LoginPage'
@@ -12,7 +11,7 @@ const router = createBrowserRouter([
     element: <RequireAuth />,
     children: [
       {
-        element: <AppLayout />,
+        lazy: async () => ({ Component: (await import('@/components/AppLayout')).AppLayout }),
         children: [
           { index: true, element: <LanguageSelectPage /> },
           {
