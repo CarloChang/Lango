@@ -1,24 +1,24 @@
 import { useEffect, useRef, useState } from 'react'
-import HanziWriter from 'hanzi-writer'
 import { ExerciseLayout } from '@/components/ExerciseLayout'
 import { Button } from '@/components/ui/button'
 import type { LessonExercise } from '@/course/types'
+import { mountStrokeQuiz } from './strokeQuiz'
 
 const SIZE = 240
 const MAX_MISTAKES = 3
 
 type Props = {
   exercise: Extract<LessonExercise, { type: 'stroke' }>
-  /** null = could not be done (offline); it doesn't count towards the score. */
+  /** null = could not be done (offline). */
   onDone: (correct: boolean | null) => void
 }
 
-type Status = 'loading' | 'writing' | 'done' | 'error'
+type Status = 'loading' | 'writing' | 'animating' | 'done' | 'error'
 
 /** Trace a character over its grey outline, stroke by stroke. */
 export function StrokeExercise({ exercise, onDone }: Props) {
   const target = useRef<HTMLDivElement>(null)
-  const writer = useRef<HanziWriter | null>(null)
+  const writer = useRef<ReturnType<typeof mountStrokeQuiz> | null>(null)
   const [status, setStatus] = useState<Status>('loading')
   const [mistakes, setMistakes] = useState(0)
   const [gaveUp, setGaveUp] = useState(false)
@@ -26,39 +26,30 @@ export function StrokeExercise({ exercise, onDone }: Props) {
   useEffect(() => {
     const el = target.current
     if (!el) return
-    const w = HanziWriter.create(el, exercise.char, {
-      width: SIZE,
-      height: SIZE,
-      padding: 12,
-      showCharacter: false,
+    const quiz = mountStrokeQuiz(el, exercise.char, {
+      size: SIZE,
       showOutline: true,
       showHintAfterMisses: 2,
-      highlightOnComplete: true,
-      strokeColor: '#171717',
-      drawingColor: '#171717',
-      onLoadCharDataSuccess: () => setStatus('writing'),
-      onLoadCharDataError: () => setStatus('error'),
-    })
-    writer.current = w
-    w.quiz({
+      onLoad: () => setStatus('writing'),
+      onError: () => setStatus('error'),
       onComplete: ({ totalMistakes }) => {
         setMistakes(totalMistakes)
         setStatus('done')
       },
     })
+    writer.current = quiz
     return () => {
-      w.cancelQuiz()
+      quiz.dispose()
       writer.current = null
-      el.replaceChildren()
     }
   }, [exercise.char])
 
   function showStrokes() {
     const w = writer.current
-    if (!w) return
+    if (!w || status !== 'writing') return
     setGaveUp(true)
-    w.cancelQuiz()
-    w.animateCharacter({ onComplete: () => setStatus('done') })
+    setStatus('animating')
+    w.showStrokes(() => setStatus('done'))
   }
 
   const correct = !gaveUp && mistakes <= MAX_MISTAKES

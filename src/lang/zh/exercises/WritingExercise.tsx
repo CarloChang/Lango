@@ -1,15 +1,15 @@
 import { useEffect, useRef, useState } from 'react'
-import HanziWriter from 'hanzi-writer'
 import { ExerciseLayout } from '@/components/ExerciseLayout'
 import { SpeakButton } from '@/components/SpeakButton'
 import { Button } from '@/components/ui/button'
+import { mountStrokeQuiz } from '@/course/exercises/strokeQuiz'
 import type { ZhEntry } from '@/lib/entry'
 import { Rating, type Grade } from '@/lib/srs'
 import type { ExerciseProps } from '@/study/types'
 
 const SIZE = 260
 
-type Status = 'loading' | 'writing' | 'done' | 'error'
+type Status = 'loading' | 'writing' | 'animating' | 'advancing' | 'done' | 'error'
 
 function gradeFor(mistakes: number, gaveUp: boolean): Grade {
   if (gaveUp) return Rating.Again
@@ -39,51 +39,46 @@ export function WritingExercise({ entry, onAnswer, onSkip }: ExerciseProps<ZhEnt
   const [gaveUp, setGaveUp] = useState(false)
   const [status, setStatus] = useState<Status>('loading')
   const target = useRef<HTMLDivElement>(null)
-  const writer = useRef<HanziWriter | null>(null)
+  const writer = useRef<ReturnType<typeof mountStrokeQuiz> | null>(null)
+  const char = chars[index]
+  const hasNext = index + 1 < chars.length
 
   useEffect(() => {
     const el = target.current
     if (!el) return
-    const all = Array.from(entry.simplified)
-    const w = HanziWriter.create(el, all[index], {
-      width: SIZE,
-      height: SIZE,
-      padding: 12,
-      showCharacter: false,
+    const quiz = mountStrokeQuiz(el, char, {
+      size: SIZE,
       showOutline: false,
       showHintAfterMisses: 3,
-      highlightOnComplete: true,
-      strokeColor: '#171717',
-      drawingColor: '#171717',
-      onLoadCharDataSuccess: () => setStatus('writing'),
-      onLoadCharDataError: () => setStatus('error'),
-    })
-    writer.current = w
-    w.quiz({
+      onLoad: () => setStatus('writing'),
+      onError: () => setStatus('error'),
       onComplete: ({ totalMistakes }) => {
         setMistakes((m) => m + totalMistakes)
-        if (index < all.length - 1) window.setTimeout(() => setIndex((i) => i + 1), 600)
-        else setStatus('done')
+        setStatus(hasNext ? 'advancing' : 'done')
       },
     })
+    writer.current = quiz
     return () => {
-      w.cancelQuiz()
+      quiz.dispose()
       writer.current = null
-      el.replaceChildren()
     }
-  }, [entry, index])
+  }, [char, hasNext, index])
+
+  useEffect(() => {
+    if (status !== 'advancing') return
+    const timer = window.setTimeout(() => {
+      setStatus('loading')
+      setIndex((i) => i + 1)
+    }, 600)
+    return () => window.clearTimeout(timer)
+  }, [status])
 
   function showStrokes() {
     const w = writer.current
-    if (!w) return
+    if (!w || status !== 'writing') return
     setGaveUp(true)
-    w.cancelQuiz()
-    w.animateCharacter({
-      onComplete: () => {
-        if (index < chars.length - 1) window.setTimeout(() => setIndex((i) => i + 1), 600)
-        else setStatus('done')
-      },
-    })
+    setStatus('animating')
+    w.showStrokes(() => setStatus(hasNext ? 'advancing' : 'done'))
   }
 
   return (
