@@ -68,10 +68,10 @@ export function useStudySession<E extends Entry>(mode: StudyMode<E>, entries: E[
       if (!queue || queue.length === 0 || busy.current) return
       busy.current = true
       try {
-        const [item, ...rest] = queue
+        const [item] = queue
         const now = new Date()
         const stored = await db.cards.get([item.card.user_id, item.card.entry_id, item.card.exercise])
-        const base = item.isNew
+        const base = item.isNew && !stored
           ? { ...item.card, created_at: now.toISOString() } // a new card starts when first answered
           : newest(item.card, stored)
         const updated = reviewCard(base, grade, now)
@@ -83,7 +83,7 @@ export function useStudySession<E extends Entry>(mode: StudyMode<E>, entries: E[
           const back = { ...item, card: updated, isNew: false }
           setWaiting((w) => [...w, back].sort((a, b) => a.card.due.localeCompare(b.card.due)))
         }
-        setQueue(rest)
+        setQueue((current) => current && current.slice(1))
         setReviewed((n) => n + 1)
       } finally {
         busy.current = false
@@ -93,6 +93,7 @@ export function useStudySession<E extends Entry>(mode: StudyMode<E>, entries: E[
   )
 
   const skip = useCallback(() => {
+    if (busy.current) return
     setQueue((q) => (q ? q.slice(1) : q))
   }, [])
 

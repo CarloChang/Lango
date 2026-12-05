@@ -96,7 +96,7 @@ export function StudyPage() {
         </Button>
         <h1 className="font-semibold">{mode.title}</h1>
       </div>
-      <Session adapter={adapter} mode={mode} userId={session.user.id} />
+      <Session key={`${session.user.id}:${adapter.lang}:${mode.id}`} adapter={adapter} mode={mode} userId={session.user.id} />
     </div>
   )
 }
