@@ -8,18 +8,29 @@ export type ProgressMap = Map<string, LessonProgressRow>
 
 /** Records a finished practice: keeps the best score and the first completion date. */
 export async function saveLessonResult(userId: string, lang: Lang, lessonId: string, score: number) {
-  const now = new Date().toISOString()
-  const previous = await db.lessonProgress.get([userId, lessonId])
-  await db.lessonProgress.put({
-    user_id: userId,
-    lesson_id: lessonId,
-    lang,
-    best_score: Math.max(previous?.best_score ?? 0, score),
-    last_score: score,
-    attempts: (previous?.attempts ?? 0) + 1,
-    completed_at: previous?.completed_at ?? now,
-    updated_at: now,
-    dirty: 1,
+  await db.transaction('rw', db.lessonProgress, db.pendingLessonUpdates, async () => {
+    const now = new Date().toISOString()
+    const previous = await db.lessonProgress.get([userId, lessonId])
+    await db.pendingLessonUpdates.add({
+      kind: 'attempt',
+      id: crypto.randomUUID(),
+      user_id: userId,
+      lesson_id: lessonId,
+      lang,
+      score,
+      attempted_at: now,
+    })
+    await db.lessonProgress.put({
+      user_id: userId,
+      lesson_id: lessonId,
+      lang,
+      best_score: Math.max(previous?.best_score ?? 0, score),
+      last_score: score,
+      attempts: (previous?.attempts ?? 0) + 1,
+      completed_at: previous?.completed_at ?? now,
+      updated_at: now,
+      dirty: 1,
+    })
   })
   void syncUserData(userId)
 }

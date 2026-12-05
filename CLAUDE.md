@@ -80,6 +80,7 @@ Sigue fuera: ligas, alemán, app nativa (más adelante, Capacitor o PWA).
 
 ## Estado y pendientes (actualizar al cerrar cada tarea)
 
+- **Sincronización**: se encolan los cambios durante un envío y cada intento de lección o test se registra con un identificador propio. La migración `20261205000000_lesson_attempts.sql` ya está aplicada en Supabase (el trigger `record_lesson_attempt` actualiza `lesson_progress`).
 - **Clasificación**: tabla entre usuarios registrados, con un punto por lección o test aprobado y filtros de chino y ruso. Los nombres visibles y totales se obtienen con `get_leaderboard` en Supabase.
 - **Curso interactivo**: selector de tema, gráfico de tonos seleccionable, ejemplos con imagen y audio, y tests con nota por tema en la Unidad 1 de chino y las cuatro unidades de ruso. Próximas unidades e historial detallado en `docs/ROADMAP.md`.
 - **Hecho**: chino (Unidad 1 de pronunciación + repaso HSK 1 con tarjetas, tonos y escritura, significados en español) y ruso (4 unidades: bases, plural, tiempos verbales, casos). Contenido revisado una vez por otra IA y corregido; **nunca revisado por un nativo**.

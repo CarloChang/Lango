@@ -4,7 +4,7 @@
 // server stamps updated_at, so pulls only depend on the server clock.
 
 import type { Table } from 'dexie'
-import { db, type CardRow, type LessonProgressRow } from './db'
+import { db, type CardRow, type LessonProgressRow, type PendingLessonUpdate } from './db'
 import type { Lang } from './languages'
 import { supabase } from './supabase'
 
@@ -57,12 +57,13 @@ function afterCursor(updatedAt: string, columns: string[], values: string[]): st
   return clauses.join(',')
 }
 
-async function push<Row extends SyncedRow, Key>(spec: SyncSpec<Row, Key>, userId: string) {
+async function pushCards(userId: string) {
+  const spec = cardsSpec
   const dirty = await spec.local.where('dirty').equals(1).filter((r) => r.user_id === userId).toArray()
   if (dirty.length === 0) return
 
   const rows = dirty.map(({ dirty: _dirty, ...row }) => row)
-  const { error } = await supabase.from(spec.table).upsert(rows as never, { onConflict: spec.conflict })
+  const { error } = await supabase.from('cards').upsert(rows, { onConflict: spec.conflict })
   if (error) throw error
 
   // Only clear the flag on rows that did not change again while the request was in flight.
@@ -70,10 +71,56 @@ async function push<Row extends SyncedRow, Key>(spec: SyncSpec<Row, Key>, userId
     for (const sent of dirty) {
       const current = await spec.local.get(spec.key(sent))
       if (current && current.updated_at === sent.updated_at) {
-        await spec.local.update(spec.key(sent), { dirty: 0 } as never)
+        await spec.local.update(spec.key(sent), { dirty: 0 })
       }
     }
   })
+}
+
+async function acknowledgeLessonUpdates(userId: string, updates: PendingLessonUpdate[]) {
+  const lessonIds = [...new Set(updates.map((update) => update.lesson_id))]
+  const { data, error } = await supabase.from('lesson_progress').select('*').eq('user_id', userId).in('lesson_id', lessonIds)
+  if (error) throw error
+  const progress = new Map(data.map((row) => [row.lesson_id, row]))
+  if (progress.size !== lessonIds.length) throw new Error('Missing lesson progress after upload')
+
+  await db.transaction('rw', db.pendingLessonUpdates, db.lessonProgress, async () => {
+    await db.pendingLessonUpdates.bulkDelete(updates.map((update) => update.id))
+    for (const lessonId of lessonIds) {
+      const key: [string, string] = [userId, lessonId]
+      const local = await db.lessonProgress.get(key)
+      const pending = await db.pendingLessonUpdates.where('[user_id+lesson_id]').equals(key).first()
+      if (local?.dirty && !pending) {
+        await db.lessonProgress.put({ ...progress.get(lessonId)!, lang: local.lang, dirty: 0 })
+      }
+    }
+  })
+}
+
+async function pushLessonUpdates(userId: string) {
+  const pending = await db.pendingLessonUpdates.where('user_id').equals(userId).toArray()
+  const legacy = pending.filter((update) => update.kind === 'legacy')
+  if (legacy.length > 0) {
+    const { error } = await supabase.from('lesson_progress').upsert(
+      legacy.map((update) => update.progress),
+      { onConflict: lessonProgressSpec.conflict },
+    )
+    if (error) throw error
+    await acknowledgeLessonUpdates(userId, legacy)
+  }
+
+  const attempts = pending.filter((update) => update.kind === 'attempt')
+    .sort((a, b) => a.lesson_id.localeCompare(b.lesson_id) || a.attempted_at.localeCompare(b.attempted_at))
+  const batchSize = 100
+  for (let offset = 0; offset < attempts.length; offset += batchSize) {
+    const batch = attempts.slice(offset, offset + batchSize)
+    const { error } = await supabase.from('lesson_attempts').upsert(
+      batch.map(({ kind: _kind, ...attempt }) => attempt),
+      { onConflict: 'user_id,id', ignoreDuplicates: true },
+    )
+    if (error) throw error
+    await acknowledgeLessonUpdates(userId, batch)
+  }
 }
 
 async function pull<Row extends SyncedRow, Key>(spec: SyncSpec<Row, Key>, userId: string) {
@@ -112,23 +159,31 @@ async function pull<Row extends SyncedRow, Key>(spec: SyncSpec<Row, Key>, userId
   await db.meta.put({ key: metaKey, value: newest })
 }
 
-let running: Promise<void> | null = null
+const running = new Map<string, { requested: boolean; done: Promise<void> }>()
 
-/** Push local changes, then pull remote ones, for every synced table. Concurrent calls share one run. */
+/** Serialize syncs per account. A request during a sync schedules another pass for that account. */
 export function syncUserData(userId: string): Promise<void> {
-  if (!running) {
-    running = (async () => {
+  const active = running.get(userId)
+  if (active) {
+    active.requested = true
+    return active.done
+  }
+
+  const run = { requested: true, done: Promise.resolve() }
+  run.done = Promise.resolve().then(async () => {
+    while (run.requested) {
+      run.requested = false
       try {
-        await push(cardsSpec, userId)
+        await pushCards(userId)
         await pull(cardsSpec, userId)
-        await push(lessonProgressSpec, userId)
+        await pushLessonUpdates(userId)
         await pull(lessonProgressSpec, userId)
       } catch (error) {
         console.warn('Sync failed; will retry later', error)
-      } finally {
-        running = null
       }
-    })()
-  }
-  return running
+    }
+    running.delete(userId)
+  })
+  running.set(userId, run)
+  return run.done
 }

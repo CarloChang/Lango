@@ -1,4 +1,4 @@
-// Generated from Supabase (MCP generate_typescript_types). Regenerate after every migration.
+// Generated from Supabase. Includes the pending local lesson_attempts migration.
 export type Database = {
   __InternalSupabase: {
     PostgrestVersion: '17.1'
@@ -57,6 +57,19 @@ export type Database = {
           updated_at?: string
           user_id?: string
         }
+        Relationships: []
+      }
+      lesson_attempts: {
+        Row: {
+          attempted_at: string
+          id: string
+          lang: string
+          lesson_id: string
+          score: number
+          user_id: string
+        }
+        Insert: Database['public']['Tables']['lesson_attempts']['Row']
+        Update: Partial<Database['public']['Tables']['lesson_attempts']['Row']>
         Relationships: []
       }
       lesson_progress: {
