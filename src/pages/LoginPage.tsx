@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react'
-import { Navigate } from 'react-router'
+import { Navigate, useLocation } from 'react-router'
 import { useAuth } from '@/auth/auth-context'
 import { supabase } from '@/lib/supabase'
 import { Button } from '@/components/ui/button'
@@ -11,6 +11,7 @@ type Mode = 'signin' | 'signup'
 
 export function LoginPage() {
   const { session } = useAuth()
+  const { state } = useLocation()
   const [mode, setMode] = useState<Mode>('signin')
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
@@ -19,7 +20,11 @@ export function LoginPage() {
   const [notice, setNotice] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
 
-  if (session) return <Navigate to="/" replace />
+  if (session) {
+    const returnTo: unknown = state?.returnTo
+    const destination = typeof returnTo === 'string' && /^\/(?![/\\])/.test(returnTo) ? returnTo : '/'
+    return <Navigate to={destination} replace />
+  }
 
   async function handleSubmit(e: FormEvent) {
     e.preventDefault()
