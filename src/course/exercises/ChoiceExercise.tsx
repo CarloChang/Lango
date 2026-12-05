@@ -8,6 +8,7 @@ import type { Lang } from '@/lib/languages'
 import { playFile, say } from '@/lib/speech'
 import { cn } from '@/lib/utils'
 import { useExerciseAudio } from '@/study/useExerciseAudio'
+import { shuffleIndexes } from './shuffle'
 
 type ChoiceLike = Extract<LessonExercise, { type: 'choice' | 'image-choice' | 'listen-choose' | 'listen-word' }>
 
@@ -15,13 +16,8 @@ type Props = { exercise: ChoiceLike; lang: Lang; onDone: (correct: boolean | nul
 
 /** Display order of the options: text questions are shuffled so the answer's position can't be memorised. */
 function optionOrder(exercise: ChoiceLike): number[] {
-  const order = exercise.options.map((_, i) => i)
-  if (exercise.type === 'listen-choose') return order // syllable sets read best in tone order
-  for (let i = order.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[order[i], order[j]] = [order[j], order[i]]
-  }
-  return order
+  if (exercise.type === 'listen-choose') return exercise.options.map((_, i) => i)
+  return shuffleIndexes(exercise.options.length)
 }
 
 function play(exercise: ChoiceLike, lang: Lang) {

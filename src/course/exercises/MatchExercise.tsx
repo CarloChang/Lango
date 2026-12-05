@@ -3,6 +3,7 @@ import { Check, RotateCcw, X } from 'lucide-react'
 import { ExerciseLayout } from '@/components/ExerciseLayout'
 import { Button } from '@/components/ui/button'
 import type { LessonExercise } from '@/course/types'
+import { shuffleIndexes } from './shuffle'
 
 type Props = {
   exercise: Extract<LessonExercise, { type: 'match' }>
@@ -12,12 +13,11 @@ type Props = {
 export function MatchExercise({ exercise, onDone }: Props) {
   const { pairs } = exercise
   const [rightOrder] = useState(() => {
-    const indexes = pairs.map((_, index) => index)
-    for (let index = indexes.length - 1; index > 0; index--) {
-      const swap = Math.floor(Math.random() * (index + 1))
-      ;[indexes[index], indexes[swap]] = [indexes[swap], indexes[index]]
+    const indexes = shuffleIndexes(pairs.length)
+    if (indexes.length > 1 && indexes.every((value, index) => value === index)) {
+      indexes.push(indexes.shift()!)
     }
-    return indexes.every((value, index) => value === index) ? [...indexes.slice(1), indexes[0]] : indexes
+    return indexes
   })
   const [selected, setSelected] = useState<number | null>(null)
   const [linked, setLinked] = useState<Record<number, number>>({})
