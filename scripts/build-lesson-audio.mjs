@@ -13,7 +13,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { audioFileName } from './lib/audio-path.mjs'
+import { audioFileName, syllableAudioFileName } from './lib/audio-path.mjs'
 import { synthesizeAll, VOICES } from './lib/tts.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
@@ -111,7 +111,7 @@ const chars = withSyllables ? await syllableCharacters() : new Map()
 if (!withSyllables && syllables.length > ALWAYS.length) console.warn('Syllable audio is only generated for zh')
 if (!withSyllables) syllables.length = 0
 
-const sylFile = (s) => join(sylDir, `${s.replace(/ü/g, 'v')}.mp3`)
+const sylFile = (s) => join(sylDir, syllableAudioFileName(s))
 const manifestPath = join(sylDir, '_chars.json')
 const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {}
 
